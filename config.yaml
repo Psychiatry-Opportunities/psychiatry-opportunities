@@ -1,7 +1,7 @@
 # Site-wide settings. Change these here; every script reads this file.
 name: Psychiatry Opportunities
 tagline: Conferences, awards and fellowships for psychiatry residents, with deadlines checked every month.
-github_owner: Psychiatry-Opportunities# filled in once the GitHub organization is connected
+github_owner: Psychiatry-Opportunities
 repo: psychiatry-opportunities
 site_url: https://psychiatry-opportunities.github.io/psychiatry-opportunities
 tip_form_url: ""                     # Google Form link for tips; the button hides while empty
