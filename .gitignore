@@ -1,0 +1,6 @@
+dist/
+source/
+checks/plan.json
+newsletter/
+__pycache__/
+.DS_Store

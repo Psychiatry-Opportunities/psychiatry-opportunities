@@ -1,0 +1,14 @@
+# Site-wide settings. Change these here; every script reads this file.
+name: Psychiatry Opportunities
+tagline: Conferences, awards and fellowships for psychiatry residents, with deadlines checked every month.
+github_owner: Psychiatry-Opportunities# filled in once the GitHub organization is connected
+repo: psychiatry-opportunities
+site_url: https://psychiatry-opportunities.github.io/psychiatry-opportunities
+tip_form_url: ""                     # Google Form link for tips; the button hides while empty
+newsletter_signup_url: ""            # Kit signup page; the signup box hides while empty
+founder: ""                          # shown in the footer, e.g. "Created by Dr. ..."
+timezone: America/New_York
+newsletter:
+  send_day: 5                        # monthly newsletter goes out on this day...
+  preview_days: 2                    # ...after a preview issue opened this many days earlier
+  window_days: 60                    # deadlines inside this many days make the digest

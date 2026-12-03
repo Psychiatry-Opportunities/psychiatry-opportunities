@@ -1,0 +1,1006 @@
+# Edited through pull requests. Original sheet values kept in raw_* fields.
+- id: apa-apaf-leadership-fellowship
+  kind: award
+  name: APA/APAF Leadership Fellowship
+  organization: APA/APA Foundation
+  eligibility: PGY-1 or PGY-2, 2 years training remaining; APA member
+  audience:
+  - residents
+  focus: National leadership development
+  benefits: Mentorship with national leaders; networking; professional development
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-03-15'
+    type: deadline
+    label: null
+    time: 11:59pm HST
+  - date: '2026-11-01'
+    type: opens
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: 2027 cycle OPEN (opened Nov 2026); term Jul 1, 2027–Jun 30, 2029
+  url: https://www.apaf.org/fellowships/available-fellowships/apa-apaf-leadership-fellowship/
+  raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
+  last_verified: null
+  verified_by: null
+- id: child-adolescent-psychiatry-fellowship
+  kind: award
+  name: Child & Adolescent Psychiatry Fellowship
+  organization: APA/APA Foundation
+  eligibility: PGY-1 or PGY-2 general psychiatry, 2 years training remaining; APA member
+  audience:
+  - residents
+  focus: CAP career development
+  benefits: Promotes interest in CAP subspecialty
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-03-15'
+    type: deadline
+    label: null
+    time: 11:59pm HST
+  - date: '2026-11-01'
+    type: opens
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: 2027 cycle open (opened Nov 1, 2026)
+  url: https://www.apaf.org/fellowships/available-fellowships/child-adolescent-psychiatry-fellowship/
+  raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
+  last_verified: null
+  verified_by: null
+- id: community-diversity-fellowship
+  kind: award
+  name: Community Diversity Fellowship
+  organization: APA/APA Foundation
+  eligibility: PGY-2+, 1 year training remaining; APA member
+  audience:
+  - residents
+  focus: Underrepresented communities
+  benefits: Leadership, mentoring, field placement
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-03-15'
+    type: deadline
+    label: null
+    time: 11:59pm HST
+  - date: '2026-11-01'
+    type: opens
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Offered every other year
+  url: https://www.apaf.org/fellowships/available-fellowships/community-diversity-fellowship/
+  raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
+  last_verified: null
+  verified_by: null
+- id: diversity-leadership-fellowship
+  kind: award
+  name: Diversity Leadership Fellowship
+  organization: APA/APA Foundation
+  eligibility: PGY-2+,2 years training remaining
+  audience:
+  - residents
+  focus: Culturally competent psychiatry
+  benefits: Leadership for serving diverse/underserved populations
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-03-15'
+    type: deadline
+    label: null
+    time: 11:59pm HST
+  - date: '2026-11-01'
+    type: opens
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: 2027 cycle open (opened Nov 1, 2026)
+  url: https://www.apaf.org/fellowships/available-fellowships/diversity-leadership-fellowship/
+  raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
+  last_verified: null
+  verified_by: null
+- id: edwin-v-valdiserri-correctional-public-psychiatry-fellowship
+  kind: award
+  name: Edwin V. Valdiserri Correctional Public Psychiatry Fellowship
+  organization: APA/APA Foundation
+  eligibility: PGY-1 or PGY-2, 2 years training remaining; APA member
+  audience:
+  - residents
+  focus: Correctional/public psychiatry
+  benefits: Correctional settings; forensic/public psychiatry experience
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-03-15'
+    type: deadline
+    label: null
+    time: 11:59pm HST
+  - date: '2026-11-01'
+    type: opens
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: 2027 cycle open; must volunteer >=40 hrs/yr in a correctional facility
+  url: https://www.apaf.org/fellowships/available-fellowships/edwin-valdiserri-correctional-public-psychiatry-fellowship/
+  raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
+  last_verified: null
+  verified_by: null
+- id: jeanne-spurlock-congressional-fellowship
+  kind: award
+  name: Jeanne Spurlock Congressional Fellowship
+  organization: APA/APA Foundation
+  eligibility: PGY-2+,2 years training remaining
+  audience:
+  - residents
+  focus: Policy and advocacy
+  benefits: Capitol Hill placement; healthcare policy experience
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-03-15'
+    type: deadline
+    label: null
+    time: 11:59pm HST
+  - date: '2026-11-01'
+    type: opens
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: 2027 cycle open; US citizen or permanent resident required
+  url: https://www.apaf.org/fellowships/available-fellowships/jeanne-spurlock-congressional-fellowship/
+  raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
+  last_verified: null
+  verified_by: null
+- id: psychiatric-research-fellowship
+  kind: award
+  name: Psychiatric Research Fellowship
+  organization: APA/APA Foundation
+  eligibility: Psychiatrists completing residency by start (PGY-3+ seniors encouraged); >=50% protected research time; APA
+    member
+  audience:
+  - residents
+  focus: Research career development
+  benefits: Funding to design and conduct independent research
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-03-15'
+    type: deadline
+    label: null
+    time: 11:59pm HST
+  - date: '2026-11-01'
+    type: opens
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: 2027 cycle open; chair nomination required (1 per program)
+  url: https://www.apaf.org/fellowships/available-fellowships/psychiatric-research-fellowship/
+  raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
+  last_verified: null
+  verified_by: null
+- id: public-psychiatry-fellowship
+  kind: award
+  name: Public Psychiatry Fellowship
+  organization: APA/APA Foundation
+  eligibility: PGY-1 or PGY-2, 2 years training remaining; APA member
+  audience:
+  - residents
+  focus: Public sector leadership
+  benefits: Professional development for public sector roles
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-03-15'
+    type: deadline
+    label: null
+    time: 11:59pm HST
+  - date: '2026-11-01'
+    type: opens
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: 2027 cycle open (opened Nov 1, 2026)
+  url: https://www.apaf.org/fellowships/available-fellowships/public-psychiatry-fellowship/
+  raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
+  last_verified: null
+  verified_by: null
+- id: samhsa-resident-fellowship-program-rfp-now-called-vanguard-r
+  kind: award
+  name: SAMHSA Resident Fellowship Program (RFP) -> now called Vanguard Resident Fellowship
+  organization: APA/APA Foundation
+  eligibility: PGY-2+,2 years training remaining
+  audience:
+  - residents
+  focus: Minority mental health
+  benefits: Focus on racial/ethnic minority underserved populations; culturally competent services
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-03-15'
+    type: deadline
+    label: null
+    time: 11:59pm HST
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: 2027 cycle open; 45 awards; term Oct 1, 2027–Sep 30, 2028; notification mid-April
+  url: https://www.psychiatry.org/residents-medical-students/residents/fellowships/available-apa-apaf-fellowships/samhsa-minority-fellowship
+  raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN)
+  last_verified: null
+  verified_by: null
+- id: foundation-ambassador
+  kind: award
+  name: Foundation Ambassador
+  organization: APA/APA Foundation
+  eligibility: The first 500 Resident-Fellow Members and Medical Student Members to apply and complete the program requirements
+    for the APAF Ambassadors Program
+  audience:
+  - medical students
+  - residents
+  - fellows
+  focus: APA advocacy and promotion
+  benefits: Free in-person or virtual registration for the 2027 APA Annual Meeting (NYC, May 1-5, 2027) and up to three free
+    nights of lodging (up to 3 nights)
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2026-07-01'
+    type: opens
+    label: null
+  - date: '2026-12-01'
+    type: deadline
+    label: null
+    time: 11:59pm ET
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: First 500 eligible applicants who complete program requirements receive complimentary registration for the 2027 APA
+    Annual Meeting (NYC, May 1-5, 2027) + up to 3 nights hotel. Submit documentation by Dec 1, 2026.
+  url: https://www.apaf.org/our-programs/grants-and-awards/awards/ambassadors-program/
+  raw_deadline: Opens Jul 1, 2026 and ends Dec 1, 2026, 11:59pm ET (2026 cycle)
+  last_verified: null
+  verified_by: null
+- id: prite-fellowship-program
+  kind: award
+  name: PRITE Fellowship Program
+  organization: American College of Psychiatrists
+  eligibility: PGY-2 & PGY-3 general psychiatry residents and 1st-yr CAP fellows (US/Canada); program director nomination
+  audience:
+  - residents
+  - fellows
+  focus: Academic/research excellence
+  benefits: Publication opportunity through PRITE Editorial Board; recognition
+  img: 'yes'
+  img_note: null
+  deadlines: []
+  deadline_recurring: 05-15
+  deadline_estimate: null
+  notes: Nomination by program director or faculty
+  url: https://www.acpsych.org/resident-fellowships/the-prite-fellowship-program
+  raw_deadline: May 15 (annually)
+  last_verified: null
+  verified_by: null
+- id: laughlin-fellowship-program
+  kind: award
+  name: Laughlin Fellowship Program
+  organization: American College of Psychiatrists
+  eligibility: Current PGY-2, -3 or -4 at application, entering final 2 years of training (US/Canada)
+  audience:
+  - residents
+  focus: Outstanding resident recognition
+  benefits: Attendance at two ACP Annual Meetings; national networking; recognition
+  img: 'yes'
+  img_note: null
+  deadlines: []
+  deadline_recurring: 05-15
+  deadline_estimate: null
+  notes: 12 trainees selected annually; notification ~August
+  url: https://www.acpsych.org/resident-fellowships/the-laughlin-fellowship-program
+  raw_deadline: May 15 (annually)
+  last_verified: null
+  verified_by: null
+- id: nyapati-rao-and-francis-lu-img-fellowship
+  kind: award
+  name: Nyapati Rao and Francis Lu IMG Fellowship
+  organization: AADPRT
+  eligibility: PGY-2+ in approved general or CAP residency
+  audience:
+  - residents
+  focus: IMG professional development and psychiatric education
+  benefits: Mentorship with senior mentor; recognition at AADPRT Annual Meeting
+  img: only
+  img_note: null
+  deadlines:
+  - date: '2026-09-22'
+    type: deadline
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Most explicitly IMG-focused award in US psychiatry training; award at March Annual Meeting
+  url: https://www.aadprt.org/annual-meeting/awards-fellowships/award-detail?awardsid=96
+  raw_deadline: 22-Sep-26 (2027 cycle; 11:59pm CT)
+  last_verified: null
+  verified_by: null
+- id: george-ginsberg-fellowship-awards
+  kind: award
+  name: George Ginsberg Fellowship Awards
+  organization: AADPRT
+  eligibility: PGY-2+ in approved general or CAP residency/fellowship
+  audience:
+  - residents
+  - fellows
+  focus: Recognition of exceptional residents
+  benefits: Recognition at AADPRT Annual Meeting; multiple specialty tracks
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2026-09-22'
+    type: deadline
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Multiple awards given; presented at March Annual Meeting in Orlando
+  url: https://www.aadprt.org/annual-meeting/awards-fellowships/award-detail?awardsid=93
+  raw_deadline: 22-Sep-26 (2027 cycle; 11:59pm CT)
+  last_verified: null
+  verified_by: null
+- id: distinguished-physician-trainee-program
+  kind: award
+  name: Distinguished Physician Trainee Program
+  organization: AAAP
+  eligibility: Residents and trainees interested in addiction psychiatry
+  audience:
+  - residents
+  focus: Addiction psychiatry recognition
+  benefits: Recognition at AAAP Annual Meeting; newsletter and website listing
+  img: 'yes'
+  img_note: null
+  deadlines: []
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Does not include travel awards; travel awards open in early spring
+  url: https://www.aaap.org/membership/distinguished-trainee-program/
+  raw_deadline: Mid-January to end of March
+  last_verified: null
+  verified_by: null
+- id: nida-aaap-mentor-facilitated-training-award
+  kind: award
+  name: NIDA-AAAP Mentor-Facilitated Training Award
+  organization: AAAP
+  eligibility: Trainees interested in substance use disorders (esp. opioid use disorder)
+  audience:
+  - residents
+  focus: SUD dissemination and implementation
+  benefits: One-year award with mentorship; funding
+  img: 'yes'
+  img_note: null
+  deadlines: []
+  deadline_recurring: 09-30
+  deadline_estimate: null
+  notes: For 2026 cycle - verify with AAAP; previous deadline was Sept 30, 2024
+  url: https://www.aaap.org/fellowship/nida-aaap-mentor-facilitated-training-award/
+  raw_deadline: ~September 30 (annually)
+  last_verified: null
+  verified_by: null
+- id: resident-psychiatric-educator-award
+  kind: award
+  name: Resident Psychiatric Educator Award
+  organization: Association for Academic Psychiatry (AAP)
+  eligibility: PGY-3+ with promise as educators/scholars
+  audience:
+  - residents
+  focus: Academic psychiatry education
+  benefits: Complimentary registration (2 meetings); hotel/meal reimbursement (Year 1); AAP membership + journal; mentoring
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-04-01'
+    type: deadline
+    label: null
+  - date: '2027-01-02'
+    type: opens
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Max 8 awardees annually; 2-year award; portal re-opens January 2, 2027; 1 nomination per institution
+  url: https://www.academicpsychiatry.org/resident-psychiatric-educator-award/
+  raw_deadline: 1-Apr-27 (2027 award; portal opens Jan 2, 2027)
+  last_verified: null
+  verified_by: null
+- id: aap-educational-scholarship-grant
+  kind: award
+  name: AAP Educational Scholarship Grant
+  organization: Association for Academic Psychiatry (AAP)
+  eligibility: Junior faculty education scholars
+  audience:
+  - early career
+  focus: Academic career development in education
+  benefits: Funding for education-focused scholarly projects
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-01-29'
+    type: deadline
+    label: null
+  - date: '2026-11-13'
+    type: opens
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Applications OPEN (opened Nov 13, 2026); up to US$6,000; PI must be AAP member; decisions Apr 2027
+  url: https://www.academicpsychiatry.org/educational-scholarship-award/
+  raw_deadline: 29-Jan-27 (OPEN since Nov 13, 2026)
+  last_verified: null
+  verified_by: null
+- id: aacap-pilot-research-award
+  kind: award
+  name: AACAP Pilot Research Award
+  organization: AACAP
+  eligibility: CAP fellows and early career faculty; 2 years post-training research experience
+  audience:
+  - fellows
+  - early career
+  focus: Early-stage CAP research
+  benefits: $15,000 award; research presented at AACAP Annual Meeting
+  img: 'yes'
+  img_note: null
+  deadlines: []
+  deadline_recurring: 04-01
+  deadline_estimate: null
+  notes: Special track for Attention Disorders and Learning Disabilities also available
+  url: https://www.aacap.org/AACAP/Awards/Resident_and_ECP_Awards/AACAP_Pilot_Research_Award.aspx
+  raw_deadline: ~April 1 (annually)
+  last_verified: null
+  verified_by: null
+- id: nida-aacap-resident-training-award-in-substance-use-disorder
+  kind: award
+  name: NIDA AACAP Resident Training Award in Substance Use Disorders
+  organization: AACAP
+  eligibility: Residents with interest in SUD training
+  audience:
+  - residents
+  focus: Substance use disorder training
+  benefits: Up to $10,000 program support; travel to AACAP Annual Meeting + NIDA CTN Meeting; $2,000 mentor stipend
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2026-11-10'
+    type: deadline
+    label: null
+    time: 11:59pm EST
+    note: past cycle
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: 2026 deadline was Nov 10, 2026 (passed); PGY-2+; poster at 2027 Annual Meeting NYC Oct 25–30, 2027
+  url: https://www.aacap.org/AACAP/Awards/Resident_and_ECP_Awards/AACAP_Resident_Training_Award_in_SUDs.aspx
+  raw_deadline: 10-Nov-26, 11:59pm EST (CLOSED; next cycle TBA, ~Nov 2027)
+  last_verified: null
+  verified_by: null
+- id: aacap-resident-advocacy-scholar
+  kind: award
+  name: AACAP Resident Advocacy Scholar
+  organization: AACAP
+  eligibility: Current or rising child and adolescent psychiatry fellows
+  audience:
+  - fellows
+  focus: Advocacy
+  benefits: Four-week elective experience in Washington, D.C. The advocacy scholar must secure his or her own housing, if
+    necessary. A stipend of $2,000 is provided to offset living expenses.
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2026-10-09'
+    type: deadline
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: If interested in applying to the 2027 cohort, please submit a one-page statement of interest, updated CV, letter
+    of recommendation from an AACAP member, and a letter of support from your program director
+  url: https://www.aacap.org/aacap/Medical_Students_and_Residents/Residents_and_Fellows/AACAP_Resident_Scholar_Fellowship.aspx
+  raw_deadline: 9-Oct-26 (2027 cohort; decisions Dec 2026)
+  last_verified: null
+  verified_by: null
+- id: aacap-jeanne-spurlock-md-research-fellowship-in-substance-us
+  kind: award
+  name: AACAP Jeanne Spurlock, MD, Research Fellowship in Substance Use Disorders, supported by the AACAP Campaign for America’s
+    Kids (CFAK)
+  organization: AACAP
+  eligibility: Medical students
+  audience:
+  - medical students
+  focus: Substance use disorders in relation to child and adolescent psychiatry
+  benefits: Up to $4,000 for 12 weeks of summer research under a child and adolescent psychiatrist researcher/mentor Coverage
+    for required attendance to the AACAP 2026 Annual Meeting, October 26 - 31, 2026 in Atlanta, GA, to present their research
+    in a new research poster session. (Complimentary registration,roundtrip airfare, and four nights of hotel lodging, along
+    with reimbursement for up to two ticketed academic programs, in-transit travel, and meals (up to a $92 per diem
+  img: 'no'
+  img_note: No (Applicants must be students enrolled in accredited U.S. medical schools)
+  deadlines:
+  - date: '2026-04-03'
+    type: deadline
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Students are expected to complete 12 consecutive weeks (60 working days at 8 hours per day) of fellowship training
+    during the summer following acceptance into the program
+  url: https://www.aacap.org/AACAP/Awards/Medical_Students_Awards/Spurlock_Research_Fellowship.aspx
+  raw_deadline: '2026-04-03'
+  last_verified: null
+  verified_by: null
+- id: aacap-mentorship-grants-for-medical-students-mgms
+  kind: award
+  name: AACAP Mentorship Grants for Medical Students (MGMS)
+  organization: AACAP
+  eligibility: Medical students
+  audience:
+  - medical students
+  focus: Introduction into the field of child and adolescent psychiatry
+  benefits: A reimbursable post-meeting payment of up to $1,200 to attend the 2026 Annual Meeting Participation in SEVEN AACAP
+    Annual Meeting sessions, including a Life Member co-sponsored session, the two-day Mentorship Program, and the Opening
+    Plenary
+  img: 'no'
+  img_note: No (Applicants must be enrolled in a medical school in the United States beginning July 2026 and at the time of
+    the AACAP Annual Meeting in October 2026)
+  deadlines:
+  - date: '2026-06-02'
+    type: deadline
+    label: null
+    note: past cycle
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: 'Application process: Curriculum Vitae Personal statement articulating a compelling reason for wanting to attend
+    the Annual Meeting Letter of support from a faculty member or mentor'
+  url: https://www.aacap.org/AACAP/Awards/Medical_Students_Awards/Life_Members_Mentorship_Grants.aspx
+  raw_deadline: Closed (2026 deadline Jun 2, 2026); 2027 period opens Spring 2027
+  last_verified: null
+  verified_by: null
+- id: upcoming-opportunities-for-residents-fellows-and-early-caree
+  kind: award
+  name: Upcoming Opportunities for Residents, Fellows, and Early Career Psychiatrists
+  organization: AACAP
+  eligibility: null
+  audience: []
+  focus: null
+  benefits: null
+  img: null
+  img_note: null
+  deadlines: []
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: null
+  url: https://www.aacap.org/aacap/Awards/Resident_and_ECP_Awards/Awards_RECP_Home.aspx?hkey=f84966f5-d532-49fa-a0e6-ef0d4d51bae4
+  raw_deadline: ''
+  last_verified: null
+  verified_by: null
+  hidden: true
+- id: aacap-monitor-program
+  kind: award
+  name: AACAP Monitor Program
+  organization: AACAP
+  eligibility: Medical students, residents, fellows
+  audience:
+  - medical students
+  - residents
+  - fellows
+  focus: Introduction into the field of child and adolescent psychiatry
+  benefits: FREE registration for all residents, trainees, and medical students Six days of scientific content given by the
+    top experts in the field Customized programming, including a mentorship program Networking opportunities with presenters
+    and peers
+  img: 'yes'
+  img_note: Yes (must be an AACAP member)
+  deadlines: []
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Watch the Monitor Orientation Webinar
+  url: https://www.aacap.org/AACAP/CME_and_Meetings/Annual_Meeting/66th_Annual_Meeting/Monitors_19.aspx
+  raw_deadline: Registration for the Monitor Program will open on August 1 for AACAP members and on August 8 for nonmembers
+  last_verified: null
+  verified_by: null
+- id: lois-t-flaherty-best-paper-and-best-poster-awards
+  kind: award
+  name: Lois T. Flaherty Best Paper and Best Poster Awards
+  organization: American Society for Adolescent Psychiatry (ASAP)
+  eligibility: Residents, students, and fellows in adolescent psychiatry
+  audience:
+  - residents
+  - fellows
+  focus: Scholarly work in adolescent psychiatry
+  benefits: Recognition at AACAP Annual Meeting
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-01-31'
+    type: deadline
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Submission through ASAP portal; paper $1,000, poster $500 + comp registration; one entry per category
+  url: https://www.adolescentpsychiatry.org/resident-awards
+  raw_deadline: 31-Jan-27 (2027 cycle; paper and poster)
+  last_verified: null
+  verified_by: null
+- id: travel-fellowship-awards-early-career-investigator
+  kind: award
+  name: Travel Fellowship Awards - Early Career Investigator
+  organization: Society of Biological Psychiatry (SOBP)
+  eligibility: Residents and early career investigators (within 10 years of terminal degree/residency)
+  audience:
+  - residents
+  - early career
+  focus: Biological psychiatry research
+  benefits: Travel award to annual meeting; mentor/mentee program; abstract fee waiver
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2026-10-05'
+    type: deadline
+    label: null
+    note: past cycle
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Up to 34 candidates annually; past recipients cannot reapply; deferral policy available
+  url: https://sobp.org/travel-fellowship-award-early-career-investigator-domestic/
+  raw_deadline: 5-Oct-26 (closed; North American and International ECI, for 2027 meeting); next cycle ~early Oct-27 (TBA)
+  last_verified: null
+  verified_by: null
+- id: trainee-travel-grants
+  kind: award
+  name: Trainee Travel Grants
+  organization: Academy of Consultation-Liaison Psychiatry (ACLP)
+  eligibility: Medical students, residents, and fellows in C-L psychiatry
+  audience:
+  - medical students
+  - residents
+  - fellows
+  focus: Consultation-Liaison psychiatry career development
+  benefits: Travel cost support to attend November annual meeting
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2026-07-01'
+    type: deadline
+    label: null
+  - date: '2026-04-01'
+    type: opens
+    label: null
+  - date: '2027-07-01'
+    type: deadline
+    label: null
+    tentative: true
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Number/amount set by ACLP Board yearly; must attend Annual Meeting in person; preference to abstract submitters,
+    senior trainees, first-time attendees; Webb Fellows ineligible
+  url: https://clpsychiatry.org/about-aclp/awards/travel-grant/
+  raw_deadline: 1-Jul-26 (2026 cycle; opened 1-Apr-26; closed); 2027 ~1-Jul-27 TBA
+  last_verified: null
+  verified_by: null
+- id: william-webb-fellowship-program
+  kind: award
+  name: William Webb Fellowship Program
+  organization: Academy of Consultation-Liaison Psychiatry (ACLP)
+  eligibility: PGY-4+ residents, C-L fellows, or 1st yr post-fellowship; ACLP member; attended >=1 ACLP Annual Meeting
+  audience:
+  - residents
+  - fellows
+  focus: C-L psychiatry leadership and career development
+  benefits: Mentoring, networking, ACLP leadership involvement
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2026-07-01'
+    type: deadline
+    label: null
+  - date: '2027-07-01'
+    type: deadline
+    label: null
+    tentative: true
+  - date: '2027-05-01'
+    type: opens
+    label: null
+    tentative: true
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Application through ACLP website
+  url: https://clpsychiatry.org/about-aclp/awards/webb-fship/
+  raw_deadline: 1-Jul-26 (2026 cycle; closed); 2027 ~1-Jul-27 (opens ~1-May-27) TBA
+  last_verified: null
+  verified_by: null
+- id: aclp-fellowship-faclp
+  kind: award
+  name: ACLP Fellowship (FACLP)
+  organization: Academy of Consultation-Liaison Psychiatry (ACLP)
+  eligibility: Full ACLP member >=6 consecutive yrs; >=3 Annual Meetings in last 5 yrs; sponsored by 2 Fellows
+  audience:
+  - fellows
+  focus: C-L psychiatry leadership/service
+  benefits: Fellowship designation (FACLP); recognition of excellence in field
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2026-07-01'
+    type: deadline
+    label: null
+  - date: '2026-03-16'
+    type: opens
+    label: null
+  - date: '2027-07-01'
+    type: deadline
+    label: null
+    tentative: true
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Nomination-based; active participation and exemplary contributions required
+  url: https://clpsychiatry.org/about-aclp/awards/faclp/
+  raw_deadline: 1-Jul-26 (2026 cycle; opened 16-Mar-26; closed); 2027 ~1-Jul-27 TBA
+  last_verified: null
+  verified_by: null
+- id: travel-awards
+  kind: award
+  name: Travel Awards
+  organization: American College of Neuropsychopharmacology (ACNP)
+  eligibility: Early career investigators and terminal year trainees in neuropsychopharmacology
+  audience:
+  - residents
+  - early career
+  focus: Neuropsychopharmacology research
+  benefits: Covers travel and meeting costs; ACNP/NIDA and ACNP/AMP BRAD tracks available
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2026-05-14'
+    type: deadline
+    label: null
+    time: 5pm CT
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Applications open ~late Mar annually; notification late July; ACNP members and prior awardees ineligible
+  url: https://acnp.org/annual-meeting/travel-awards/
+  raw_deadline: 14-May-26 (2026 cycle, 5pm CT; closed); 2027 ~mid-May-27 TBA
+  last_verified: null
+  verified_by: null
+- id: apa-resident-recognition-award
+  kind: award
+  name: APA Resident Recognition Award
+  organization: APA
+  eligibility: Outstanding psychiatry residents and fellows (general or CAP)
+  audience:
+  - residents
+  - fellows
+  focus: Clinical excellence, leadership, community service
+  benefits: Recognition at residency graduation; APA certificate
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-03-31'
+    type: deadline
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: One nominee per department; multiple awards nationally; nominee must be APA member
+  url: https://www.psychiatry.org/membership/awards-leadership-opportunities/awards/resident-recognition-award
+  raw_deadline: 31-Mar-27 (annual 31-Mar deadline)
+  last_verified: null
+  verified_by: null
+- id: george-tarjan-award
+  kind: award
+  name: George Tarjan Award
+  organization: APA
+  eligibility: IMG physicians who significantly contributed to IMG integration in American psychiatry
+  audience: []
+  focus: IMG contributions and integration
+  benefits: APA award recognition; named after first IMG APA president
+  img: only
+  img_note: null
+  deadlines:
+  - date: '2027-09-01'
+    type: deadline
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Established 1992; self- or colleague nomination via apply.psychiatry.org (letter + CV)
+  url: https://www.psychiatry.org/membership/awards-leadership-opportunities/awards/tarjan-award
+  raw_deadline: 1-Sep (annually; opens 30-May); next 1-Sep-27
+  last_verified: null
+  verified_by: null
+- id: nimh-outstanding-resident-award-program-orap
+  kind: award
+  name: NIMH Outstanding Resident Award Program (ORAP)
+  organization: NIMH
+  eligibility: PGY-II psychiatry residents with outstanding research potential
+  audience:
+  - residents
+  focus: Research and academic potential
+  benefits: Recognition from NIMH; networking with NIMH researchers
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2026-04-15'
+    type: deadline
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: One nomination per program (training director); winners invited to NIMH program in fall
+  url: https://www.nimh.nih.gov/research/research-conducted-at-nimh/scientific-director/office-of-fellowship-and-training/outstanding-resident-award-program
+  raw_deadline: 15-Apr-26 (2026 cycle)
+  last_verified: null
+  verified_by: null
+- id: henry-nasrallah-award
+  kind: award
+  name: Henry Nasrallah Award
+  organization: American Society of Clinical Psychopharmacology (ASCP)
+  eligibility: Early career researchers in clinical psychopharmacology
+  audience:
+  - early career
+  focus: Psychiatric neuroscience / clinical psychopharmacology
+  benefits: Recognition of contributions to psychiatric neuroscience
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-01-27'
+    type: deadline
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: $2,500 honorarium + $1,000 travel; must attend ASCP 2027 (Chicago, 1–4 Jun-27); nomination letter + CV
+  url: https://ascpp.org/the-henry-nasrallah-award/
+  raw_deadline: 27-Jan-27 (2027 cycle)
+  last_verified: null
+  verified_by: null
+- id: research-colloquium-for-junior-psychiatrist-investigators
+  kind: award
+  name: Research Colloquium for Junior Psychiatrist Investigators
+  organization: APA
+  eligibility: Early career psychiatrists (~resident through ~5 years post-residency)
+  audience:
+  - residents
+  - early career
+  focus: Research career development and mentorship
+  benefits: Two-day immersive research experience; senior mentors; grantsmanship training; networking
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2027-01-05'
+    type: deadline
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: US and international participants welcome
+  url: https://www.psychiatry.org/psychiatrists/research/research-colloquium-for-junior-psychiatrist-invest
+  raw_deadline: 5-Jan-27 (2027 cycle; 11:59pm ET)
+  last_verified: null
+  verified_by: null
+- id: gap-fellowship
+  kind: award
+  name: GAP Fellowship
+  organization: Group for the Advancement of Psychiatry (GAP)
+  eligibility: PGY-2+ as of 1-Jul-26 with >=2 yrs training left; US/Canada programs, 1 resident + 1 fellow per program
+  audience:
+  - residents
+  - fellows
+  focus: Psychiatric think tank / leadership development
+  benefits: Two-year participation in GAP working groups; engagement with national leaders
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2026-10-01'
+    type: deadline
+    label: null
+  - date: '2026-12-15'
+    type: notification
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Offered every two years; founded 1957
+  url: https://www.ourgap.org/gap-fellowship
+  raw_deadline: 1-Oct-26 (2027-28 cycle; closed; selection Nov-26, notification by 15-Dec-26); next cycle ~Oct-28
+  last_verified: null
+  verified_by: null
+- id: aagp-scholars-program-for-residents
+  kind: award
+  name: AAGP Scholars Program for Residents
+  organization: American Academy for Geriatric Psychiatry (AAGP)
+  eligibility: Medical students and PGY1-3 residents interested in geriatric psychiatry fellowship; residents once only
+  audience:
+  - medical students
+  - residents
+  - fellows
+  focus: Geriatric psychiatry career development
+  benefits: Scholarship funding for AAGP Annual Meeting; dedicated trainee programming
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2025-10-03'
+    type: deadline
+    label: null
+    note: past cycle
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: 'Additional awards: Trainee Travel Award, Dlin/Fischer Award, Early Career Researcher Mentee Award'
+  url: https://aagponline.org/education-events/scholars-program/
+  raw_deadline: '2027 cycle: applications open August 2026 (exact deadline TBA; 2026 cycle was 3-Oct-25)'
+  last_verified: null
+  verified_by: null
+- id: rappeport-fellowship
+  kind: award
+  name: Rappeport Fellowship
+  organization: AAPL
+  eligibility: Residents who are currently PGY-3 in a general program, or PGY-4 in a child or geriatric subspecialty training
+    program and who will begin their final year of training in July 2026
+  audience:
+  - residents
+  focus: Interests in psychiatry and the law to develop their knowledge and skills
+  benefits: Winners must attend the Annual Meeting and Forensic Psychiatry Review Course
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2026-04-01'
+    type: deadline
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: A total of up to six Rappeport Fellowships will be offered in 2026 (fewer may be selected at the discretion of the
+    selection committee)
+  url: https://aapl.org/rappeport-fellowship/
+  raw_deadline: '2026-04-01'
+  last_verified: null
+  verified_by: null
+- id: charles-dike-scholarship
+  kind: award
+  name: Charles Dike Scholarship
+  organization: AAPL
+  eligibility: 'Completed Forensic Fellowship Program • Current AAPL member • Within three (3) years of completing fellowship,
+    i.e. early career • Demonstrated activity in AAPL and contributions to the field of forensic psychiatry. (Examples include:
+    serving on an AAPL committee or presentation at the Annual Meeting, including a poster; documented scholarship related
+    to forensic psychiatry; publication in JAAPL or any other peer-reviewed Journal would be an asset • Must identify as a
+    person of color from a racial/ethnic group underrepresented in AAPL'
+  audience:
+  - fellows
+  - early career
+  focus: Advance diversity, equity and inclusion in the field of Forensic Psychiatry
+  benefits: Cover the cost of Annual Meeting registration and hotel charges
+  img: 'yes'
+  img_note: null
+  deadlines:
+  - date: '2026-06-01'
+    type: deadline
+    label: null
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: Awarded to two candidates each year
+  url: https://aapl.org/dike-scholarship/
+  raw_deadline: '2026-06-01'
+  last_verified: null
+  verified_by: null
+- id: fellowships-at-auschwitz-for-the-study-of-professional-ethic
+  kind: award
+  name: Fellowships at Auschwitz for the Study of Professional Ethics (FASPE)
+  organization: Auschwitz for the Study of Professional Ethics
+  eligibility: 1) are enrolled in an MD or DO program (or equivalent) at the time of their application and anticipate completion
+    of at least one clinical year prior to the start of the fellowship; OR 2) are enrolled in a residency program
+  audience:
+  - medical students
+  - fellows
+  focus: Professional ethics and ethical leadership
+  benefits: Fellows spend two weeks in Berlin and Poland, where they visit key sites of Nazi history and participate in daily
+    seminars led by specialized faculty. The program couples the power of place with academic rigor and many informal opportunities
+    for creative exchange.
+  img: 'yes'
+  img_note: Yes (please see eligibility)
+  deadlines:
+  - date: '2027-01-03'
+    type: deadline
+    label: null
+    time: 11:59pm ET
+  - date: '2027-01-10'
+    type: deadline
+    label: Recommendation letters
+  deadline_recurring: null
+  deadline_estimate: null
+  notes: FASPE Medical awards fellowships to 13 to 16 medical students and residents
+  url: https://www.faspe-ethics.org/medical/
+  raw_deadline: 3-Jan-27 (2027 cycle, 11:59pm ET; recommendations due 10-Jan-27)
+  last_verified: null
+  verified_by: null

@@ -1,0 +1,79 @@
+name: Monthly newsletter
+# On the 3rd: builds the digest, schedules it in Kit for the 5th at 9am ET, and opens an issue with the preview.
+# Closing that issue before the send time cancels the email. Doing nothing lets it go out.
+on:
+  schedule:
+    - cron: "41 14 3 * *"
+  issues:
+    types: [closed]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Only build and open a preview issue, don't schedule"
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  schedule:
+    if: github.event_name != 'issues'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Build and schedule
+        id: nl
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ] || [ -z "$KIT_API_KEY" ]; then
+            python scripts/newsletter.py build
+            echo "mode=preview" >> "$GITHUB_OUTPUT"
+          else
+            python scripts/newsletter.py schedule
+            echo "mode=scheduled" >> "$GITHUB_OUTPUT"
+          fi
+          echo "file=newsletter/$(date +%Y-%m)" >> "$GITHUB_OUTPUT"
+      - name: Open the preview issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          F=${{ steps.nl.outputs.file }}
+          SUBJECT=$(python -c "import json;print(json.load(open('$F.json'))['subject'])")
+          gh label create newsletter --color 1f4e4a --force >/dev/null
+          if [ "${{ steps.nl.outputs.mode }}" = "scheduled" ]; then
+            HEAD="**Sends ${{ steps.nl.outputs.send_at }}.** Close this issue before then to cancel. Do nothing and it goes out.
+
+          <!-- broadcast:${{ steps.nl.outputs.broadcast_id }} send_at:${{ steps.nl.outputs.send_at_iso }} -->"
+          else
+            HEAD="**Preview only, not scheduled.** (No Kit key set, or a dry run.)"
+          fi
+          { echo "$HEAD"; echo; echo "**Subject:** $SUBJECT"; echo; echo "---"; cat "$F.html"; } > body.md
+          gh issue create --title "Newsletter: $SUBJECT" --label newsletter --body-file body.md
+
+  cancel:
+    if: github.event_name == 'issues' && contains(github.event.issue.labels.*.name, 'newsletter')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Unschedule the email
+        env:
+          KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
+          BODY: ${{ github.event.issue.body }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ID=$(printf '%s' "$BODY" | grep -o 'broadcast:[0-9]*' | head -n1 | cut -d: -f2)
+          AT=$(printf '%s' "$BODY" | grep -o 'send_at:[^ ]*' | head -n1 | cut -d: -f2-)
+          if [ -n "$ID" ] && python scripts/newsletter.py cancel "$ID" --send-at "$AT" | grep -q unscheduled; then
+            gh issue comment ${{ github.event.issue.number }} --body "Cancelled: this month's email will not be sent. It is saved as a draft in Kit."
+          fi

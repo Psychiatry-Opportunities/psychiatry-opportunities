@@ -1,0 +1,1229 @@
+# Edited through pull requests. Original sheet values kept in raw_* fields.
+- id: aadprt-2026
+  kind: conference
+  series: AADPRT
+  edition: 2026
+  name: AADPRT 2026
+  organization: Psych Residency Training
+  start_date: '2026-03-02'
+  end_date: '2026-03-06'
+  location: Orlando, FL
+  deadlines:
+  - date: '2025-09-17'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.aadprt.org/annual-meeting/
+  raw_dates: March 2–6, 2026
+  raw_deadline: 17-Sep-25
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: true
+- id: annual-assembly-of-hospice-palliative-care-2026
+  kind: conference
+  series: Annual Assembly of Hospice & Palliative Care
+  edition: 2026
+  name: Annual Assembly of Hospice & Palliative Care 2026
+  organization: American Academy of Hospice and Palliative Medicine / Hospice and Palliative Nurses Association
+  start_date: '2026-03-04'
+  end_date: '2026-03-07'
+  location: San Diego, CA
+  deadlines:
+  - date: '2025-10-14'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://aahpm.org/education-events/annual-assembly/
+  raw_dates: March 4–7, 2026
+  raw_deadline: 14-Oct-25
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: painconnect-2026
+  kind: conference
+  series: PainConnect
+  edition: 2026
+  name: PainConnect 2026
+  organization: American Academy of Pain Medicine (AAPM)
+  start_date: '2026-03-05'
+  end_date: '2026-03-08'
+  location: Salt Lake City, UT
+  deadlines:
+  - date: '2025-11-11'
+    type: deadline
+    label: null
+  - date: '2026-01-04'
+    type: deadline
+    label: Late-breaking
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://painconnect.org/
+  raw_dates: March 5–8, 2026
+  raw_deadline: '11-Nov-25 ; Late-breaking: 4-Jan-26'
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: usasp-2026
+  kind: conference
+  series: USASP
+  edition: 2026
+  name: USASP 2026
+  organization: United States Association for the Study of Pain
+  start_date: '2026-03-23'
+  end_date: '2026-03-26'
+  location: Philadelphia, PA
+  deadlines:
+  - date: '2025-12-05'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.usasp.org/2026annualmeeting
+  raw_dates: Mar 23–26, 2026
+  raw_deadline: December 5 2025
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: asam-2026
+  kind: conference
+  series: ASAM
+  edition: 2026
+  name: ASAM 2026
+  organization: Addiction Medicine
+  start_date: '2026-04-23'
+  end_date: '2026-04-26'
+  location: San Diego, CA
+  deadlines:
+  - date: '2026-01-23'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://annualconference.asam.org/
+  raw_dates: Apr 23–26, 2026
+  raw_deadline: 23-Jan-26
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: true
+- id: sspc-2026
+  kind: conference
+  series: SSPC
+  edition: 2026
+  name: SSPC 2026
+  organization: Culture and Psychiatry
+  start_date: '2026-04-23'
+  end_date: '2026-04-25'
+  location: Detroit, MI
+  deadlines: []
+  deadline_estimate: 2026-10
+  no_abstracts: false
+  url: https://psychiatryandculture.com/47th-annual-mtg
+  raw_dates: Apr 23–25, 2026
+  raw_deadline: Oct-26 (Estimated)
+  raw_status: Closed (47th Annual Mtg held Apr 2026); abstract deadline needs review
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: sobp-2026
+  kind: conference
+  series: SOBP
+  edition: 2026
+  name: SOBP 2026
+  organization: Biological Psychiatry
+  start_date: '2026-04-30'
+  end_date: '2026-05-02'
+  location: New York City, NY
+  deadlines:
+  - date: '2025-11-22'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://sobp.org/2026-sobp-annual-meeting/
+  raw_dates: Apr 30–May 2, 2026
+  raw_deadline: 22-Nov-25
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: true
+- id: aapdpp-2026
+  kind: conference
+  series: AAPDPP
+  edition: 2026
+  name: AAPDPP 2026
+  organization: American Academy of Psychodynamic Psychiatry and Psychoanalysis
+  start_date: '2026-05-02'
+  end_date: '2026-05-03'
+  location: Virtual
+  deadlines: []
+  deadline_estimate: null
+  no_abstracts: true
+  url: https://aapdp.org/meetings/
+  raw_dates: May 2–3, 2026
+  raw_deadline: N/A
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: apa-2026
+  kind: conference
+  series: APA
+  edition: 2026
+  name: APA 2026
+  organization: American Psychiatric Assoc.
+  start_date: '2026-05-16'
+  end_date: '2026-05-20'
+  location: San Francisco, CA
+  deadlines:
+  - date: '2025-09-11'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.psychiatry.org/psychiatrists/meetings/annual-meeting
+  raw_dates: May 16–20, 2026
+  raw_deadline: 11-Sep-25
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: true
+- id: ascp-2026
+  kind: conference
+  series: ASCP
+  edition: 2026
+  name: ASCP 2026
+  organization: Clinical Psychopharmacology
+  start_date: '2026-05-26'
+  end_date: '2026-05-29'
+  location: Miami Beach, FL
+  deadlines:
+  - date: '2026-01-28'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://ascpp.org/ascp-meetings/ascp-annual-meeting/
+  raw_dates: May 26–29, 2026
+  raw_deadline: 28-Jan-26
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: brain-congress-2026
+  kind: conference
+  series: BRAIN congress
+  edition: 2026
+  name: BRAIN congress 2026
+  organization: Independent
+  start_date: '2026-06-03'
+  end_date: '2026-06-06'
+  location: Porto Alegre, Brazil
+  deadlines:
+  - date: '2026-03-10'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://braincongress.com.br/site/brain2026/trabalhos-cientificos
+  raw_dates: June 3-6, 2026
+  raw_deadline: 2026-Mar-10
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: psych-elevate-2026
+  kind: conference
+  series: Psych Elevate
+  edition: 2026
+  name: Psych Elevate 2026
+  organization: HMP Global
+  start_date: '2026-06-03'
+  end_date: '2026-06-06'
+  location: Las Vegas, NV
+  deadlines:
+  - date: '2026-04-13'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.hmpglobalevents.com/psych-congress-elevate
+  raw_dates: Jun 3–6, 2026
+  raw_deadline: 13-Apr-26
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: cpdd-2026
+  kind: conference
+  series: CPDD
+  edition: 2026
+  name: CPDD 2026
+  organization: Drug Dependence
+  start_date: '2026-06-13'
+  end_date: '2026-06-18'
+  location: Portland, OR
+  deadlines:
+  - date: '2025-12-04'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://cpdd.org/meetings/current-meeting/
+  raw_dates: Jun 13–18, 2026
+  raw_deadline: 4-Dec-25
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: true
+- id: sdmh-2026
+  kind: conference
+  series: SDMH
+  edition: 2026
+  name: SDMH 2026
+  organization: Society for Digital Mental Health
+  start_date: '2026-06-15'
+  end_date: '2026-06-16'
+  location: Virtual
+  deadlines:
+  - date: '2026-03-13'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://societydmh.org/2026-annual-meeting/
+  raw_dates: June 15-16, 2026
+  raw_deadline: 13-Mar-26
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: cinp-2026
+  kind: conference
+  series: CINP
+  edition: 2026
+  name: CINP 2026
+  organization: Neuropsychopharmacology
+  start_date: '2026-06-26'
+  end_date: '2026-06-29'
+  location: Glasgow, UK
+  deadlines:
+  - date: '2026-01-12'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://cinp.org/congress
+  raw_dates: Jun 26–29, 2026
+  raw_deadline: 12-Jan-26
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: wfsbp-2026
+  kind: conference
+  series: WFSBP
+  edition: 2026
+  name: WFSBP 2026
+  organization: Biological Psychiatry
+  start_date: '2026-08-27'
+  end_date: '2026-08-30'
+  location: Jaipur, India
+  deadlines:
+  - date: '2026-03-31'
+    type: deadline
+    label: Symposia
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.wfsbp-congress.org/
+  raw_dates: Aug 27–30, 2026
+  raw_deadline: 31-Mar-26 (Symposia)
+  raw_status: Closed; abstract deadline field needs review (see Change Log)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: psych-congress-2026
+  kind: conference
+  series: Psych Congress
+  edition: 2026
+  name: Psych Congress '26
+  organization: HMP Global
+  start_date: '2026-09-15'
+  end_date: '2026-09-19'
+  location: New Orleans, LA
+  deadlines:
+  - date: '2026-08-07'
+    type: deadline
+    label: Posters
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.hmpglobalevents.com/psych-congress
+  raw_dates: Sep 15–19, 2026
+  raw_deadline: 7-Aug-26 (Posters)
+  raw_status: Closed (deadline was 7-Aug-26)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: istss-2026
+  kind: conference
+  series: ISTSS
+  edition: 2026
+  name: ISTSS 2026
+  organization: Traumatic Stress Studies
+  start_date: '2026-09-23'
+  end_date: '2026-09-26'
+  location: San Antonio, TX
+  deadlines:
+  - date: '2026-02-17'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://istss.org/annual-meeting-hub/
+  raw_dates: Sep 23–26, 2026
+  raw_deadline: 17-Feb-26
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: wpa-2026
+  kind: conference
+  series: WPA
+  edition: 2026
+  name: WPA 2026
+  organization: World Psychiatric Assoc.
+  start_date: '2026-09-23'
+  end_date: '2026-09-26'
+  location: Stockholm, Sweden
+  deadlines:
+  - date: '2026-03-23'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://wcp-congress.com/
+  raw_dates: Sep 23–26, 2026
+  raw_deadline: 23-Mar-26
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: isbd-2026
+  kind: conference
+  series: ISBD
+  edition: 2026
+  name: ISBD 2026
+  organization: Bipolar Disorders
+  start_date: '2026-09-28'
+  end_date: '2026-09-30'
+  location: Vancouver, Canada
+  deadlines:
+  - date: '2026-01-27'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.isbd.org/annual-conference
+  raw_dates: Sep 28–30, 2026
+  raw_deadline: 27-Jan-26
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: isam-2026
+  kind: conference
+  series: ISAM
+  edition: 2026
+  name: ISAM 2026
+  organization: Addiction Medicine
+  start_date: '2026-10-01'
+  end_date: '2026-10-03'
+  location: Rotterdam, NL
+  deadlines:
+  - date: '2026-03-21'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.isam2026rotterdam.org/
+  raw_dates: Oct 1–3, 2026
+  raw_deadline: 21-Mar-26
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: true
+- id: nndc-2026
+  kind: conference
+  series: NNDC
+  edition: 2026
+  name: NNDC 2026
+  organization: Depression Centers
+  start_date: '2026-10-19'
+  end_date: '2026-10-20'
+  location: Austin, TX
+  deadlines: []
+  deadline_estimate: 2026-08
+  no_abstracts: false
+  url: https://nndc.org/nndc-annual-conference/
+  raw_dates: Oct 19–20, 2026
+  raw_deadline: Aug-26 (Estimated)
+  raw_status: Closed (poster abstract submission closed)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: ecnp-2026
+  kind: conference
+  series: ECNP
+  edition: 2026
+  name: ECNP 2026
+  organization: European Neuropsychopharm
+  start_date: '2026-10-10'
+  end_date: '2026-10-13'
+  location: Munich, Germany
+  deadlines:
+  - date: '2026-05-07'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.ecnp.eu/congress2026/
+  raw_dates: Oct 10–13, 2026
+  raw_deadline: 7-May-26
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: mgh-psychopharm-2026
+  kind: conference
+  series: MGH Psychopharm
+  edition: 2026
+  name: MGH Psychopharm
+  organization: Mass Gen / Harvard
+  start_date: '2026-10-16'
+  end_date: '2026-10-18'
+  location: Boston, MA
+  deadlines: []
+  deadline_estimate: null
+  no_abstracts: true
+  url: https://lms.mghcme.org/Psychopharm2026
+  raw_dates: Oct 16-18, 2026
+  raw_deadline: N/A (CME)
+  raw_status: N/A (CME course, no abstracts)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: masterpsych-2026
+  kind: conference
+  series: MasterPsych
+  edition: 2026
+  name: MasterPsych 2026
+  organization: American Physician Inst.
+  start_date: '2026-10-19'
+  end_date: '2026-10-22'
+  location: Newport Beach, CA
+  deadlines: []
+  deadline_estimate: null
+  no_abstracts: true
+  url: https://www.masterpsych.com/psychiatry-conference/
+  raw_dates: Oct 19–22, 2026
+  raw_deadline: N/A (CME)
+  raw_status: N/A (CME course, no abstracts)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: nacct-2026
+  kind: conference
+  series: NACCT
+  edition: 2026
+  name: NACCT 2026
+  organization: Clinical Toxicology
+  start_date: '2026-10-21'
+  end_date: '2026-10-25'
+  location: San Diego, CA
+  deadlines:
+  - date: '2026-05-04'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.clintox.org/nacct
+  raw_dates: Oct 21–25, 2026
+  raw_deadline: 4-May-26
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: aacap-2026
+  kind: conference
+  series: AACAP
+  edition: 2026
+  name: AACAP 2026
+  organization: Child & Adolescent
+  start_date: '2026-10-26'
+  end_date: '2026-10-31'
+  location: Atlanta, GA
+  deadlines:
+  - date: '2026-06-04'
+    type: deadline
+    label: Late Posters
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.aacap.org/AnnualMeeting-2026
+  raw_dates: Oct 26–31, 2026
+  raw_deadline: 4-Jun-26 (Late Posters)
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: aapl-2026
+  kind: conference
+  series: AAPL
+  edition: 2026
+  name: AAPL 2026
+  organization: Psychiatry and the Law
+  start_date: '2026-10-26'
+  end_date: '2026-11-01'
+  location: Tampa, FL
+  deadlines:
+  - date: '2026-04-15'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://aapl.org/annual-meeting/
+  raw_dates: Oct 26–Nov 1, 2026
+  raw_deadline: april 15 2026
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: nei-fall-2026
+  kind: conference
+  series: NEI Fall
+  edition: 2026
+  name: NEI Fall 2026
+  organization: Neuroscience Ed. Institute
+  start_date: '2026-11-05'
+  end_date: '2026-11-08'
+  location: Colorado Springs, CO
+  deadlines:
+  - date: '2026-08-03'
+    type: deadline
+    label: Posters
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.neiglobal.com/Default.aspx?tabname=CNGOverview
+  raw_dates: Nov 5–8, 2026
+  raw_deadline: 3-Aug-26 (Posters)
+  raw_status: Closed (poster deadline was 3-Aug-26)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: aamc-lsl-2026
+  kind: conference
+  series: AAMC LSL
+  edition: 2026
+  name: AAMC LSL 2026
+  organization: Assoc. American Med Col.
+  start_date: '2026-11-06'
+  end_date: '2026-11-10'
+  location: Anaheim, CA
+  deadlines:
+  - date: '2025-12-01'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.aamc.org/learn-network/learn-serve-lead
+  raw_dates: Nov 6–10, 2026
+  raw_deadline: 1-Dec-25
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: aaap-2026
+  kind: conference
+  series: AAAP
+  edition: 2026
+  name: AAAP 2026
+  organization: Addiction Psychiatry
+  start_date: '2026-11-12'
+  end_date: '2026-11-15'
+  location: Memphis, TN
+  deadlines:
+  - date: '2026-07-17'
+    type: deadline
+    label: Posters
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.aaap.org/training-events/annual-meeting/2026-annual-meeting-and-scientific-symposium/
+  raw_dates: Nov 12–15, 2026
+  raw_deadline: 17-Jul-26 (Posters)
+  raw_status: Closed (all submissions closed)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: abct-2026
+  kind: conference
+  series: ABCT
+  edition: 2026
+  name: ABCT 2026
+  organization: Behavioral/Cognitive Therapy
+  start_date: '2026-11-12'
+  end_date: '2026-11-15'
+  location: Baltimore, MD
+  deadlines:
+  - date: '2026-03-13'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.abct.org/2026-convention/
+  raw_dates: Nov 12–15, 2026
+  raw_deadline: 13-Mar-26
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: aclp-2026
+  kind: conference
+  series: ACLP
+  edition: 2026
+  name: ACLP 2026
+  organization: Consultation-Liaison
+  start_date: '2026-11-18'
+  end_date: '2026-11-21'
+  location: San Diego, CA
+  deadlines:
+  - date: '2026-04-01'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://clpsychiatry.org/annual-meetings/
+  raw_dates: Nov 18–21, 2026
+  raw_deadline: april 1 2026
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: acnp-2027
+  kind: conference
+  series: ACNP
+  edition: 2027
+  name: ACNP 2027
+  organization: Neuropsychopharmacology
+  start_date: '2027-01-10'
+  end_date: '2027-01-13'
+  location: San Diego, CA
+  deadlines:
+  - date: '2026-08-27'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://acnp.org/annual-meeting/
+  raw_dates: Jan 10–13, 2027
+  raw_deadline: 27-Aug-26
+  raw_status: Closed (deadline was 27-Aug-26)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: acp-2027
+  kind: conference
+  series: ACP
+  edition: 2027
+  name: ACP 2027
+  organization: College of Psychiatrists
+  start_date: '2027-02-17'
+  end_date: '2027-02-21'
+  location: San Diego, CA
+  deadlines: []
+  deadline_estimate: 2026-09
+  no_abstracts: false
+  url: https://www.acpsych.org/meetings-and-news/annual-meeting/future-annual-meetings
+  raw_dates: Feb 17–21, 2027
+  raw_deadline: Sept-26 (Estimated)
+  raw_status: Open (estimated)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: aadprt-2027
+  kind: conference
+  series: AADPRT
+  edition: 2027
+  name: AADPRT 2027
+  organization: Psych Residency Training
+  start_date: '2027-02-28'
+  end_date: '2027-03-04'
+  location: Nashville, TN
+  deadlines:
+  - date: '2026-09-22'
+    type: deadline
+    label: null
+    time: 11:59pm CT
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.aadprt.org/annual-meeting/
+  raw_dates: Feb 28–Mar 4, 2027
+  raw_deadline: 22-Sep-26 (11:59pm CT)
+  raw_status: Closed (deadline was 22-Sep-26); selections announced 2-Nov-26
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: iawmh-2027
+  kind: conference
+  series: International Women's Mental Health Congress
+  edition: 2027
+  name: International Women's Mental Health Congress 2027
+  organization: null
+  start_date: '2027-03-14'
+  end_date: '2027-03-17'
+  location: Sitges (Barcelona), Spain
+  deadlines:
+  - date: '2026-10-30'
+    type: deadline
+    label: Orals/Posters
+  - date: '2026-08-31'
+    type: deadline
+    label: Symposia
+  - date: '2026-12-23'
+    type: deadline
+    label: Undergraduate orals/posters
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://iawmh2027.org/
+  raw_dates: March 14-17, 2027
+  raw_deadline: '30-Oct-26 (Orals/Posters); Symposia & Workshops: 31-Aug-26; Undergraduate orals/posters: 23-Dec-26'
+  raw_status: Closed (Orals/Posters closed 30-Oct-26); Undergraduate orals/posters open until 23-Dec-26
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: anpa-2027
+  kind: conference
+  series: ANPA
+  edition: 2027
+  name: ANPA 2027
+  organization: Neuropsychiatric Assoc.
+  start_date: '2027-03-17'
+  end_date: '2027-03-20'
+  location: Albuquerque, NM
+  deadlines:
+  - date: '2026-10-02'
+    type: deadline
+    label: null
+  - date: '2026-12-20'
+    type: deadline
+    label: Late-breaking
+    time: 11:59pm PT
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://anpaonline.org/
+  raw_dates: march 17-20, 2027
+  raw_deadline: '2-Oct-26; Late-breaking: 20-Dec-26 (11:59pm PT)'
+  raw_status: Late-breaking open until 20-Dec-26 (regular closed 2-Oct-26)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: wadp-2027
+  kind: conference
+  series: WADP
+  edition: 2027
+  name: WADP 2027
+  organization: Dynamic Psychiatry
+  start_date: '2027-03-22'
+  end_date: '2027-03-26'
+  location: Vienna, Austria
+  deadlines:
+  - date: '2026-10-01'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://wadpinternational.com/congress-2027-vienna/
+  raw_dates: Mar 22–26, 2027
+  raw_deadline: 1-Oct-26
+  raw_status: Closed (deadline was 1-Oct-26)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: adaa-2027
+  kind: conference
+  series: ADAA
+  edition: 2027
+  name: ADAA 2027
+  organization: Anxiety & Depression
+  start_date: '2027-04-01'
+  end_date: '2027-04-03'
+  location: Atlanta, GA
+  deadlines:
+  - date: '2026-10-15'
+    type: deadline
+    label: Symposia
+  - date: '2026-12-10'
+    type: deadline
+    label: Posters
+    time: 5pm ET
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://adaa.org/conference/future-past-conferences
+  raw_dates: Apr 1–3, 2027
+  raw_deadline: '15-Oct-26 (Symposia/Workshops/Roundtables/Clinician Sessions); Posters & Therapeutics Pipeline: 10-Dec-26
+    (5pm ET)'
+  raw_status: Open - posters & therapeutics pipeline until 10-Dec-26, 5pm ET (symposia/workshops closed 15-Oct-26)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: epa-2027
+  kind: conference
+  series: EPA
+  edition: 2027
+  name: EPA 2027
+  organization: European Psychiatric Assoc.
+  start_date: '2027-04-03'
+  end_date: '2027-04-06'
+  location: Florence, Italy
+  deadlines:
+  - date: '2026-09-21'
+    type: deadline
+    label: Late-breaking
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://epa-congress.org/
+  raw_dates: Apr 3–6, 2027
+  raw_deadline: 21-Sep-26 (no late-breaking round)
+  raw_status: Closed (deadline was 21-Sep-26, 23:59 CEST)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: asam-2027
+  kind: conference
+  series: ASAM
+  edition: 2027
+  name: ASAM 2027
+  organization: Addiction Medicine
+  start_date: '2027-04-07'
+  end_date: '2027-04-11'
+  location: Minneapolis, MN
+  deadlines: []
+  deadline_estimate: 2027-01
+  no_abstracts: false
+  url: https://www.asam.org/events/live-conferences
+  raw_dates: Apr 7–11, 2027
+  raw_deadline: Jan-27 (Estimated)
+  raw_status: Needs review – date conflict (see Change Log)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: sirs-2027
+  kind: conference
+  series: SIRS
+  edition: 2027
+  name: SIRS 2027
+  organization: Schizophrenia Research
+  start_date: '2027-04-10'
+  end_date: '2027-04-14'
+  location: Montreal, Canada
+  deadlines: []
+  deadline_estimate: 2026-09
+  no_abstracts: false
+  url: https://schizophreniaresearchsociety.org/
+  raw_dates: Apr 10–14, 2027
+  raw_deadline: Sept-26 (Estimated)
+  raw_status: Open (estimated)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: aagp-2027
+  kind: conference
+  series: AAGP
+  edition: 2027
+  name: AAGP 2027
+  organization: Geriatric Psychiatry
+  start_date: '2027-04-16'
+  end_date: '2027-04-19'
+  location: San Diego, CA
+  deadlines:
+  - date: '2026-09-25'
+    type: deadline
+    label: Posters
+  - date: '2026-11-30'
+    type: opens
+    label: Late-breaking posters
+  - date: '2027-01-11'
+    type: deadline
+    label: Late-breaking posters
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://aagponline.org/education-events/annual-meeting/
+  raw_dates: Apr 16–19, 2027
+  raw_deadline: '25-Sep-26 (General Session, Clinical Case, Data Blitz, Power Symposia & Posters); Late-breaking posters:
+    30-Nov-26 to 11-Jan-27'
+  raw_status: Late-breaking posters open until 11-Jan-27 (opened 30-Nov-26); regular deadline closed 25-Sep-26
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: apa-2027
+  kind: conference
+  series: APA
+  edition: 2027
+  name: APA 2027
+  organization: American Psychiatric Assoc.
+  start_date: '2027-05-01'
+  end_date: '2027-05-05'
+  location: New York City, NY
+  deadlines:
+  - date: '2026-09-10'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.psychiatry.org/psychiatrists/meetings
+  raw_dates: May 1–5, 2027
+  raw_deadline: 10-Sep-26
+  raw_status: Closed (deadline was 10-Sep-26, 5pm ET)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: sobp-2027
+  kind: conference
+  series: SOBP
+  edition: 2027
+  name: SOBP 2027
+  organization: Biological Psychiatry
+  start_date: '2027-05-06'
+  end_date: '2027-05-08'
+  location: Chicago, IL
+  deadlines:
+  - date: '2026-11-22'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://sobp.org/meetings/future-meetings/
+  raw_dates: May 6-8, 2027
+  raw_deadline: 22-Nov-26
+  raw_status: Closed (deadline was 22-Nov-26; no extension found)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: nei-spring-2027
+  kind: conference
+  series: NEI Spring
+  edition: 2027
+  name: NEI Spring 2027
+  organization: Neuroscience Ed. Institute
+  start_date: '2027-05-21'
+  end_date: '2027-05-23'
+  location: Kissimmee, FL
+  deadlines: []
+  deadline_estimate: 2027-02
+  no_abstracts: false
+  url: https://www.neiglobal.com/Default.aspx?tabname=CNGSPOverview
+  raw_dates: May 21-23, 2027
+  raw_deadline: Feb-27 (Estimated)
+  raw_status: Not yet open (deadline/guidelines to be announced)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: adhd-world-2027
+  kind: conference
+  series: ADHD World
+  edition: 2027
+  name: ADHD World 2027
+  organization: World ADHD Federation
+  start_date: '2027-06-03'
+  end_date: '2027-06-06'
+  location: Cape Town, SA
+  deadlines:
+  - date: '2027-01-14'
+    type: deadline
+    label: Posters
+    time: 23:59 CET
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.adhd-congress.org/
+  raw_dates: Jun 3–6, 2027
+  raw_deadline: 14-Jan-27 (Posters, 23:59 CET)
+  raw_status: Open (posters until 14-Jan-27; notification end Feb-27)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: eapm-2027
+  kind: conference
+  series: EAPM
+  edition: 2027
+  name: EAPM 2027
+  organization: Psychosomatic Medicine
+  start_date: '2027-06-09'
+  end_date: '2027-06-12'
+  location: Paris, France
+  deadlines: []
+  deadline_estimate: 2027-01
+  no_abstracts: false
+  url: https://eapm.eu.com/2026-eapm-conference-florence/
+  raw_dates: Jun 9–12, 2027
+  raw_deadline: Jan-27 (Estimated)
+  raw_status: Open (estimated)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: escap-2027
+  kind: conference
+  series: ESCAP
+  edition: 2027
+  name: ESCAP 2027
+  organization: Child & Adolescent
+  start_date: '2027-06-24'
+  end_date: '2027-06-27'
+  location: Athens, Greece
+  deadlines:
+  - date: '2026-12-15'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://escap2027.eu/
+  raw_dates: Jun 24–27, 2027
+  raw_deadline: 15-Dec-26
+  raw_status: Open (deadline 15-Dec-26; notification mid-Feb-27)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: cpdd-2027
+  kind: conference
+  series: CPDD
+  edition: 2027
+  name: CPDD 2027
+  organization: Drug Dependence
+  start_date: '2027-06-26'
+  end_date: '2027-06-30'
+  location: Toronto, Canada
+  deadlines:
+  - date: '2027-01-07'
+    type: deadline
+    label: Posters/Orals
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://cpdd.org/meetings/future-meetings/
+  raw_dates: June 26-30, 2027
+  raw_deadline: 7-Jan-27 (Posters/Orals)
+  raw_status: Open (deadline 7-Jan-27)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: isam-2027
+  kind: conference
+  series: ISAM
+  edition: 2027
+  name: ISAM 2027
+  organization: Addiction Medicine
+  start_date: '2027-08-26'
+  end_date: '2027-08-28'
+  location: Seattle, WA
+  deadlines: []
+  deadline_estimate: 2027-03
+  no_abstracts: false
+  url: https://isamweb.org/annual/
+  raw_dates: Aug 26–28, 2027
+  raw_deadline: Mar-27 (Estimated)
+  raw_status: Open (estimated); abstract deadline not yet announced
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: aap-2026
+  kind: conference
+  series: AAP
+  edition: 2026
+  name: AAP 2026
+  organization: Academic Psychiatry
+  start_date: '2026-09-16'
+  end_date: '2026-09-19'
+  location: Salt Lake City, UT
+  deadlines:
+  - date: '2026-03-26'
+    type: deadline
+    label: null
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://www.academicpsychiatry.org/annual-meeting/
+  raw_dates: Sept 16–19, 2026
+  raw_deadline: 2026-Mar-26
+  raw_status: Closed
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: cinp-2027
+  kind: conference
+  series: CINP
+  edition: 2027
+  name: CINP 2027
+  organization: Neuropsychopharmacology
+  start_date: null
+  end_date: null
+  location: CANCELLED
+  deadlines: []
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://cinp.org/congress
+  raw_dates: CANCELLED
+  raw_deadline: CANCELLED
+  raw_status: 'Cancelled – no 2027 World Congress; next: Rio de Janeiro, 21–24 Jun 2028'
+  last_verified: null
+  verified_by: null
+  superseded: false
+  hidden: true
+- id: ctmss-2027
+  kind: conference
+  series: CTMSS
+  edition: 2027
+  name: CTMSS 2027
+  organization: TMS
+  start_date: '2027-06-24'
+  end_date: '2027-06-26'
+  location: Chicago, IL (McCormick Place)
+  deadlines:
+  - date: '2027-02-02'
+    type: deadline
+    label: Posters
+  - date: '2026-12-01'
+    type: opens
+    label: null
+  - date: '2026-11-16'
+    type: deadline
+    label: Symposia
+    note: past cycle
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://clinicaltmssociety.org/annual-meeting/
+  raw_dates: Jun 24–26, 2027
+  raw_deadline: 2-Feb-27 (Posters; window opens 1-Dec-26); Symposia closed 16-Nov-26
+  raw_status: Not yet open (posters open 1-Dec-26, deadline 2-Feb-27; symposia closed 16-Nov-26)
+  last_verified: null
+  verified_by: null
+  superseded: false
+- id: promise-2026
+  kind: conference
+  series: PROMISE
+  edition: 2026
+  name: PROMISE 2026
+  organization: PROMISE
+  start_date: '2026-08-17'
+  end_date: '2026-08-18'
+  location: Boulder, Colorado
+  deadlines: []
+  deadline_estimate: null
+  no_abstracts: false
+  url: https://promiseconference.co.uk/
+  raw_dates: August-17-18, 2026
+  raw_deadline: ''
+  raw_status: Event held 17–18 Aug 2026 (past)
+  last_verified: null
+  verified_by: null
+  superseded: false

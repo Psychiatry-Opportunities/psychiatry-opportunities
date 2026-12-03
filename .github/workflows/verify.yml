@@ -1,0 +1,42 @@
+name: Verify monthly check
+# Runs when Claude opens the monthly pull request. Re-fetches every cited page, applies only the changes whose
+# quotes are really there, commits them to the pull request, and posts the report as the pull request text.
+on:
+  pull_request:
+    paths: ["checks/proposals-*.json"]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  verify:
+    if: github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Check quotes and apply verified changes
+        id: verify
+        run: |
+          FILE=$(git diff --name-only origin/${{ github.event.pull_request.base.ref }}...HEAD -- 'checks/proposals-*.json' | tail -n1)
+          [ -z "$FILE" ] && FILE=$(ls checks/proposals-*.json | tail -n1)
+          git checkout origin/${{ github.event.pull_request.base.ref }} -- data
+          python scripts/verify_proposals.py "$FILE"
+          echo "month=$(basename "$FILE" .json | sed 's/proposals-//')" >> "$GITHUB_OUTPUT"
+      - name: Commit verified changes to this pull request
+        run: |
+          git config user.name "psychiatry-opportunities-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data checks/report-*.md
+          git diff --cached --quiet || git commit -m "Apply verified changes for ${{ steps.verify.outputs.month }}"
+          git push
+      - name: Put the report in the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh pr edit ${{ github.event.pull_request.number }} --body-file checks/report-${{ steps.verify.outputs.month }}.md
