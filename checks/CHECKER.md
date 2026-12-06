@@ -29,6 +29,8 @@ with one click, so a short, accurate proposal file is the whole job.
    to discard its output. The real check runs in GitHub.
 6. Create branch `check/YYYY-MM`, commit only the proposals file, push, and open a pull request titled
    `Monthly check YYYY-MM` with the body `Verification report will appear below in a few minutes.`
+   Use the REST API (GraphQL, and so `gh pr create`, is not available):
+   `gh api repos/Psychiatry-Opportunities/psychiatry-opportunities/pulls -f title='Monthly check YYYY-MM' -f head='check/YYYY-MM' -f base='main' -f body='Verification report will appear below in a few minutes.'`
    If a pull request for this month already exists, push to its branch instead.
 7. Final message: how many items checked, how many proposals by action, and the pull request link.
 
