@@ -1,0 +1,1365 @@
+{
+ "month": "2026-12",
+ "proposals": [
+  {
+   "id": "iawmh-2027",
+   "action": "not_found",
+   "searched": [
+    "IAWMH 2027 Sitges congress abstract submission deadline",
+    "iawmh2027.org abstracts undergraduate deadline",
+    "World Congress on Women's Mental Health 2027 undergraduate abstracts 23 December",
+    "iawmh.org presidents-letter, iawmh.org/congress"
+   ],
+   "note": "Could not confirm the listed 23 Dec 2026 undergraduate deadline: iawmh2027.org returns HTTP 403 to automated fetches. iawmh.org (President's letter) still confirms 14-17 March 2027 in Sitges and the past 30 Oct 2026 orals/posters deadline, but does not mention the undergraduate deadline. Please check iawmh2027.org by hand."
+  },
+  {
+   "id": "anpa-2027",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://anpaonline.org/",
+     "quote": "This call will remain open until December 20, 2026, at 11:59 PM PST",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "anpaonline.org homepage"
+   ],
+   "note": "Late-breaking call for 2027 meeting (Albuquerque, NM) confirmed open until Dec 20, 2026, 11:59 PM PST."
+  },
+  {
+   "id": "adaa-2027",
+   "action": "not_found",
+   "searched": [
+    "ADAA 2027 conference Atlanta poster abstract deadline December 10",
+    "ADAA 2027 call for poster abstracts deadline",
+    "site:adaa.org conference poster abstracts submission deadline 2027"
+   ],
+   "note": "Could not confirm the listed 10 Dec 2026 poster deadline: every adaa.org page returns HTTP 403 to automated fetches. Search shows the 2027 conference is April 1-3, 2027 in Atlanta, but no organizer page readable here states the poster deadline. Please check https://adaa.org/conference/future-past-conferences by hand."
+  },
+  {
+   "id": "aagp-2027",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://aagponline.org/education-events/annual-meeting/",
+     "quote": "Late-Breaking Posters Monday, November 30, 2026 Monday, January 11, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "aagponline.org annual meeting page"
+   ],
+   "note": "Late-breaking posters window Nov 30, 2026 - Jan 11, 2027 confirmed; San Diego, April 16-19, 2027 unchanged."
+  },
+  {
+   "id": "adhd-world-2027",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.adhd-congress.org/abstract-submission/abstract-submission-guidelines",
+     "quote": "Submission deadline: 14 January 2027, 23:59 CET",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "adhd-congress.org homepage",
+    "adhd-congress.org abstract submission guidelines"
+   ],
+   "note": "Early Career Scientist Awards page also says to submit poster abstracts by 14 January 2027."
+  },
+  {
+   "id": "escap-2027",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://escap2027.eu/",
+     "quote": "December 15, 2026 (23:59 CET) Deadline for abstract submission",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "escap2027.eu important dates"
+   ],
+   "note": "Notification of acceptance listed only as 'Mid-February 2027' (no day)."
+  },
+  {
+   "id": "cpdd-2027",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://cpdd.org/meetings/future-meetings/",
+     "quote": "January 7, 2027 Poster/Oral Abstracts",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://cpdd.org/meetings/future-meetings/",
+     "quote": "June 26 - 30, 2027 | Toronto, Canada",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "cpdd.org/meetings/future-meetings/"
+   ],
+   "note": "Same page also lists Awards for Excellence nominations due December 11, 2026 and Travel Awards due January 14, 2027 (not currently in the listing). CPDD 2028: June 17-21, 2028, Milwaukee, WI."
+  },
+  {
+   "id": "ctmss-2027",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://clinicaltmssociety.org/annual-meeting/",
+     "quote": "Poster Abstract Submission Period: Dec 1, 2026 - Feb 2, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "clinicaltmssociety.org/annual-meeting/"
+   ],
+   "note": "Poster window Dec 1, 2026 - Feb 2, 2027 confirmed; symposia window was Oct 5 - Nov 16, 2026 (past)."
+  },
+  {
+   "id": "aap-educational-scholarship-grant",
+   "action": "update",
+   "new": {
+    "url": "https://www.academicpsychiatry.org/cms/educational-scholarship-grant",
+    "deadlines": [
+     {
+      "date": "2027-01-29",
+      "type": "deadline"
+     },
+     {
+      "date": "2026-11-13",
+      "type": "opens"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://www.academicpsychiatry.org/cms/educational-scholarship-grant",
+     "quote": "November 13, 2026: Application process opens",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://www.academicpsychiatry.org/cms/educational-scholarship-grant",
+     "quote": "January 29, 2027: Application process closes",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://www.academicpsychiatry.org/cms/educational-scholarship-grant",
+     "quote": "The deadline for this award is January 29, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "Association for Academic Psychiatry Educational Scholarship Award 2027 application deadline",
+    "academicpsychiatry.org homepage links"
+   ],
+   "note": "Deadlines unchanged (Jan 29, 2027; opened Nov 13, 2026). Only change: the listed URL (/educational-scholarship-award/) now returns 404; the page moved to /cms/educational-scholarship-grant."
+  },
+  {
+   "id": "lois-t-flaherty-best-paper-and-best-poster-awards",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.adolescentpsychiatry.org/resident-awards",
+     "quote": "(Submission Deadline: January 31, 2027)",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "adolescentpsychiatry.org resident-awards page"
+   ]
+  },
+  {
+   "id": "henry-nasrallah-award",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://ascpp.org/the-henry-nasrallah-award/",
+     "quote": "Submission deadline: January 27, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "ascpp.org Henry Nasrallah Award page"
+   ]
+  },
+  {
+   "id": "research-colloquium-for-junior-psychiatrist-investigators",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.psychiatry.org/psychiatrists/research/research-colloquium-for-junior-psychiatrist-invest/u-s-and-canada-application-research-colloquium-for",
+     "quote": "Applications are due January 5, 2027, at 11:59 p.m. ET",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "APA Research Colloquium for Junior Psychiatrist Investigators 2027 application deadline"
+   ],
+   "note": "Same deadline on the International application subpage. Main listing page has no deadline text; consider pointing url to the application subpage. Notification in February."
+  },
+  {
+   "id": "fellowships-at-auschwitz-for-the-study-of-professional-ethic",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.faspe-ethics.org/medical/",
+     "quote": "The 2027 FASPE Fellowship application is now open through January 3, 2027, at 11:59 pm ET",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://www.faspe-ethics.org/medical/how-to-apply/",
+     "quote": "All letters of recommendation must come directly from the recommenders and are due January 10, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "faspe-ethics.org/medical/",
+    "faspe-ethics.org/medical/how-to-apply/"
+   ],
+   "note": "2027 medical program runs June 18 - July 2, 2027."
+  },
+  {
+   "id": "annual-assembly-of-hospice-palliative-care-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "Annual Assembly of Hospice & Palliative Care",
+    "edition": 2027,
+    "name": "Annual Assembly of Hospice & Palliative Care 2027",
+    "start_date": "2027-03-17",
+    "end_date": "2027-03-20",
+    "location": "Pittsburgh, PA",
+    "url": "https://aahpm.org/education-events/annual-assembly/",
+    "deadlines": [
+     {
+      "date": "2026-07-07",
+      "type": "deadline",
+      "label": "Summer call (abstracts & workshops)",
+      "time": "11:59pm PT"
+     },
+     {
+      "date": "2026-09-28",
+      "type": "deadline",
+      "label": "Fall call (late-breaking, trainee & RAPiD posters)",
+      "time": "11:59pm PT"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://aahpm.org/education-events/annual-assembly/",
+     "quote": "March 17-20, 2027 David L. Lawrence Convention Center Pittsburgh, PA",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    },
+    {
+     "url": "https://aahpm.org/wp-content/uploads/2026/06/About-the-Summer-Call-for-Abstracts-and-Workshop-Proposals-v1.pdf",
+     "quote": "Submission deadline: July 7, 2026 at 11:59pm PT",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://aahpm.org/wp-content/uploads/2026/08/2027-About-the-Fall-Call-for-Late-Breaking-Research-Early-Career-Professionals-in-Training-and-RAPiD-Poster-Abstracts.pdf",
+     "quote": "Submission deadline: September 28, 2026 at 11:59pm PT",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "AAHPM 2027 Annual Assembly call for abstracts deadline"
+   ],
+   "note": "Both 2027 abstract calls already closed (Jul 7 and Sep 28, 2026); listing will show no open deadline. Summer call PDF is not explicitly labeled 2027 in its filename, but it was posted June 2026 and the summer call page carries the aahpm27 artwork."
+  },
+  {
+   "id": "painconnect-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "PainConnect",
+    "edition": 2027,
+    "name": "PainConnect 2027",
+    "start_date": "2027-03-18",
+    "end_date": "2027-03-21",
+    "location": "Orlando, FL",
+    "url": "https://painconnect.org/",
+    "deadlines": [
+     {
+      "date": "2026-11-11",
+      "type": "deadline"
+     },
+     {
+      "date": "2026-12-02",
+      "type": "opens",
+      "label": "Late-breaking"
+     },
+     {
+      "date": "2027-01-04",
+      "type": "deadline",
+      "label": "Late-breaking"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://painconnect.org/",
+     "quote": "March 18 - 21, 2027, Orlando, Florida",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    },
+    {
+     "url": "https://painconnect.org/call-for-poster-abstracts/",
+     "quote": "Abstract Submission Deadline: November 11, 2026",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://painconnect.org/call-for-poster-abstracts/",
+     "quote": "Call for Late Breaking Abstracts Open: December 2, 2026",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://painconnect.org/call-for-poster-abstracts/",
+     "quote": "Late Breaking Abstracts Submission Deadline: January 4, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "painconnect.org homepage",
+    "painconnect.org/call-for-poster-abstracts/"
+   ],
+   "note": "The call-for-poster-abstracts page is headed 'Call for Poster Abstracts 2027' (for PainConnect 2027). The regular deadline (Nov 11, 2026) has passed; late-breaking abstracts are open until Jan 4, 2027 (no extensions, space limited)."
+  },
+  {
+   "id": "usasp-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "USASP",
+    "edition": 2027,
+    "name": "USASP 2027",
+    "start_date": "2027-03-15",
+    "end_date": "2027-03-18",
+    "location": "Denver, CO",
+    "url": "https://www.usasp.org/event-details/2027-usasp-annual-scientific-meeting",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://www.usasp.org/event-details/2027-usasp-annual-scientific-meeting",
+     "quote": "Mar 15, 2027, 8:00 AM MDT - Mar 18, 2027, 4:00 PM MDT Sheraton Denver Downtown Hotel, 1550 Court Pl, Denver, CO 80202, USA",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "USASP 2027 annual meeting dates location",
+    "usasp.org 2027 call for abstracts posters deadline Denver",
+    "usasp.org/callforsymposia",
+    "event.fourwaves.com/2027usaspposters"
+   ],
+   "note": "Poster abstract call for 2027 not yet posted (2026 posters used event.fourwaves.com/2026usaspposters). Symposia call closed Oct 12, 2026. The old 2026 page has a stray line 'Sheraton Denver Downtown Hotel, Philadelphia, PA March 23-26, 2027' - ignore; the 2027 event page is authoritative."
+  },
+  {
+   "id": "sspc-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "SSPC",
+    "edition": 2027,
+    "name": "SSPC 2027",
+    "start_date": "2027-04-01",
+    "end_date": "2027-04-03",
+    "location": "San Diego, CA",
+    "url": "https://psychiatryandculture.com/48th-annual-mtg-reg",
+    "deadlines": [
+     {
+      "date": "2026-10-02",
+      "type": "deadline"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://psychiatryandculture.com/48th-annual-mtg-reg",
+     "quote": "April 1 - 3, 2027 at the Wyndham San Diego Bayside in San Diego, California",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    },
+    {
+     "url": "https://sspc.submittable.com/submit",
+     "quote": "Deadline for submissions: October 2, 2026",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "psychiatryandculture.com site nav (48th annual meeting page)",
+    "SSPC 2027 48th annual meeting San Diego call for abstracts deadline"
+   ],
+   "note": "48th Annual Meeting. Abstract deadline (Oct 2, 2026, on SSPC's Submittable portal under the 2027 theme 'Connection and Community amidst Crisis') has already passed; the portal now says there are no open calls."
+  },
+  {
+   "id": "aapdpp-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "AAPDPP",
+    "edition": 2027,
+    "name": "AAPDPP 2027",
+    "start_date": "2027-04-29",
+    "end_date": "2027-05-01",
+    "location": "New York, NY",
+    "url": "https://aapdp.org/events/annual-meeting/",
+    "deadlines": [
+     {
+      "date": "2026-10-01",
+      "type": "deadline",
+      "time": "11:59 pm ET"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://aapdp.org/",
+     "quote": "70th Annual Meeting April 29-May 1, 2027 Mount Sinai Medical Center, New York, New York",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    },
+    {
+     "url": "https://aapdp.org/wp-content/uploads/2026/08/2027-Call-for-Papers-Final.pdf",
+     "quote": "Deadline for abstract submission is 11:59 PM Eastern on October 1, 2026",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "aapdp.org homepage",
+    "aapdp.org/events/annual-meeting/"
+   ],
+   "note": "Old url aapdp.org/meetings/ now 404. The 70th meeting is in person at Mount Sinai, NYC (not virtual). It has a call for papers (abstracts), so no_abstracts=true may need flipping; the abstract deadline (Oct 1, 2026) has already passed."
+  },
+  {
+   "id": "ascp-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "ASCP",
+    "edition": 2027,
+    "name": "ASCP 2027",
+    "start_date": "2027-06-01",
+    "end_date": "2027-06-04",
+    "location": "Chicago, IL",
+    "url": "https://ascpp.org/ascp-meetings/ascp-annual-meeting/",
+    "deadlines": [
+     {
+      "date": "2027-01-27",
+      "type": "deadline",
+      "label": "Posters & Individual Research Reports"
+     },
+     {
+      "date": "2027-02-24",
+      "type": "opens",
+      "label": "Late-breaking posters"
+     },
+     {
+      "date": "2027-03-12",
+      "type": "deadline",
+      "label": "Late-breaking posters"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://ascpp.org/ascp-meetings/ascp-annual-meeting/new-investigator-program/",
+     "quote": "recognized at the 2027 ASCP Annual Meeting in Chicago, IL, from June 1-4, 2027",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    },
+    {
+     "url": "https://ascpp.org/ascp-meetings/ascp-annual-meeting/",
+     "quote": "Posters & Individual Research Reports January 27, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://ascpp.org/ascp-meetings/ascp-annual-meeting/",
+     "quote": "Late-Breaking Posters March 12, 2027 Opens February 24, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "ASCP 2027 annual meeting clinical psychopharmacology dates location (site:ascpp.org)",
+    "ascpp.org meeting hub, new investigator program, scientific content pages"
+   ],
+   "note": "Meeting hub page lists deadlines for the 2027 meeting but its static text has no 2027 dates/location; those come from the New Investigator Program page. New Investigator Awards also due January 27, 2027; Pharmaceutical Pipeline presentations due February 18, 2027. Late-breaking opening is marked '(if applicable)' on the page."
+  },
+  {
+   "id": "brain-congress-2026",
+   "action": "not_found",
+   "searched": [
+    "BRAIN congress 2027 Brasil braincongress.com.br",
+    "\"BRAIN 2027\" congresso neurociências data local",
+    "braincongress.com.br brain2027"
+   ],
+   "note": "braincongress.com.br returns HTTP 403 to plain HTTP fetches (all URL variants tried), and WebFetch was blocked; search found no 2027 edition announcement. Even if announced, the verifier could not fetch this site."
+  },
+  {
+   "id": "psych-elevate-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "Psych Elevate",
+    "edition": 2027,
+    "name": "Psych Elevate 2027",
+    "start_date": "2027-06-03",
+    "end_date": "2027-06-06",
+    "location": "Las Vegas, NV",
+    "url": "https://www.hmpglobalevents.com/psych-congress-elevate",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://www.hmpglobalevents.com/psych-congress-elevate",
+     "quote": "Jun 3-6, 2027 Las Vegas, NV",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    },
+    {
+     "url": "https://www.hmpglobalevents.com/psych-congress-elevate",
+     "quote": "Psych Congress Elevate 2027 - Las Vegas, June 3-6",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "Psych Congress Elevate 2027 call for poster abstracts deadline",
+    "hmpglobalevents.com/psych-congress-elevate/poster-abstracts"
+   ],
+   "note": "No poster deadline yet. Per WebFetch, the poster-abstracts page (https://www.hmpglobalevents.com/psych-congress-elevate/poster-abstracts) says 'The 2027 Call for Posters Will Open in January' — not visible in static HTML. The hmpglobalevents.com site intermittently serves a bot 'client challenge' page to static fetchers; the quotes above were FOUND on retry, but re-verification may need a retry too. Early-bird registration ends Feb 19, 2027 (not an abstract deadline)."
+  },
+  {
+   "id": "sdmh-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "SDMH",
+    "edition": 2027,
+    "name": "SDMH 2027",
+    "start_date": "2027-06-07",
+    "end_date": "2027-06-08",
+    "location": "Virtual",
+    "url": "https://societydmh.org/annual-meeting/",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://societydmh.org/annual-meeting/",
+     "quote": "Scaling Digital Mental Health That Works, June 7â8, 2027",
+     "supports": [
+      "start_date",
+      "end_date"
+     ]
+    },
+    {
+     "url": "https://societydmh.org/annual-meeting/",
+     "quote": "The annual SDMH virtual meeting convenes our entire community",
+     "supports": [
+      "location"
+     ]
+    },
+    {
+     "url": "https://societydmh.org/annual-meeting/",
+     "quote": "Stay tuned for the call for abstracts",
+     "supports": []
+    }
+   ],
+   "searched": [
+    "societydmh.org/2026-annual-meeting/",
+    "societydmh.org/annual-meeting/",
+    "societydmh.org/2027-annual-meeting/ (404)"
+   ],
+   "note": "Page serves the en dash as mojibake (bytes c3a2 c280 c293), so the date quote deliberately contains those characters to match the static text; it reads 'June 7-8, 2027' on the live page. Call for abstracts not yet open."
+  },
+  {
+   "id": "cinp-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "CINP",
+    "edition": 2028,
+    "name": "CINP 2028",
+    "start_date": "2028-06-21",
+    "end_date": "2028-06-24",
+    "location": "Rio de Janeiro, Brazil",
+    "url": "https://cinp.org/congress",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://cinp.org/congress",
+     "quote": "2028 CINP Congress will take place in Rio de Janeiro, Brazil: 21-24 June 2028",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "cinp.org/congress"
+   ],
+   "note": "The 2027 CINP congress (planned for Abu Dhabi) was cancelled; there is no 2027 World Congress, so the next edition is 2028 in Rio. No abstract deadline yet."
+  },
+  {
+   "id": "wfsbp-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "WFSBP",
+    "edition": 2027,
+    "name": "WFSBP 2027",
+    "start_date": "2027-08-18",
+    "end_date": "2027-08-20",
+    "location": "Prague, Czech Republic",
+    "url": "https://www.wfsbp-congress.org/",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://www.wfsbp-congress.org/",
+     "quote": "19th World Congress of Biological Psychiatry | 18-20 August 2027 | Prague, Czech Republic",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "wfsbp-congress.org",
+    "wfsbp-congress.org/programme/submission-topics"
+   ],
+   "note": "Abstract/symposium deadline not yet announced; submission topics page has no dates. Registration not open yet."
+  },
+  {
+   "id": "psych-congress-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "Psych Congress",
+    "edition": 2027,
+    "name": "Psych Congress '27",
+    "start_date": "2027-09-15",
+    "end_date": "2027-09-19",
+    "location": "Orlando, FL",
+    "url": "https://www.hmpglobalevents.com/psych-congress",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://www.hmpglobalevents.com/portfolio/psych-congress-portfolio",
+     "quote": "empowering the highest standard in mental health care. Format In-Person Who Attends Psychiatry Clinicians (MD/DO, NP, PA), Psychologists, Primary Care Clinicians Sep 15-19, 2027 Orlando, FL",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "Psych Congress 2027 dates location poster abstract deadline",
+    "\"Psych Congress 2027\" Orlando",
+    "hmpglobalevents.com/psych-congress/poster-abstracts"
+   ],
+   "note": "The quote is from the Psych Congress block of HMP's portfolio page (the description 'the nation's #1 conference on practical psychopharmacology' precedes it). hmpglobalevents.com/psych-congress and /psych-congress/poster-abstracts sit behind a JavaScript 'Client Challenge', so a static fetch cannot read them. Read via a rendering fetch, the poster page says: 'Poster Abstract Submission Portal Opens: March 27, 2027' and 'All Poster Abstract Submissions Due: August 6, 2027, at 11:59:59 PM ET'. It also has a 'Latest Discoveries & Emerging Trends' poster track due July 26, 2027, 9:00 AM ET. The page contradicts itself: stale metadata says New Orleans / August 7, 2026, and a review-timeline paragraph mentions a 'final deadline of August 13, 2027'. The deadlines were left out because they cannot be statically verified. Founder may want to add Posters 2027-08-06 (opens 2027-03-27) by hand after checking."
+  },
+  {
+   "id": "istss-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "ISTSS",
+    "edition": 2027,
+    "name": "ISTSS 2027",
+    "start_date": "2027-09-22",
+    "end_date": "2027-09-25",
+    "location": "Washington, DC",
+    "url": "https://istss.org/annual-meeting-hub/",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://istss.org/annual-meeting-hub/",
+     "quote": "Washington, D.C. September 22-25, 2027",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "ISTSS 2027 annual meeting call for proposals deadline",
+    "istss.org/annual-meeting-hub/"
+   ],
+   "note": "43rd Annual Meeting. 2027 call for proposals not yet posted (hub still links the 2026 call; the 2026 call PDF went up in Jan 2026 with a mid-Feb deadline, so expect the 2027 call ~Jan 2027)."
+  },
+  {
+   "id": "wpa-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "WPA",
+    "edition": 2027,
+    "name": "WPA 2027",
+    "start_date": "2027-11-04",
+    "end_date": "2027-11-07",
+    "location": "Cartagena, Colombia",
+    "url": "https://www.wpanet.org/upcoming-congresses-events",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://www.wpanet.org/upcoming-congresses-events",
+     "quote": "Nov 2027 4 - 7 27th World Congress of Psychiatry N/A Cartagena",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    },
+    {
+     "url": "https://wcp-congress.com/",
+     "quote": "We look forward to welcoming you to WCP 2027 in Cartagena",
+     "supports": [
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "WPA World Congress of Psychiatry 2027 dates venue",
+    "\"WCP 2027\" Cartagena World Congress of Psychiatry November 2027 abstract submission"
+   ],
+   "note": "27th World Congress of Psychiatry, Nov 4-7, 2027, Cartagena, Colombia (WPA table lists the country as 'Colombie'). No dedicated WCP 2027 site or abstract deadline found yet; wcp-congress.com still shows the 2026 Stockholm congress. The WPA table's date cells read 'Nov 2027 4 - 7', so the verifier must match 'nov' + day numbers within the quote (they are)."
+  },
+  {
+   "id": "isbd-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "ISBD",
+    "edition": 2027,
+    "name": "ISBD 2027",
+    "start_date": "2027-09-14",
+    "end_date": "2027-09-16",
+    "location": "Porto, Portugal",
+    "url": "https://www.isbd.org/annual-conference",
+    "deadlines": [
+     {
+      "date": "2027-01-14",
+      "type": "deadline",
+      "label": "Symposia & workshops"
+     },
+     {
+      "date": "2027-03-01",
+      "type": "deadline",
+      "label": "Posters & oral abstracts"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://www.isbd.org/annual-conference",
+     "quote": "will be held from September 14-16, 2027 at the Alfândega do Porto Congress Centre in Porto, Portugal",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    },
+    {
+     "url": "https://www.isbd.org/annual-conference",
+     "quote": "the 2027 program will launch with an opening ceremony at 8:30 am on Tuesday, September 14",
+     "supports": [
+      "start_date"
+     ]
+    },
+    {
+     "url": "https://www.isbd.org/annual-conference",
+     "quote": "Symposia and EXE Symposia deadline: January 14, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://www.isbd.org/annual-conference",
+     "quote": "Poster and Oral Presentation deadline: March 1, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "isbd.org/annual-conference"
+   ],
+   "note": "Page header says 'September 14-17, 2027 | Porto, Portugal' but body text and program overview say Sept 14-16 (Tue-Thu); used 14-16. This is the 29th ISBD conference."
+  },
+  {
+   "id": "nndc-2026",
+   "action": "not_found",
+   "searched": [
+    "nndc.org/nndc-annual-conference/",
+    "2027 NNDC Annual Research Conference sponsorship PDF"
+   ],
+   "note": "The 19th NNDC Annual Research Conference (2027) is announced for Tallahassee, FL (host: Florida State University), but only as 'December 2027 (TBD)' in https://nndc.org/wp-content/uploads/2026/12/2027-NNDC-Annual-Research-Conference-Sponsorship-Information-V1.pdf, with no exact dates and no poster/abstract deadline yet. Re-check in a month or two."
+  },
+  {
+   "id": "ecnp-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "ECNP",
+    "edition": 2027,
+    "name": "ECNP 2027",
+    "start_date": "2027-09-25",
+    "end_date": "2027-09-28",
+    "location": "Barcelona, Spain",
+    "url": "https://www.ecnp.eu/congress2027/",
+    "deadlines": [
+     {
+      "date": "2027-01-28",
+      "type": "opens"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://www.ecnp.eu/congress2027/",
+     "quote": "25-28 Sep. 2027 | Barcelona, Spain",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    },
+    {
+     "url": "https://www.ecnp.eu/congress2027/abstract/",
+     "quote": "Abstract submission for the 40th ECNP Congress will open on 28 January 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "ecnp.eu/congress2027/",
+    "ecnp.eu/congress2027/abstract/"
+   ],
+   "note": "Only the opening date is announced; the abstract deadline will be published later on the abstract page."
+  },
+  {
+   "id": "mgh-psychopharm-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "MGH Psychopharm",
+    "edition": 2027,
+    "name": "MGH Psychopharm",
+    "start_date": "2027-10-21",
+    "end_date": "2027-10-24",
+    "location": "Boston, MA",
+    "url": "https://lms.mghcme.org/Psychopharm2027",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://lms.mghcme.org/Psychopharm2027",
+     "quote": "51st Annual Psychopharmacology Conference Boston, MA US October 21, 2027 to October 24, 2027",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "MGH Psychopharmacology 2027 course Boston mghcme",
+    "lms.mghcme.org/Psychopharm2027"
+   ],
+   "note": "51st Annual Psychopharmacology Conference, Westin Copley Place, Boston. CME course with no abstract submissions (no_abstracts stays true). The same page is also at lms.mghcme.org/node/29370."
+  },
+  {
+   "id": "masterpsych-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "MasterPsych",
+    "edition": 2027,
+    "name": "MasterPsych 2027",
+    "start_date": "2027-09-27",
+    "end_date": "2027-09-30",
+    "location": "San Diego, CA",
+    "url": "https://www.masterpsych.com/psychiatry-conference/",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://www.masterpsych.com/psychiatry-conference/",
+     "quote": "September 27-30, 2027 | San Diego, CA",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "masterpsych.com/psychiatry-conference/"
+   ],
+   "note": "No-abstracts CME conference; 2027 edition is branded 'Optimal 2027 Psychopharmacology Conference', venue Hilton La Jolla Torrey Pines. MasterPsych also lists a separate April 2027 Child & Adolescent Psychopharmacology Conference (not part of this series)."
+  },
+  {
+   "id": "nacct-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "NACCT",
+    "edition": 2027,
+    "name": "NACCT 2027",
+    "start_date": "2027-09-15",
+    "end_date": "2027-09-19",
+    "location": "Charlotte, NC",
+    "url": "https://www.clintox.org/nacct",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://www.clintox.org/nacct",
+     "quote": "2027 - September 15-19, Charlotte, NC",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "clintox.org/nacct future meetings",
+    "clintox.org/nacct/call-for-abstracts"
+   ],
+   "note": "Abstract deadline for 2027 not announced; https://www.clintox.org/nacct/call-for-abstracts still shows 2026 dates (opened Feb 1, deadline May 4, 2026). Based on the pattern, the 2027 call likely opens ~Feb 2027."
+  },
+  {
+   "id": "aacap-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "AACAP",
+    "edition": 2027,
+    "name": "AACAP 2027",
+    "start_date": "2027-10-25",
+    "end_date": "2027-10-30",
+    "location": "New York, NY",
+    "url": "https://www.aacap.org/AnnualMeeting-2027",
+    "deadlines": [
+     {
+      "date": "2027-02-11",
+      "type": "deadline",
+      "label": "Posters",
+      "time": "11:59 pm ET"
+     },
+     {
+      "date": "2027-06-07",
+      "type": "deadline",
+      "label": "Late Posters",
+      "time": "11:59 pm ET"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://aacap.confex.com/aacap/2027/cfp.cgi",
+     "quote": "October 25-30, 2027, in New York, NY",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    },
+    {
+     "url": "https://aacap.confex.com/aacap/2027/cfp.cgi",
+     "quote": "Thursday, February 11, 2027 Clinical Case Conferences, Clinical Consultation Breakfasts, Clinical Perspectives, Extended Workshops, Institutes, Media Theatre, Member Services Fora, Other Programs, Posters",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://aacap.confex.com/aacap/2027/cfp.cgi",
+     "quote": "Monday, June 7, 2027 Late New Research Posters only",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://aacap.confex.com/aacap/2027/cfp.cgi",
+     "quote": "The submission system will close at 11:59 p.m. Eastern Time on each designated deadline",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "AACAP 2027 Annual Meeting dates location call for papers",
+    "aacap.org Future_Annual_Meetings",
+    "aacap.confex.com/aacap/2027/cfp.cgi"
+   ],
+   "note": "Venue: New York Hilton Midtown and Sheraton New York Times Square. Regular (incl. posters) deadline Feb 11, 2027; late New Research Posters June 7, 2027."
+  },
+  {
+   "id": "aapl-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "AAPL",
+    "edition": 2027,
+    "name": "AAPL 2027",
+    "start_date": "2027-10-28",
+    "end_date": "2027-10-31",
+    "location": "San Antonio, TX",
+    "url": "https://aapl.org/58th-annual-meeting/",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://aapl.org/58th-annual-meeting/",
+     "quote": "October 28-31, 2027",
+     "supports": [
+      "start_date",
+      "end_date"
+     ]
+    },
+    {
+     "url": "https://aapl.org/58th-annual-meeting/",
+     "quote": "San Antonio, Texas",
+     "supports": [
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "AAPL 2027 annual meeting dates location",
+    "aapl.org/annual-meeting/",
+    "aapl.org/58th-annual-meeting/"
+   ],
+   "note": "UNVERIFIED BY CHECKER: aapl.org returns HTTP 403 to plain HTTP clients (every aapl.org URL), so these quotes could not be machine-checked. They were read via WebFetch on both /annual-meeting/ and /58th-annual-meeting/ ('58th Annual Meeting / October 28-31, 2027 / San Antonio, Texas / Save the date!'). No abstract deadline posted yet. Please verify by hand."
+  },
+  {
+   "id": "nei-fall-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "NEI Fall",
+    "edition": 2027,
+    "name": "NEI Fall 2027",
+    "start_date": "2027-11-04",
+    "end_date": "2027-11-07",
+    "location": "Colorado Springs, CO",
+    "url": "https://www.neiglobal.com/Default.aspx?tabname=CNGOverview",
+    "deadlines": [
+     {
+      "date": "2027-08-02",
+      "type": "deadline",
+      "label": "Posters"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://www.neiglobal.com/Default.aspx?tabname=CNGOverview",
+     "quote": "NEI Fall Congress November 4 - 7, 2027 | Colorado Springs, CO",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    },
+    {
+     "url": "https://www.neiglobal.com/Default.aspx?tabname=CNGPosterSession",
+     "quote": "Submit your abstract by Monday, August 2, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "neiglobal.com CNGOverview",
+    "neiglobal.com CNGPosterSession"
+   ],
+   "note": "Poster submissions 'will be opening at a later date'. Poster session November 6, 2027."
+  },
+  {
+   "id": "aamc-lsl-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "AAMC LSL",
+    "edition": 2027,
+    "name": "AAMC LSL 2027",
+    "start_date": "2027-11-12",
+    "end_date": "2027-11-16",
+    "location": "Washington, DC",
+    "url": "https://www.aamc.org/learn-network/learn-serve-lead",
+    "deadlines": [
+     {
+      "date": "2026-12-07",
+      "type": "deadline",
+      "label": "Medical education sessions/abstracts",
+      "time": "11:59pm PT"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://www.aamc.org/learn-network/learn-serve-lead",
+     "quote": "Join us for Learn Serve Lead 2027: The AAMC Annual Meeting, Nov. 12-16, 2027 in Washington, DC",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    },
+    {
+     "url": "https://www.aamc.org/about-us/medical-education/scholarship-submissions",
+     "quote": "The AAMC is accepting submissions for Learn Serve Lead 2027: The AAMC Annual Meeting",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://www.aamc.org/about-us/medical-education/scholarship-submissions",
+     "quote": "submit your proposal in the submission portal no later than December 7, 2026, at 11:59pm PT",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "AAMC Learn Serve Lead 2027 dates location call for proposals deadline",
+    "aamc.org scholarship-submissions page"
+   ],
+   "note": "The LSL 2027 medical education call (sessions, innovation abstracts, research abstracts) closes TOMORROW, Dec 7, 2026, so it will be past almost at once. Both quotes sit in the same LSL 2027 call paragraph."
+  },
+  {
+   "id": "aaap-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "AAAP",
+    "edition": 2027,
+    "name": "AAAP 2027",
+    "start_date": "2027-11-11",
+    "end_date": "2027-11-14",
+    "location": "Washington, DC",
+    "url": "https://www.aaap.org/training-events/annual-meeting/",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://www.aaap.org/training-events/annual-meeting/",
+     "quote": "We will see you next year in Washington, DC at the JW Marriott from November 11-14, 2027",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "AAAP 2027 annual meeting and scientific symposium dates",
+    "aaap.org/training-events/annual-meeting/"
+   ],
+   "note": "AAAP says 'more details coming in the new year'; no 2027 poster/abstract call yet (2026 poster deadline was mid-July)."
+  },
+  {
+   "id": "abct-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "ABCT",
+    "edition": 2027,
+    "name": "ABCT 2027",
+    "start_date": "2027-11-18",
+    "end_date": "2027-11-21",
+    "location": "New Orleans, LA",
+    "url": "https://www.abct.org/convention-ce/annual-conventions/",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://www.abct.org/convention-ce/annual-conventions/",
+     "quote": "2027 November 18-21, New Orleans, LA",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "ABCT 2027 convention dates location",
+    "abct.org future convention sites 2027 2028",
+    "abct.org/2027-convention/ (404)",
+    "abct.org/convention-ce/call-for-papers/"
+   ],
+   "note": "No 2027 call for papers yet; https://www.abct.org/convention-ce/call-for-papers/ still shows 2026 dates (site opened Feb 9, deadline Mar 13, 2026). abct.org/2027-convention/ returns 404, so the URL is the annual-conventions page."
+  },
+  {
+   "id": "aclp-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "ACLP",
+    "edition": 2027,
+    "name": "ACLP 2027",
+    "start_date": "2027-11-17",
+    "end_date": "2027-11-20",
+    "location": "National Harbor, MD",
+    "url": "https://clpsychiatry.org/annual-meetings/",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://clpsychiatry.org/annual-meetings/",
+     "quote": "2027 - Nov 17-20, 2027, Gaylord National, Harbor, Maryland",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "ACLP 2027 annual meeting National Harbor call for abstracts",
+    "clpsychiatry.org 2027 annual meeting Gaylord National Harbor",
+    "clpsychiatry.org/aclp-news"
+   ],
+   "note": "ACLP's page has a typo ('Gaylord National, Harbor, Maryland' = Gaylord National Resort, National Harbor, MD), so the verifier's city check for 'National Harbor' will fail; please accept the location manually. Dates verify. No 2027 abstract call yet (2026 deadline was Apr 1)."
+  },
+  {
+   "id": "aap-2026",
+   "action": "new_edition",
+   "new": {
+    "series": "AAP",
+    "edition": 2027,
+    "name": "AAP 2027",
+    "start_date": "2027-09-22",
+    "end_date": "2027-09-25",
+    "location": "Indianapolis, IN",
+    "url": "https://aap.joynmeeting.com/conference/",
+    "deadlines": []
+   },
+   "evidence": [
+    {
+     "url": "https://www.academicpsychiatry.org/cms/new-page",
+     "quote": "September 22 - 25, 2027 Westin Hotel - Indianapolis Indianapolis, IN",
+     "supports": [
+      "start_date",
+      "end_date",
+      "location"
+     ]
+    }
+   ],
+   "searched": [
+    "academicpsychiatry.org homepage and Future AAP Meetings page",
+    "aap.joynmeeting.com/conference/",
+    "AAP 2027 annual meeting Indianapolis call for submissions deadline"
+   ],
+   "note": "The old listing URL (academicpsychiatry.org/annual-meeting/) now returns 404; the 2027 meeting site is aap.joynmeeting.com/conference/ (registration opens April 20, 2027). No call for proposals or deadline posted yet; the 2026 deadline was late March, so expect one around early 2027."
+  },
+  {
+   "id": "promise-2026",
+   "action": "not_found",
+   "searched": [
+    "promiseconference.co.uk",
+    "PROMISE 2027 conference protecting mental health in sport exercise"
+   ],
+   "note": "promiseconference.co.uk still shows PROMISE 2026 (17-18 August 2026); no 2027 mention in static HTML, /abstract-submission/ is 404, and search found no 2027 announcement. Note: the 2026 venue was Colorado Springs, CO (1750 E Boulder St), not Boulder as the current listing says."
+  },
+  {
+   "id": "acnp-2027",
+   "action": "not_found",
+   "searched": [
+    "acnp.org/annual-meeting/",
+    "acnp.org/annual-meeting/submissions/",
+    "acnp.org/annual-meeting/dates-locations/",
+    "ACNP 66th annual meeting 2028 dates"
+   ],
+   "note": "No future abstract deadline for the Jan 10-13, 2027 San Diego meeting. The general poster deadline was Aug 27, 2026 and the 'Promising Targets' late-breaking call closed Oct 28, 2026 at 5:00pm Central. FYI for the next cycle: the dates-locations page lists the next meetings as Jan 10-13, 2028 at Atlantis Paradise Island, Bahamas and Dec 4-7, 2028 in Las Vegas, NV. No 2028 call for abstracts yet."
+  },
+  {
+   "id": "acp-2027",
+   "action": "not_found",
+   "searched": [
+    "American College of Psychiatrists 2027 annual meeting resident poster deadline acpsych.org",
+    "acpsych.org \"call for posters\" 2027 annual meeting San Diego submission deadline",
+    "acpsych.org annual-meeting and poster-session pages"
+   ],
+   "note": "acpsych.org poster-session page describes posters on Wednesday, February 17 but gives no submission deadline; no call-for-posters page found (404). Future meetings page confirms 2027 San Diego/Carlsbad Feb 17-21 and 2028 Rio Mar, Puerto Rico Feb 23-27. Deadline estimate (2026-09) has likely passed."
+  },
+  {
+   "id": "aadprt-2027",
+   "action": "not_found",
+   "searched": [
+    "aadprt.org/annual-meeting/workshops-posters",
+    "aadprt.org/annual-meeting/2027-annual-meeting",
+    "aadprt.org/annual-meeting/future-meetings"
+   ],
+   "note": "AADPRT 2027 abstract submission is closed (selections released end of Oct 2026). No other future abstract deadline for 2027. The only open window is the poster contest for accepted abstracts only (submissions 12/4/26 - 1/14/27), which is not a general abstract deadline. 2028 meeting is announced (Gaylord National, National Harbor, MD, Mon Mar 6 - Fri Mar 10, 2028) but no 2028 call for abstracts yet. Meeting registration Dec 4, 2026 - Jan 7, 2027 (late to Feb 2, 2027)."
+  }
+ ]
+}
