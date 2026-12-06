@@ -44,8 +44,10 @@ def collect(today, cfg):
     return sorted(due, key=lambda t: t[0]), sorted(opening, key=lambda t: t[0]), added
 
 
-ACCENT = "#1f4e4a"
-FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
+ACCENT = "#556cdb"         # fills and large text
+LINK = "#4a5fd0"           # small text links (passes contrast on white)
+INK, MUTED = "#333333", "#686868"
+FONT = "'Albert Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
 
 
 def short_date(date):
@@ -55,17 +57,17 @@ def short_date(date):
 def bullet(date, it, x):
     """One Smart Brevity bullet: bold date, linked name, the detail that matters."""
     url = it.get("url") or ""
-    name = (f'<a href="{esc(url)}" style="color:#111;text-decoration:underline">{esc(it["name"])}</a>'
+    name = (f'<a href="{esc(url)}" style="color:{LINK};text-decoration:none">{esc(it["name"])}</a>'
             if url.startswith("http") else esc(it["name"]))
     extra = [esc(x["label"].lower() if x.get("label") else "")] if x.get("label") else []
     if x.get("time"):
         extra.append(esc(x["time"]))
     tail = f" ({', '.join(extra)})" if extra else ""
-    return f'<li style="margin:0 0 6px"><b>{short_date(date)}</b> · {name}{tail}</li>'
+    return f'<li style="margin:0 0 7px"><b style="color:{INK};font-weight:600">{short_date(date)}</b> · {name}<span style="color:{MUTED}">{tail}</span></li>'
 
 
 def section(lead, rows):
-    return (f'<p style="margin:18px 0 6px"><b>{lead}</b></p>'
+    return (f'<p style="margin:20px 0 6px"><b style="font-weight:600">{lead}</b></p>'
             f'<ul style="margin:0;padding-left:20px">{"".join(rows)}</ul>')
 
 
@@ -91,7 +93,7 @@ def build(today, cfg):
     else:
         why = "A quiet stretch. New calls usually open in the next few weeks."
 
-    parts = [f'<p style="margin:0 0 14px"><b>Why it matters:</b> {why}</p>']
+    parts = [f'<p style="margin:0 0 14px"><b style="font-weight:600">Why it matters:</b> {why}</p>']
     if soon:
         parts.append(section("Due soon:", [bullet(*t) for t in soon]))
     if later:
@@ -100,21 +102,22 @@ def build(today, cfg):
         parts.append(section("Opening:", [bullet(*t) for t in opening]))
     if added:
         parts.append(section("New on the list:", [
-            f'<li style="margin:0 0 6px"><a href="{esc(i.get("url"))}" style="color:#111;text-decoration:underline">'
+            f'<li style="margin:0 0 6px"><a href="{esc(i.get("url"))}" style="color:{LINK};text-decoration:none">'
             f'{esc(i["name"])}</a>{" · " + esc(i["organization"]) if i.get("organization") else ""}</li>' for i in added]))
-    parts.append(f'<p style="margin:18px 0 0"><b>Go deeper:</b> <a href="{esc(site)}" style="color:{ACCENT}">'
+    parts.append(f'<p style="margin:20px 0 0"><b style="font-weight:600">Go deeper:</b> <a href="{esc(site)}" style="color:{LINK}">'
                  f'all listings, filters and a calendar feed</a></p>')
 
     words = len(re.sub(r"<[^>]+>", " ", "".join(parts)).split())
     minutes = max(1, round(words / 200))
-    body = (f'<div style="font-family:{FONT};color:#111;font-size:16px;line-height:1.5;max-width:560px">'
-            f'<div style="font-weight:800;font-size:13px;letter-spacing:.03em;color:{ACCENT}">'
-            f'{esc(cfg["name"]).upper()}</div>'
-            f'<div style="font-size:13px;color:#777;margin:2px 0 18px">{today:%B %Y} · {minutes}-minute read</div>'
-            f'<div style="font-weight:800;font-size:24px;line-height:1.2;margin:0 0 12px">{headline}</div>'
+    body = (f'<div style="font-family:{FONT};color:{INK};font-size:16px;line-height:1.55;max-width:560px">'
+            f'<div style="font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:{INK}">'
+            f'<span style="display:inline-block;width:8px;height:8px;border-radius:2px;background:{ACCENT};margin-right:7px"></span>'
+            f'{esc(cfg["name"])}</div>'
+            f'<div style="font-size:13px;color:{MUTED};margin:4px 0 22px">{today:%B %Y} · {minutes}-minute read</div>'
+            f'<div style="font-weight:400;font-size:28px;line-height:1.15;letter-spacing:-.01em;margin:0 0 14px">{headline}</div>'
             + "".join(parts) +
-            '<p style="margin:26px 0 0;font-size:13px;color:#777">Dates are checked monthly against each organizer\'s '
-            'own page. Confirm on the official site before you submit.</p></div>')
+            f'<p style="margin:28px 0 0;padding-top:14px;border-top:1px solid #e8e8e9;font-size:13px;color:{MUTED}">'
+            'Dates are checked monthly against each organizer\'s own page. Confirm on the official site before you submit.</p></div>')
 
     subject = headline[0].upper() + headline[1:]
     preview = (f"Next up: {due[0][1]['name']}{' ' + due[0][2]['label'].lower() if due[0][2].get('label') else ''}, "
