@@ -129,15 +129,21 @@ def slug(s):
 
 
 def summarize_change(old, new):
+    """Readable 'old -> new' lines, only for fields that actually changed."""
+    old = old or {}
+
+    def dl_text(lst):
+        return ", ".join(f"{fmt(d(x['date']))}{' (' + x['label'] + ')' if x.get('label') else ''}"
+                         for x in lst or [] if x.get("type", "deadline") == "deadline")
+
     parts = []
     for k, v in new.items():
         if k == "deadlines":
-            ov = ", ".join(f"{x['date']}" for x in (old or {}).get("deadlines", []) if x.get("type") == "deadline") or "none"
-            nv = ", ".join(f"{fmt(d(x['date']))}{' (' + x['label'] + ')' if x.get('label') else ''}"
-                           for x in v if x.get("type", "deadline") == "deadline")
-            parts.append(f"deadline: {ov} → **{nv}**")
-        elif k in ("start_date", "end_date", "location", "url", "name"):
-            parts.append(f"{k.replace('_', ' ')}: {(old or {}).get(k) or 'none'} → **{v}**")
+            ov, nv = dl_text(old.get("deadlines")), dl_text(v)
+            if nv and ov != nv:
+                parts.append(f"deadline: {ov or 'none'} → **{nv}**")
+        elif k in ("start_date", "end_date", "location", "url", "name") and old.get(k) != v:
+            parts.append(f"{k.replace('_', ' ')}: {old.get(k) or 'none'} → **{v}**")
     return "<br>".join(parts) or "re-confirmed, no change"
 
 
@@ -165,7 +171,7 @@ def main():
         good, problems = check_proposal(p, a.offline)
         new = p.get("new", {})
         if not good:
-            failed.append((p, old, problems))
+            failed.append((p, old, list(dict.fromkeys(problems))))
             continue
         src = good[0]["url"]
         if action == "confirm":
