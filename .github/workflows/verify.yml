@@ -25,6 +25,8 @@ jobs:
       - name: Check quotes and apply verified changes
         id: verify
         run: |
+          BASE=${{ github.event.pull_request.base.ref }}
+          git fetch --no-tags origin "+refs/heads/$BASE:refs/remotes/origin/$BASE"
           FILE=$(git diff --name-only origin/${{ github.event.pull_request.base.ref }}...HEAD -- 'checks/proposals-*.json' | tail -n1)
           [ -z "$FILE" ] && FILE=$(ls checks/proposals-*.json | tail -n1)
           git checkout origin/${{ github.event.pull_request.base.ref }} -- data
