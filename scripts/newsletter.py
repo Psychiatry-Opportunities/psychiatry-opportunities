@@ -11,6 +11,7 @@ import datetime as dt
 import html
 import json
 import os
+import re
 import sys
 from zoneinfo import ZoneInfo
 
@@ -43,39 +44,82 @@ def collect(today, cfg):
     return sorted(due, key=lambda t: t[0]), sorted(opening, key=lambda t: t[0]), added
 
 
-def row(date, it, x, verb):
-    label = f" ({esc(x['label'])})" if x.get("label") else ""
-    when = f"{verb} {fmt(date)}" + (f", {esc(x['time'])}" if x.get("time") else "")
+ACCENT = "#1f4e4a"
+FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif"
+
+
+def short_date(date):
+    return f"{date:%b} {date.day}"
+
+
+def bullet(date, it, x):
+    """One Smart Brevity bullet: bold date, linked name, the detail that matters."""
     url = it.get("url") or ""
-    name = f'<a href="{esc(url)}" style="color:#1f4e4a">{esc(it["name"])}</a>' if url.startswith("http") else esc(it["name"])
-    return (f'<tr><td style="padding:8px 0;border-bottom:1px solid #e2ddd1"><strong>{name}</strong>{label}<br>'
-            f'<span style="color:#5d6662;font-size:14px">{esc(it.get("organization"))} · {when}</span></td></tr>')
+    name = (f'<a href="{esc(url)}" style="color:#111;text-decoration:underline">{esc(it["name"])}</a>'
+            if url.startswith("http") else esc(it["name"]))
+    extra = [esc(x["label"].lower() if x.get("label") else "")] if x.get("label") else []
+    if x.get("time"):
+        extra.append(esc(x["time"]))
+    tail = f" ({', '.join(extra)})" if extra else ""
+    return f'<li style="margin:0 0 6px"><b>{short_date(date)}</b> · {name}{tail}</li>'
+
+
+def section(lead, rows):
+    return (f'<p style="margin:18px 0 6px"><b>{lead}</b></p>'
+            f'<ul style="margin:0;padding-left:20px">{"".join(rows)}</ul>')
 
 
 def build(today, cfg):
+    """Axios Smart Brevity style: one headline, bold lead-ins, short bullets, neutral voice, no signature."""
     due, opening, added = collect(today, cfg)
     site = cfg["site_url"]
-    month = f"{today:%B %Y}"
-    parts = [f'<p style="font-size:16px">Here is what is coming up for psychiatry residents. Each listing links to '
-             f'the organizer\'s own page, and dates are re-checked every month. Full list, filters and a calendar feed: '
-             f'<a href="{esc(site)}" style="color:#1f4e4a">{esc(site)}</a></p>']
+    soon = [t for t in due if (t[0] - today).days <= 30]
+    later = [t for t in due if (t[0] - today).days > 30]
+    within14 = sum(1 for t in due if (t[0] - today).days <= 14)
+
+    if soon:
+        headline = f"{len(soon)} deadline{'s' if len(soon) != 1 else ''} in the next 30 days"
+    elif due:
+        headline = f"{len(due)} deadline{'s' if len(due) != 1 else ''} in the next {cfg['newsletter']['window_days']} days"
+    else:
+        headline = "No deadlines in the next two months"
     if due:
-        parts.append(f'<h2 style="font-family:Georgia,serif;font-size:20px;margin:24px 0 4px">Deadlines in the next '
-                     f'{cfg["newsletter"]["window_days"]} days ({len(due)})</h2><table width="100%" cellspacing="0">'
-                     + "".join(row(dd, it, x, "Due") for dd, it, x in due) + "</table>")
+        first_date, first_it, first_x = due[0]
+        what = f"{first_it['name']}{' ' + first_x['label'].lower() if first_x.get('label') else ''}"
+        why = (f"{within14} close in the next two weeks, starting with {esc(what)} on {short_date(first_date)}."
+               if within14 > 1 else f"The next one is {esc(what)} on {short_date(first_date)}.")
+    else:
+        why = "A quiet stretch. New calls usually open in the next few weeks."
+
+    parts = [f'<p style="margin:0 0 14px"><b>Why it matters:</b> {why}</p>']
+    if soon:
+        parts.append(section("Due soon:", [bullet(*t) for t in soon]))
+    if later:
+        parts.append(section("On deck:", [bullet(*t) for t in later]))
     if opening:
-        parts.append('<h2 style="font-family:Georgia,serif;font-size:20px;margin:24px 0 4px">Opening this month</h2>'
-                     '<table width="100%" cellspacing="0">' + "".join(row(dd, it, x, "Opens") for dd, it, x in opening) + "</table>")
+        parts.append(section("Opening:", [bullet(*t) for t in opening]))
     if added:
-        parts.append('<h2 style="font-family:Georgia,serif;font-size:20px;margin:24px 0 4px">New on the list</h2><ul>'
-                     + "".join(f'<li><a href="{esc(i.get("url"))}" style="color:#1f4e4a">{esc(i["name"])}</a>'
-                               f' · {esc(i.get("organization"))}</li>' for i in added) + "</ul>")
-    parts.append('<p style="color:#5d6662;font-size:13px;margin-top:28px">Always confirm details on the official '
-                 'site before you submit. Know an opportunity that is missing? Reply to this email.</p>')
-    subject = f"{cfg['name']}, {month}: {len(due)} deadline{'s' if len(due) != 1 else ''} coming up"
-    preview = ", ".join(it["name"] for _, it, _ in due[:3]) or "This month's psychiatry opportunities"
+        parts.append(section("New on the list:", [
+            f'<li style="margin:0 0 6px"><a href="{esc(i.get("url"))}" style="color:#111;text-decoration:underline">'
+            f'{esc(i["name"])}</a>{" · " + esc(i["organization"]) if i.get("organization") else ""}</li>' for i in added]))
+    parts.append(f'<p style="margin:18px 0 0"><b>Go deeper:</b> <a href="{esc(site)}" style="color:{ACCENT}">'
+                 f'all listings, filters and a calendar feed</a></p>')
+
+    words = len(re.sub(r"<[^>]+>", " ", "".join(parts)).split())
+    minutes = max(1, round(words / 200))
+    body = (f'<div style="font-family:{FONT};color:#111;font-size:16px;line-height:1.5;max-width:560px">'
+            f'<div style="font-weight:800;font-size:13px;letter-spacing:.03em;color:{ACCENT}">'
+            f'{esc(cfg["name"]).upper()}</div>'
+            f'<div style="font-size:13px;color:#777;margin:2px 0 18px">{today:%B %Y} · {minutes}-minute read</div>'
+            f'<div style="font-weight:800;font-size:24px;line-height:1.2;margin:0 0 12px">{headline}</div>'
+            + "".join(parts) +
+            '<p style="margin:26px 0 0;font-size:13px;color:#777">Dates are checked monthly against each organizer\'s '
+            'own page. Confirm on the official site before you submit.</p></div>')
+
+    subject = headline[0].upper() + headline[1:]
+    preview = (f"Next up: {due[0][1]['name']}{' ' + due[0][2]['label'].lower() if due[0][2].get('label') else ''}, "
+               f"{short_date(due[0][0])}") if due else "This month's psychiatry opportunities"
     OUT.mkdir(exist_ok=True)
-    body = "\n".join(parts)
     (OUT / f"{today:%Y-%m}.html").write_text(body, encoding="utf-8")
     meta = {"subject": subject, "preview_text": preview, "due": len(due), "opening": len(opening), "added": len(added)}
     (OUT / f"{today:%Y-%m}.json").write_text(json.dumps(meta, indent=1), encoding="utf-8")
