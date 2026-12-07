@@ -165,7 +165,7 @@ def kit(method, path, body=None):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["build", "schedule", "cancel"])
+    ap.add_argument("cmd", choices=["build", "draft", "schedule", "cancel"])
     ap.add_argument("broadcast_id", nargs="?")
     ap.add_argument("--today")
     ap.add_argument("--send-at", dest="send_at", help="ISO send time; cancel does nothing after it")
@@ -181,6 +181,12 @@ def main():
         return
     body, meta = build(today, cfg)
     print(json.dumps(meta))
+    if a.cmd == "draft":
+        res = kit("POST", "/broadcasts", {
+            "subject": "[TEST] " + meta["subject"], "preview_text": meta["preview_text"], "content": body,
+            "description": f"Test draft {today:%Y-%m}", "public": False})
+        print(f"DRAFT_ID={res.get('broadcast', {}).get('id')} (saved as a draft in Kit, not sent)")
+        return
     if a.cmd == "schedule":
         if meta["due"] == 0 and meta["added"] == 0:
             print("nothing to send this month; skipping")

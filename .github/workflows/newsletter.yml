@@ -12,6 +12,10 @@ on:
         description: "Only build and open a preview issue, don't schedule"
         type: boolean
         default: true
+      kit_draft:
+        description: "Test: save this month's email as a draft in Kit (sends nothing)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -32,6 +36,10 @@ jobs:
         env:
           KIT_API_KEY: ${{ secrets.KIT_API_KEY }}
         run: |
+          if [ "${{ inputs.kit_draft }}" = "true" ]; then
+            python scripts/newsletter.py draft
+            exit 0
+          fi
           if [ "${{ inputs.dry_run }}" = "true" ] || [ -z "$KIT_API_KEY" ]; then
             python scripts/newsletter.py build
             echo "mode=preview" >> "$GITHUB_OUTPUT"
@@ -41,6 +49,7 @@ jobs:
           fi
           echo "file=newsletter/$(date +%Y-%m)" >> "$GITHUB_OUTPUT"
       - name: Open the preview issue
+        if: inputs.kit_draft != true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
