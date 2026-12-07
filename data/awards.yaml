@@ -423,17 +423,14 @@
   deadlines:
   - date: '2027-01-29'
     type: deadline
-    label: null
   - date: '2026-11-13'
     type: opens
-    label: null
   deadline_recurring: null
-  deadline_estimate: null
   notes: Applications OPEN (opened Nov 13, 2026); up to US$6,000; PI must be AAP member; decisions Apr 2027
-  url: https://www.academicpsychiatry.org/educational-scholarship-award/
+  url: https://www.academicpsychiatry.org/cms/educational-scholarship-grant
   raw_deadline: 29-Jan-27 (OPEN since Nov 13, 2026)
-  last_verified: null
-  verified_by: null
+  last_verified: '2026-12-06'
+  verified_by: quote-check
 - id: aacap-pilot-research-award
   kind: award
   name: AACAP Pilot Research Award
@@ -619,8 +616,8 @@
   notes: Submission through ASAP portal; paper $1,000, poster $500 + comp registration; one entry per category
   url: https://www.adolescentpsychiatry.org/resident-awards
   raw_deadline: 31-Jan-27 (2027 cycle; paper and poster)
-  last_verified: null
-  verified_by: null
+  last_verified: '2026-12-06'
+  verified_by: quote-check
 - id: travel-fellowship-awards-early-career-investigator
   kind: award
   name: Travel Fellowship Awards - Early Career Investigator
@@ -847,8 +844,8 @@
   notes: $2,500 honorarium + $1,000 travel; must attend ASCP 2027 (Chicago, 1–4 Jun-27); nomination letter + CV
   url: https://ascpp.org/the-henry-nasrallah-award/
   raw_deadline: 27-Jan-27 (2027 cycle)
-  last_verified: null
-  verified_by: null
+  last_verified: '2026-12-06'
+  verified_by: quote-check
 - id: research-colloquium-for-junior-psychiatrist-investigators
   kind: award
   name: Research Colloquium for Junior Psychiatrist Investigators
@@ -870,8 +867,8 @@
   notes: US and international participants welcome
   url: https://www.psychiatry.org/psychiatrists/research/research-colloquium-for-junior-psychiatrist-invest
   raw_deadline: 5-Jan-27 (2027 cycle; 11:59pm ET)
-  last_verified: null
-  verified_by: null
+  last_verified: '2026-12-06'
+  verified_by: quote-check
 - id: gap-fellowship
   kind: award
   name: GAP Fellowship
@@ -1002,5 +999,5 @@
   notes: FASPE Medical awards fellowships to 13 to 16 medical students and residents
   url: https://www.faspe-ethics.org/medical/
   raw_deadline: 3-Jan-27 (2027 cycle, 11:59pm ET; recommendations due 10-Jan-27)
-  last_verified: null
-  verified_by: null
+  last_verified: '2026-12-06'
+  verified_by: quote-check

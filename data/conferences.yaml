@@ -42,7 +42,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: painconnect-2026
   kind: conference
   series: PainConnect
@@ -67,7 +67,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: usasp-2026
   kind: conference
   series: USASP
@@ -89,7 +89,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: asam-2026
   kind: conference
   series: ASAM
@@ -130,7 +130,7 @@
   raw_status: Closed (47th Annual Mtg held Apr 2026); abstract deadline needs review
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: sobp-2026
   kind: conference
   series: SOBP
@@ -171,7 +171,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: apa-2026
   kind: conference
   series: APA
@@ -215,7 +215,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: brain-congress-2026
   kind: conference
   series: BRAIN congress
@@ -238,6 +238,10 @@
   last_verified: null
   verified_by: null
   superseded: false
+  next_search:
+    last_searched: '2026-12-06'
+    result: braincongress.com.br returns HTTP 403 to plain HTTP fetches (all URL variants tried), and WebFetch was blocked;
+      search found no 2027 edition announcement. Even if announced, the verifier could not fetch this site.
 - id: psych-elevate-2026
   kind: conference
   series: Psych Elevate
@@ -259,7 +263,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: cpdd-2026
   kind: conference
   series: CPDD
@@ -303,7 +307,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: cinp-2026
   kind: conference
   series: CINP
@@ -325,7 +329,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: wfsbp-2026
   kind: conference
   series: WFSBP
@@ -347,7 +351,7 @@
   raw_status: Closed; abstract deadline field needs review (see Change Log)
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: psych-congress-2026
   kind: conference
   series: Psych Congress
@@ -369,7 +373,7 @@
   raw_status: Closed (deadline was 7-Aug-26)
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: istss-2026
   kind: conference
   series: ISTSS
@@ -391,7 +395,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: wpa-2026
   kind: conference
   series: WPA
@@ -413,7 +417,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: isbd-2026
   kind: conference
   series: ISBD
@@ -435,7 +439,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: isam-2026
   kind: conference
   series: ISAM
@@ -477,6 +481,11 @@
   last_verified: null
   verified_by: null
   superseded: false
+  next_search:
+    last_searched: '2026-12-06'
+    result: 'The 19th NNDC Annual Research Conference (2027) is announced for Tallahassee, FL (host: Florida State University),
+      but only as ''December 2027 (TBD)'' in https://nndc.org/wp-content/uploads/2026/12/2027-NNDC-Annual-Research-Conference-Sponsorship-Information-V1.pdf,
+      with no exact dates and no poster/abstract deadline yet. Re-check in a month or two.'
 - id: ecnp-2026
   kind: conference
   series: ECNP
@@ -498,7 +507,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: mgh-psychopharm-2026
   kind: conference
   series: MGH Psychopharm
@@ -517,7 +526,7 @@
   raw_status: N/A (CME course, no abstracts)
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: masterpsych-2026
   kind: conference
   series: MasterPsych
@@ -536,7 +545,7 @@
   raw_status: N/A (CME course, no abstracts)
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: nacct-2026
   kind: conference
   series: NACCT
@@ -558,7 +567,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: aacap-2026
   kind: conference
   series: AACAP
@@ -580,7 +589,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: aapl-2026
   kind: conference
   series: AAPL
@@ -624,7 +633,7 @@
   raw_status: Closed (poster deadline was 3-Aug-26)
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: aamc-lsl-2026
   kind: conference
   series: AAMC LSL
@@ -646,7 +655,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: aaap-2026
   kind: conference
   series: AAAP
@@ -668,7 +677,7 @@
   raw_status: Closed (all submissions closed)
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: abct-2026
   kind: conference
   series: ABCT
@@ -690,7 +699,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: aclp-2026
   kind: conference
   series: ACLP
@@ -712,7 +721,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: acnp-2027
   kind: conference
   series: ACNP
@@ -735,6 +744,12 @@
   last_verified: null
   verified_by: null
   superseded: false
+  next_search:
+    last_searched: '2026-12-06'
+    result: 'No future abstract deadline for the Jan 10-13, 2027 San Diego meeting. The general poster deadline was Aug 27,
+      2026 and the ''Promising Targets'' late-breaking call closed Oct 28, 2026 at 5:00pm Central. FYI for the next cycle:
+      the dates-locations page lists the next meetings as Jan 10-13, 2028 at Atlantis Paradise Island, Bahamas and Dec 4-7,
+      2028 in Las Vegas, NV. No 2028 call for abstracts yet.'
 - id: acp-2027
   kind: conference
   series: ACP
@@ -754,6 +769,11 @@
   last_verified: null
   verified_by: null
   superseded: false
+  next_search:
+    last_searched: '2026-12-06'
+    result: acpsych.org poster-session page describes posters on Wednesday, February 17 but gives no submission deadline;
+      no call-for-posters page found (404). Future meetings page confirms 2027 San Diego/Carlsbad Feb 17-21 and 2028 Rio Mar,
+      Puerto Rico Feb 23-27. Deadline estimate (2026-09) has likely passed.
 - id: aadprt-2027
   kind: conference
   series: AADPRT
@@ -777,6 +797,12 @@
   last_verified: null
   verified_by: null
   superseded: false
+  next_search:
+    last_searched: '2026-12-06'
+    result: AADPRT 2027 abstract submission is closed (selections released end of Oct 2026). No other future abstract deadline
+      for 2027. The only open window is the poster contest for accepted abstracts only (submissions 12/4/26 - 1/14/27), which
+      is not a general abstract deadline. 2028 meeting is announced (Gaylord National, National Harbor, MD, Mon Mar 6 - Fri
+      Mar 10, 2028) but no 2028 call for abstracts yet. Meeting registration Dec 4, 2026 - Jan 7, 2027 (late to Feb 2, 2027).
 - id: iawmh-2027
   kind: conference
   series: International Women's Mental Health Congress
@@ -805,6 +831,11 @@
   last_verified: null
   verified_by: null
   superseded: false
+  next_search:
+    last_searched: '2026-12-06'
+    result: 'Could not confirm the listed 23 Dec 2026 undergraduate deadline: iawmh2027.org returns HTTP 403 to automated
+      fetches. iawmh.org (President''s letter) still confirms 14-17 March 2027 in Sitges and the past 30 Oct 2026 orals/posters
+      deadline, but does not mention the undergraduate deadline. Please check iawmh2027.org by hand.'
 - id: anpa-2027
   kind: conference
   series: ANPA
@@ -828,8 +859,8 @@
   raw_dates: march 17-20, 2027
   raw_deadline: '2-Oct-26; Late-breaking: 20-Dec-26 (11:59pm PT)'
   raw_status: Late-breaking open until 20-Dec-26 (regular closed 2-Oct-26)
-  last_verified: null
-  verified_by: null
+  last_verified: '2026-12-06'
+  verified_by: quote-check
   superseded: false
 - id: wadp-2027
   kind: conference
@@ -880,6 +911,11 @@
   last_verified: null
   verified_by: null
   superseded: false
+  next_search:
+    last_searched: '2026-12-06'
+    result: 'Could not confirm the listed 10 Dec 2026 poster deadline: every adaa.org page returns HTTP 403 to automated fetches.
+      Search shows the 2027 conference is April 1-3, 2027 in Atlanta, but no organizer page readable here states the poster
+      deadline. Please check https://adaa.org/conference/future-past-conferences by hand.'
 - id: epa-2027
   kind: conference
   series: EPA
@@ -966,8 +1002,8 @@
   raw_deadline: '25-Sep-26 (General Session, Clinical Case, Data Blitz, Power Symposia & Posters); Late-breaking posters:
     30-Nov-26 to 11-Jan-27'
   raw_status: Late-breaking posters open until 11-Jan-27 (opened 30-Nov-26); regular deadline closed 25-Sep-26
-  last_verified: null
-  verified_by: null
+  last_verified: '2026-12-06'
+  verified_by: quote-check
   superseded: false
 - id: apa-2027
   kind: conference
@@ -1052,8 +1088,8 @@
   raw_dates: Jun 3–6, 2027
   raw_deadline: 14-Jan-27 (Posters, 23:59 CET)
   raw_status: Open (posters until 14-Jan-27; notification end Feb-27)
-  last_verified: null
-  verified_by: null
+  last_verified: '2026-12-06'
+  verified_by: quote-check
   superseded: false
 - id: eapm-2027
   kind: conference
@@ -1093,8 +1129,8 @@
   raw_dates: Jun 24–27, 2027
   raw_deadline: 15-Dec-26
   raw_status: Open (deadline 15-Dec-26; notification mid-Feb-27)
-  last_verified: null
-  verified_by: null
+  last_verified: '2026-12-06'
+  verified_by: quote-check
   superseded: false
 - id: cpdd-2027
   kind: conference
@@ -1115,8 +1151,8 @@
   raw_dates: June 26-30, 2027
   raw_deadline: 7-Jan-27 (Posters/Orals)
   raw_status: Open (deadline 7-Jan-27)
-  last_verified: null
-  verified_by: null
+  last_verified: '2026-12-06'
+  verified_by: quote-check
   superseded: false
 - id: isam-2027
   kind: conference
@@ -1158,7 +1194,7 @@
   raw_status: Closed
   last_verified: null
   verified_by: null
-  superseded: false
+  superseded: true
 - id: cinp-2027
   kind: conference
   series: CINP
@@ -1205,8 +1241,8 @@
   raw_dates: Jun 24–26, 2027
   raw_deadline: 2-Feb-27 (Posters; window opens 1-Dec-26); Symposia closed 16-Nov-26
   raw_status: Not yet open (posters open 1-Dec-26, deadline 2-Feb-27; symposia closed 16-Nov-26)
-  last_verified: null
-  verified_by: null
+  last_verified: '2026-12-06'
+  verified_by: quote-check
   superseded: false
 - id: promise-2026
   kind: conference
@@ -1227,3 +1263,409 @@
   last_verified: null
   verified_by: null
   superseded: false
+  next_search:
+    last_searched: '2026-12-06'
+    result: 'promiseconference.co.uk still shows PROMISE 2026 (17-18 August 2026); no 2027 mention in static HTML, /abstract-submission/
+      is 404, and search found no 2027 announcement. Note: the 2026 venue was Colorado Springs, CO (1750 E Boulder St), not
+      Boulder as the current listing says.'
+- id: annual-assembly-of-hospice-palliative-care-2027
+  kind: conference
+  series: Annual Assembly of Hospice & Palliative Care
+  organization: American Academy of Hospice and Palliative Medicine / Hospice and Palliative Nurses Association
+  edition: 2027
+  name: Annual Assembly of Hospice & Palliative Care 2027
+  start_date: '2027-03-17'
+  end_date: '2027-03-20'
+  location: Pittsburgh, PA
+  url: https://aahpm.org/education-events/annual-assembly/
+  deadlines:
+  - date: '2026-07-07'
+    type: deadline
+    label: Summer call (abstracts & workshops)
+    time: 11:59pm PT
+  - date: '2026-09-28'
+    type: deadline
+    label: Fall call (late-breaking, trainee & RAPiD posters)
+    time: 11:59pm PT
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: painconnect-2027
+  kind: conference
+  series: PainConnect
+  organization: American Academy of Pain Medicine (AAPM)
+  edition: 2027
+  name: PainConnect 2027
+  start_date: '2027-03-18'
+  end_date: '2027-03-21'
+  location: Orlando, FL
+  url: https://painconnect.org/
+  deadlines:
+  - date: '2026-11-11'
+    type: deadline
+  - date: '2026-12-02'
+    type: opens
+    label: Late-breaking
+  - date: '2027-01-04'
+    type: deadline
+    label: Late-breaking
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: usasp-2027
+  kind: conference
+  series: USASP
+  organization: United States Association for the Study of Pain
+  edition: 2027
+  name: USASP 2027
+  start_date: '2027-03-15'
+  end_date: '2027-03-18'
+  location: Denver, CO
+  url: https://www.usasp.org/event-details/2027-usasp-annual-scientific-meeting
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: sspc-2027
+  kind: conference
+  series: SSPC
+  organization: Culture and Psychiatry
+  edition: 2027
+  name: SSPC 2027
+  start_date: '2027-04-01'
+  end_date: '2027-04-03'
+  location: San Diego, CA
+  url: https://psychiatryandculture.com/48th-annual-mtg-reg
+  deadlines:
+  - date: '2026-10-02'
+    type: deadline
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: aapdpp-2027
+  kind: conference
+  series: AAPDPP
+  organization: American Academy of Psychodynamic Psychiatry and Psychoanalysis
+  edition: 2027
+  name: AAPDPP 2027
+  start_date: '2027-04-29'
+  end_date: '2027-05-01'
+  location: New York, NY
+  url: https://aapdp.org/events/annual-meeting/
+  deadlines:
+  - date: '2026-10-01'
+    type: deadline
+    time: 11:59 pm ET
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: ascp-2027
+  kind: conference
+  series: ASCP
+  organization: Clinical Psychopharmacology
+  edition: 2027
+  name: ASCP 2027
+  start_date: '2027-06-01'
+  end_date: '2027-06-04'
+  location: Chicago, IL
+  url: https://ascpp.org/ascp-meetings/ascp-annual-meeting/
+  deadlines:
+  - date: '2027-01-27'
+    type: deadline
+    label: Posters & Individual Research Reports
+  - date: '2027-02-24'
+    type: opens
+    label: Late-breaking posters
+  - date: '2027-03-12'
+    type: deadline
+    label: Late-breaking posters
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: psych-elevate-2027
+  kind: conference
+  series: Psych Elevate
+  organization: HMP Global
+  edition: 2027
+  name: Psych Elevate 2027
+  start_date: '2027-06-03'
+  end_date: '2027-06-06'
+  location: Las Vegas, NV
+  url: https://www.hmpglobalevents.com/psych-congress-elevate
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: sdmh-2027
+  kind: conference
+  series: SDMH
+  organization: Society for Digital Mental Health
+  edition: 2027
+  name: SDMH 2027
+  start_date: '2027-06-07'
+  end_date: '2027-06-08'
+  location: Virtual
+  url: https://societydmh.org/annual-meeting/
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: cinp-2028
+  kind: conference
+  series: CINP
+  organization: Neuropsychopharmacology
+  edition: 2028
+  name: CINP 2028
+  start_date: '2028-06-21'
+  end_date: '2028-06-24'
+  location: Rio de Janeiro, Brazil
+  url: https://cinp.org/congress
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: wfsbp-2027
+  kind: conference
+  series: WFSBP
+  organization: Biological Psychiatry
+  edition: 2027
+  name: WFSBP 2027
+  start_date: '2027-08-18'
+  end_date: '2027-08-20'
+  location: Prague, Czech Republic
+  url: https://www.wfsbp-congress.org/
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: psych-congress-2027
+  kind: conference
+  series: Psych Congress
+  organization: HMP Global
+  edition: 2027
+  name: Psych Congress '27
+  start_date: '2027-09-15'
+  end_date: '2027-09-19'
+  location: Orlando, FL
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: istss-2027
+  kind: conference
+  series: ISTSS
+  organization: Traumatic Stress Studies
+  edition: 2027
+  name: ISTSS 2027
+  start_date: '2027-09-22'
+  end_date: '2027-09-25'
+  location: Washington, DC
+  url: https://istss.org/annual-meeting-hub/
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: wpa-2027
+  kind: conference
+  series: WPA
+  organization: World Psychiatric Assoc.
+  edition: 2027
+  name: WPA 2027
+  start_date: '2027-11-04'
+  end_date: '2027-11-07'
+  location: Cartagena, Colombia
+  url: https://www.wpanet.org/upcoming-congresses-events
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: isbd-2027
+  kind: conference
+  series: ISBD
+  organization: Bipolar Disorders
+  edition: 2027
+  name: ISBD 2027
+  start_date: '2027-09-14'
+  end_date: '2027-09-16'
+  location: Porto, Portugal
+  url: https://www.isbd.org/annual-conference
+  deadlines:
+  - date: '2027-01-14'
+    type: deadline
+    label: Symposia & workshops
+  - date: '2027-03-01'
+    type: deadline
+    label: Posters & oral abstracts
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: ecnp-2027
+  kind: conference
+  series: ECNP
+  organization: European Neuropsychopharm
+  edition: 2027
+  name: ECNP 2027
+  start_date: '2027-09-25'
+  end_date: '2027-09-28'
+  location: Barcelona, Spain
+  url: https://www.ecnp.eu/congress2027/
+  deadlines:
+  - date: '2027-01-28'
+    type: opens
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: mgh-psychopharm-2027
+  kind: conference
+  series: MGH Psychopharm
+  organization: Mass Gen / Harvard
+  edition: 2027
+  name: MGH Psychopharm
+  start_date: '2027-10-21'
+  end_date: '2027-10-24'
+  location: Boston, MA
+  url: https://lms.mghcme.org/Psychopharm2027
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: masterpsych-2027
+  kind: conference
+  series: MasterPsych
+  organization: American Physician Inst.
+  edition: 2027
+  name: MasterPsych 2027
+  start_date: '2027-09-27'
+  end_date: '2027-09-30'
+  location: San Diego, CA
+  url: https://www.masterpsych.com/psychiatry-conference/
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: nacct-2027
+  kind: conference
+  series: NACCT
+  organization: Clinical Toxicology
+  edition: 2027
+  name: NACCT 2027
+  start_date: '2027-09-15'
+  end_date: '2027-09-19'
+  location: Charlotte, NC
+  url: https://www.clintox.org/nacct
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: aacap-2027
+  kind: conference
+  series: AACAP
+  organization: Child & Adolescent
+  edition: 2027
+  name: AACAP 2027
+  start_date: '2027-10-25'
+  end_date: '2027-10-30'
+  location: New York, NY
+  url: https://www.aacap.org/AnnualMeeting-2027
+  deadlines:
+  - date: '2027-02-11'
+    type: deadline
+    label: Posters
+    time: 11:59 pm ET
+  - date: '2027-06-07'
+    type: deadline
+    label: Late Posters
+    time: 11:59 pm ET
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: nei-fall-2027
+  kind: conference
+  series: NEI Fall
+  organization: Neuroscience Ed. Institute
+  edition: 2027
+  name: NEI Fall 2027
+  start_date: '2027-11-04'
+  end_date: '2027-11-07'
+  location: Colorado Springs, CO
+  url: https://www.neiglobal.com/Default.aspx?tabname=CNGOverview
+  deadlines:
+  - date: '2027-08-02'
+    type: deadline
+    label: Posters
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: aamc-lsl-2027
+  kind: conference
+  series: AAMC LSL
+  organization: Assoc. American Med Col.
+  edition: 2027
+  name: AAMC LSL 2027
+  start_date: '2027-11-12'
+  end_date: '2027-11-16'
+  location: Washington, DC
+  url: https://www.aamc.org/learn-network/learn-serve-lead
+  deadlines:
+  - date: '2026-12-07'
+    type: deadline
+    label: Medical education sessions/abstracts
+    time: 11:59pm PT
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: aaap-2027
+  kind: conference
+  series: AAAP
+  organization: Addiction Psychiatry
+  edition: 2027
+  name: AAAP 2027
+  start_date: '2027-11-11'
+  end_date: '2027-11-14'
+  location: Washington, DC
+  url: https://www.aaap.org/training-events/annual-meeting/
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: abct-2027
+  kind: conference
+  series: ABCT
+  organization: Behavioral/Cognitive Therapy
+  edition: 2027
+  name: ABCT 2027
+  start_date: '2027-11-18'
+  end_date: '2027-11-21'
+  location: New Orleans, LA
+  url: https://www.abct.org/convention-ce/annual-conventions/
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: aclp-2027
+  kind: conference
+  series: ACLP
+  organization: Consultation-Liaison
+  edition: 2027
+  name: ACLP 2027
+  start_date: '2027-11-17'
+  end_date: '2027-11-20'
+  url: https://clpsychiatry.org/annual-meetings/
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
+- id: aap-2027
+  kind: conference
+  series: AAP
+  organization: Academic Psychiatry
+  edition: 2027
+  name: AAP 2027
+  start_date: '2027-09-22'
+  end_date: '2027-09-25'
+  location: Indianapolis, IN
+  url: https://aap.joynmeeting.com/conference/
+  deadlines: []
+  last_verified: '2026-12-06'
+  verified_by: quote-check
+  added: '2026-12-06'
