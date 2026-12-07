@@ -54,72 +54,95 @@ def short_date(date):
     return f"{date:%b} {date.day}"
 
 
+def meeting_dates(it):
+    s, e = d(it.get("start_date")), d(it.get("end_date"))
+    if not s:
+        return ""
+    if not e or e == s:
+        return f"{s:%b} {s.day}, {s.year}"
+    if (s.year, s.month) == (e.year, e.month):
+        return f"{s:%b} {s.day}–{e.day}, {s.year}"
+    if s.year == e.year:
+        return f"{s:%b} {s.day} – {e:%b} {e.day}, {s.year}"
+    return f"{fmt(s)} – {fmt(e)}"
+
+
+def clip(text, n=170):
+    text = re.sub(r"\s+", " ", text or "").strip()
+    return text if len(text) <= n else text[:n].rsplit(" ", 1)[0].rstrip(",;") + "…"
+
+
+def detail_line(it):
+    """Second line under each bullet: full organizer, place and meeting dates, or an award's short description."""
+    if it["kind"] == "conference":
+        bits = [it.get("organization"), it.get("location"), meeting_dates(it)]
+    else:
+        desc = "; ".join(x for x in (it.get("focus"), it.get("benefits")) if x)
+        bits = [it.get("organization"), clip(desc, 120)]
+    return " · ".join(esc(b) for b in bits if b)
+
+
 def bullet(date, it, x):
-    """One Smart Brevity bullet: bold date, linked name, the detail that matters."""
+    """Short line (bold date, linked name, detail) with the full details underneath."""
     url = it.get("url") or ""
     name = (f'<a href="{esc(url)}" style="color:{LINK};text-decoration:none">{esc(it["name"])}</a>'
             if url.startswith("http") else esc(it["name"]))
-    extra = [esc(x["label"].lower() if x.get("label") else "")] if x.get("label") else []
+    extra = [esc(x["label"].lower())] if x.get("label") else []
     if x.get("time"):
         extra.append(esc(x["time"]))
     tail = f" ({', '.join(extra)})" if extra else ""
-    return f'<li style="margin:0 0 7px"><b style="color:{INK};font-weight:600">{short_date(date)}</b> · {name}<span style="color:{MUTED}">{tail}</span></li>'
+    sub = detail_line(it)
+    sub_html = f'<br><span style="font-size:14px;color:{MUTED}">{sub}</span>' if sub else ""
+    return (f'<li style="margin:0 0 12px"><b style="color:{INK};font-weight:600">{short_date(date)}</b> · {name}'
+            f'<span style="color:{MUTED}">{tail}</span>{sub_html}</li>')
 
 
 def section(lead, rows):
-    return (f'<p style="margin:20px 0 6px"><b style="font-weight:600">{lead}</b></p>'
+    return (f'<p style="margin:22px 0 8px"><b style="font-weight:600">{lead}</b></p>'
             f'<ul style="margin:0;padding-left:20px">{"".join(rows)}</ul>')
 
 
 def build(today, cfg):
-    """Axios Smart Brevity style: one headline, bold lead-ins, short bullets, neutral voice, no signature."""
+    """Smart Brevity style, neutral voice, no signature."""
     due, opening, added = collect(today, cfg)
     site = cfg["site_url"]
     soon = [t for t in due if (t[0] - today).days <= 30]
     later = [t for t in due if (t[0] - today).days > 30]
-    within14 = sum(1 for t in due if (t[0] - today).days <= 14)
+    n = len(soon)
+    headline = (f"{n} deadline{'s' if n != 1 else ''} in the next 30 days" if n
+                else "No deadlines in the next 30 days")
 
+    parts = [f'<p style="margin:0 0 6px;color:{MUTED}">A monthly newsletter with the upcoming deadlines for '
+             f'psychiatry conferences and awards.</p>']
     if soon:
-        headline = f"{len(soon)} deadline{'s' if len(soon) != 1 else ''} in the next 30 days"
-    elif due:
-        headline = f"{len(due)} deadline{'s' if len(due) != 1 else ''} in the next {cfg['newsletter']['window_days']} days"
-    else:
-        headline = "No deadlines in the next two months"
-    if due:
-        first_date, first_it, first_x = due[0]
-        what = f"{first_it['name']}{' ' + first_x['label'].lower() if first_x.get('label') else ''}"
-        why = (f"{within14} close in the next two weeks, starting with {esc(what)} on {short_date(first_date)}."
-               if within14 > 1 else f"The next one is {esc(what)} on {short_date(first_date)}.")
-    else:
-        why = "A quiet stretch. New calls usually open in the next few weeks."
-
-    parts = [f'<p style="margin:0 0 14px"><b style="font-weight:600">Why it matters:</b> {why}</p>']
-    if soon:
-        parts.append(section("Due soon:", [bullet(*t) for t in soon]))
+        parts.append(section("Deadlines due in the next 30 days", [bullet(*t) for t in soon]))
     if later:
-        parts.append(section("On deck:", [bullet(*t) for t in later]))
+        parts.append(section("Deadlines due in 30 to 60 days", [bullet(*t) for t in later]))
     if opening:
-        parts.append(section("Opening:", [bullet(*t) for t in opening]))
+        parts.append(section("Opening this month", [bullet(*t) for t in opening]))
     if added:
-        parts.append(section("New on the list:", [
-            f'<li style="margin:0 0 6px"><a href="{esc(i.get("url"))}" style="color:{LINK};text-decoration:none">'
-            f'{esc(i["name"])}</a>{" · " + esc(i["organization"]) if i.get("organization") else ""}</li>' for i in added]))
-    parts.append(f'<p style="margin:20px 0 0"><b style="font-weight:600">Go deeper:</b> <a href="{esc(site)}" style="color:{LINK}">'
-                 f'all listings, filters and a calendar feed</a></p>')
+        extra_new = max(0, len(added) - 8)
+        added = sorted(added, key=lambda i: i.get("start_date") or "9999")[:8]
+        parts.append(section("New on the list", [
+            f'<li style="margin:0 0 12px"><a href="{esc(i.get("url"))}" style="color:{LINK};text-decoration:none">'
+            f'{esc(i["name"])}</a><br><span style="font-size:14px;color:{MUTED}">{detail_line(i)}</span></li>'
+            for i in added]))
+        if extra_new:
+            parts.append(f'<p style="margin:0;font-size:14px;color:{MUTED}">…and {extra_new} more on '
+                         f'<a href="{esc(site)}" style="color:{LINK}">the site</a>.</p>')
+    parts.append(f'<p style="margin:22px 0 0"><b style="font-weight:600">Go deeper:</b> <a href="{esc(site)}" '
+                 f'style="color:{LINK}">all listings, filters and a calendar feed</a></p>')
 
-    words = len(re.sub(r"<[^>]+>", " ", "".join(parts)).split())
-    minutes = max(1, round(words / 200))
     body = (f'<div style="font-family:{FONT};color:{INK};font-size:16px;line-height:1.55;max-width:560px">'
             f'<div style="font-weight:600;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:{INK}">'
             f'<span style="display:inline-block;width:8px;height:8px;border-radius:2px;background:{ACCENT};margin-right:7px"></span>'
-            f'{esc(cfg["name"])}</div>'
-            f'<div style="font-size:13px;color:{MUTED};margin:4px 0 22px">{today:%B %Y} · {minutes}-minute read</div>'
-            f'<div style="font-weight:400;font-size:28px;line-height:1.15;letter-spacing:-.01em;margin:0 0 14px">{headline}</div>'
+            f'{esc(cfg["name"])} · {today:%B %Y}</div>'
+            f'<div style="font-weight:400;font-size:28px;line-height:1.15;letter-spacing:-.01em;margin:18px 0 10px">{headline}</div>'
             + "".join(parts) +
             f'<p style="margin:28px 0 0;padding-top:14px;border-top:1px solid #e8e8e9;font-size:13px;color:{MUTED}">'
             'Dates are checked monthly against each organizer\'s own page. Confirm on the official site before you submit.</p></div>')
 
-    subject = headline[0].upper() + headline[1:]
+    subject = headline
     preview = (f"Next up: {due[0][1]['name']}{' ' + due[0][2]['label'].lower() if due[0][2].get('label') else ''}, "
                f"{short_date(due[0][0])}") if due else "This month's psychiatry opportunities"
     OUT.mkdir(exist_ok=True)

@@ -4,7 +4,7 @@
   series: AADPRT
   edition: 2026
   name: AADPRT 2026
-  organization: Psych Residency Training
+  organization: American Association of Directors of Psychiatric Residency Training
   start_date: '2026-03-02'
   end_date: '2026-03-06'
   location: Orlando, FL
@@ -21,6 +21,7 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Psych Residency Training
 - id: annual-assembly-of-hospice-palliative-care-2026
   kind: conference
   series: Annual Assembly of Hospice & Palliative Care
@@ -48,7 +49,7 @@
   series: PainConnect
   edition: 2026
   name: PainConnect 2026
-  organization: American Academy of Pain Medicine (AAPM)
+  organization: American Academy of Pain Medicine
   start_date: '2026-03-05'
   end_date: '2026-03-08'
   location: Salt Lake City, UT
@@ -68,6 +69,7 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: American Academy of Pain Medicine (AAPM)
 - id: usasp-2026
   kind: conference
   series: USASP
@@ -95,7 +97,7 @@
   series: ASAM
   edition: 2026
   name: ASAM 2026
-  organization: Addiction Medicine
+  organization: American Society of Addiction Medicine
   start_date: '2026-04-23'
   end_date: '2026-04-26'
   location: San Diego, CA
@@ -112,12 +114,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Addiction Medicine
 - id: sspc-2026
   kind: conference
   series: SSPC
   edition: 2026
   name: SSPC 2026
-  organization: Culture and Psychiatry
+  organization: Society for the Study of Psychiatry and Culture
   start_date: '2026-04-23'
   end_date: '2026-04-25'
   location: Detroit, MI
@@ -131,12 +134,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Culture and Psychiatry
 - id: sobp-2026
   kind: conference
   series: SOBP
   edition: 2026
   name: SOBP 2026
-  organization: Biological Psychiatry
+  organization: Society of Biological Psychiatry
   start_date: '2026-04-30'
   end_date: '2026-05-02'
   location: New York City, NY
@@ -153,6 +157,7 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Biological Psychiatry
 - id: aapdpp-2026
   kind: conference
   series: AAPDPP
@@ -177,7 +182,7 @@
   series: APA
   edition: 2026
   name: APA 2026
-  organization: American Psychiatric Assoc.
+  organization: American Psychiatric Association
   start_date: '2026-05-16'
   end_date: '2026-05-20'
   location: San Francisco, CA
@@ -194,12 +199,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: American Psychiatric Assoc.
 - id: ascp-2026
   kind: conference
   series: ASCP
   edition: 2026
   name: ASCP 2026
-  organization: Clinical Psychopharmacology
+  organization: American Society of Clinical Psychopharmacology
   start_date: '2026-05-26'
   end_date: '2026-05-29'
   location: Miami Beach, FL
@@ -216,6 +222,7 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Clinical Psychopharmacology
 - id: brain-congress-2026
   kind: conference
   series: BRAIN congress
@@ -247,7 +254,7 @@
   series: Psych Elevate
   edition: 2026
   name: Psych Elevate 2026
-  organization: HMP Global
+  organization: Psych Congress (HMP Global)
   start_date: '2026-06-03'
   end_date: '2026-06-06'
   location: Las Vegas, NV
@@ -264,12 +271,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: HMP Global
 - id: cpdd-2026
   kind: conference
   series: CPDD
   edition: 2026
   name: CPDD 2026
-  organization: Drug Dependence
+  organization: College on Problems of Drug Dependence
   start_date: '2026-06-13'
   end_date: '2026-06-18'
   location: Portland, OR
@@ -286,6 +294,7 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Drug Dependence
 - id: sdmh-2026
   kind: conference
   series: SDMH
@@ -313,7 +322,7 @@
   series: CINP
   edition: 2026
   name: CINP 2026
-  organization: Neuropsychopharmacology
+  organization: International College of Neuropsychopharmacology
   start_date: '2026-06-26'
   end_date: '2026-06-29'
   location: Glasgow, UK
@@ -330,12 +339,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Neuropsychopharmacology
 - id: wfsbp-2026
   kind: conference
   series: WFSBP
   edition: 2026
   name: WFSBP 2026
-  organization: Biological Psychiatry
+  organization: World Federation of Societies of Biological Psychiatry
   start_date: '2026-08-27'
   end_date: '2026-08-30'
   location: Jaipur, India
@@ -352,12 +362,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Biological Psychiatry
 - id: psych-congress-2026
   kind: conference
   series: Psych Congress
   edition: 2026
   name: Psych Congress '26
-  organization: HMP Global
+  organization: Psych Congress (HMP Global)
   start_date: '2026-09-15'
   end_date: '2026-09-19'
   location: New Orleans, LA
@@ -374,12 +385,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: HMP Global
 - id: istss-2026
   kind: conference
   series: ISTSS
   edition: 2026
   name: ISTSS 2026
-  organization: Traumatic Stress Studies
+  organization: International Society for Traumatic Stress Studies
   start_date: '2026-09-23'
   end_date: '2026-09-26'
   location: San Antonio, TX
@@ -396,12 +408,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Traumatic Stress Studies
 - id: wpa-2026
   kind: conference
   series: WPA
   edition: 2026
   name: WPA 2026
-  organization: World Psychiatric Assoc.
+  organization: World Psychiatric Association
   start_date: '2026-09-23'
   end_date: '2026-09-26'
   location: Stockholm, Sweden
@@ -418,12 +431,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: World Psychiatric Assoc.
 - id: isbd-2026
   kind: conference
   series: ISBD
   edition: 2026
   name: ISBD 2026
-  organization: Bipolar Disorders
+  organization: International Society for Bipolar Disorders
   start_date: '2026-09-28'
   end_date: '2026-09-30'
   location: Vancouver, Canada
@@ -440,12 +454,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Bipolar Disorders
 - id: isam-2026
   kind: conference
   series: ISAM
   edition: 2026
   name: ISAM 2026
-  organization: Addiction Medicine
+  organization: International Society of Addiction Medicine
   start_date: '2026-10-01'
   end_date: '2026-10-03'
   location: Rotterdam, NL
@@ -462,12 +477,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Addiction Medicine
 - id: nndc-2026
   kind: conference
   series: NNDC
   edition: 2026
   name: NNDC 2026
-  organization: Depression Centers
+  organization: National Network of Depression Centers
   start_date: '2026-10-19'
   end_date: '2026-10-20'
   location: Austin, TX
@@ -486,12 +502,13 @@
     result: 'The 19th NNDC Annual Research Conference (2027) is announced for Tallahassee, FL (host: Florida State University),
       but only as ''December 2027 (TBD)'' in https://nndc.org/wp-content/uploads/2026/12/2027-NNDC-Annual-Research-Conference-Sponsorship-Information-V1.pdf,
       with no exact dates and no poster/abstract deadline yet. Re-check in a month or two.'
+  raw_organization: Depression Centers
 - id: ecnp-2026
   kind: conference
   series: ECNP
   edition: 2026
   name: ECNP 2026
-  organization: European Neuropsychopharm
+  organization: European College of Neuropsychopharmacology
   start_date: '2026-10-10'
   end_date: '2026-10-13'
   location: Munich, Germany
@@ -508,12 +525,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: European Neuropsychopharm
 - id: mgh-psychopharm-2026
   kind: conference
   series: MGH Psychopharm
   edition: 2026
   name: MGH Psychopharm
-  organization: Mass Gen / Harvard
+  organization: Massachusetts General Hospital Psychiatry Academy
   start_date: '2026-10-16'
   end_date: '2026-10-18'
   location: Boston, MA
@@ -527,12 +545,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Mass Gen / Harvard
 - id: masterpsych-2026
   kind: conference
   series: MasterPsych
   edition: 2026
   name: MasterPsych 2026
-  organization: American Physician Inst.
+  organization: American Physician Institute
   start_date: '2026-10-19'
   end_date: '2026-10-22'
   location: Newport Beach, CA
@@ -546,12 +565,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: American Physician Inst.
 - id: nacct-2026
   kind: conference
   series: NACCT
   edition: 2026
   name: NACCT 2026
-  organization: Clinical Toxicology
+  organization: North American Congress of Clinical Toxicology
   start_date: '2026-10-21'
   end_date: '2026-10-25'
   location: San Diego, CA
@@ -568,12 +588,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Clinical Toxicology
 - id: aacap-2026
   kind: conference
   series: AACAP
   edition: 2026
   name: AACAP 2026
-  organization: Child & Adolescent
+  organization: American Academy of Child and Adolescent Psychiatry
   start_date: '2026-10-26'
   end_date: '2026-10-31'
   location: Atlanta, GA
@@ -590,12 +611,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Child & Adolescent
 - id: aapl-2026
   kind: conference
   series: AAPL
   edition: 2026
   name: AAPL 2026
-  organization: Psychiatry and the Law
+  organization: American Academy of Psychiatry and the Law
   start_date: '2026-10-26'
   end_date: '2026-11-01'
   location: Tampa, FL
@@ -612,12 +634,13 @@
   last_verified: null
   verified_by: null
   superseded: false
+  raw_organization: Psychiatry and the Law
 - id: nei-fall-2026
   kind: conference
   series: NEI Fall
   edition: 2026
   name: NEI Fall 2026
-  organization: Neuroscience Ed. Institute
+  organization: Neuroscience Education Institute
   start_date: '2026-11-05'
   end_date: '2026-11-08'
   location: Colorado Springs, CO
@@ -634,12 +657,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Neuroscience Ed. Institute
 - id: aamc-lsl-2026
   kind: conference
   series: AAMC LSL
   edition: 2026
   name: AAMC LSL 2026
-  organization: Assoc. American Med Col.
+  organization: Association of American Medical Colleges
   start_date: '2026-11-06'
   end_date: '2026-11-10'
   location: Anaheim, CA
@@ -656,12 +680,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Assoc. American Med Col.
 - id: aaap-2026
   kind: conference
   series: AAAP
   edition: 2026
   name: AAAP 2026
-  organization: Addiction Psychiatry
+  organization: American Academy of Addiction Psychiatry
   start_date: '2026-11-12'
   end_date: '2026-11-15'
   location: Memphis, TN
@@ -678,12 +703,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Addiction Psychiatry
 - id: abct-2026
   kind: conference
   series: ABCT
   edition: 2026
   name: ABCT 2026
-  organization: Behavioral/Cognitive Therapy
+  organization: Association for Behavioral and Cognitive Therapies
   start_date: '2026-11-12'
   end_date: '2026-11-15'
   location: Baltimore, MD
@@ -700,12 +726,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Behavioral/Cognitive Therapy
 - id: aclp-2026
   kind: conference
   series: ACLP
   edition: 2026
   name: ACLP 2026
-  organization: Consultation-Liaison
+  organization: Academy of Consultation-Liaison Psychiatry
   start_date: '2026-11-18'
   end_date: '2026-11-21'
   location: San Diego, CA
@@ -722,12 +749,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Consultation-Liaison
 - id: acnp-2027
   kind: conference
   series: ACNP
   edition: 2027
   name: ACNP 2027
-  organization: Neuropsychopharmacology
+  organization: American College of Neuropsychopharmacology
   start_date: '2027-01-10'
   end_date: '2027-01-13'
   location: San Diego, CA
@@ -750,12 +778,13 @@
       2026 and the ''Promising Targets'' late-breaking call closed Oct 28, 2026 at 5:00pm Central. FYI for the next cycle:
       the dates-locations page lists the next meetings as Jan 10-13, 2028 at Atlantis Paradise Island, Bahamas and Dec 4-7,
       2028 in Las Vegas, NV. No 2028 call for abstracts yet.'
+  raw_organization: Neuropsychopharmacology
 - id: acp-2027
   kind: conference
   series: ACP
   edition: 2027
   name: ACP 2027
-  organization: College of Psychiatrists
+  organization: American College of Psychiatrists
   start_date: '2027-02-17'
   end_date: '2027-02-21'
   location: San Diego, CA
@@ -774,12 +803,13 @@
     result: acpsych.org poster-session page describes posters on Wednesday, February 17 but gives no submission deadline;
       no call-for-posters page found (404). Future meetings page confirms 2027 San Diego/Carlsbad Feb 17-21 and 2028 Rio Mar,
       Puerto Rico Feb 23-27. Deadline estimate (2026-09) has likely passed.
+  raw_organization: College of Psychiatrists
 - id: aadprt-2027
   kind: conference
   series: AADPRT
   edition: 2027
   name: AADPRT 2027
-  organization: Psych Residency Training
+  organization: American Association of Directors of Psychiatric Residency Training
   start_date: '2027-02-28'
   end_date: '2027-03-04'
   location: Nashville, TN
@@ -803,12 +833,13 @@
       for 2027. The only open window is the poster contest for accepted abstracts only (submissions 12/4/26 - 1/14/27), which
       is not a general abstract deadline. 2028 meeting is announced (Gaylord National, National Harbor, MD, Mon Mar 6 - Fri
       Mar 10, 2028) but no 2028 call for abstracts yet. Meeting registration Dec 4, 2026 - Jan 7, 2027 (late to Feb 2, 2027).
+  raw_organization: Psych Residency Training
 - id: iawmh-2027
   kind: conference
   series: International Women's Mental Health Congress
   edition: 2027
   name: International Women's Mental Health Congress 2027
-  organization: null
+  organization: International Association for Women's Mental Health
   start_date: '2027-03-14'
   end_date: '2027-03-17'
   location: Sitges (Barcelona), Spain
@@ -836,12 +867,13 @@
     result: 'Could not confirm the listed 23 Dec 2026 undergraduate deadline: iawmh2027.org returns HTTP 403 to automated
       fetches. iawmh.org (President''s letter) still confirms 14-17 March 2027 in Sitges and the past 30 Oct 2026 orals/posters
       deadline, but does not mention the undergraduate deadline. Please check iawmh2027.org by hand.'
+  raw_organization: null
 - id: anpa-2027
   kind: conference
   series: ANPA
   edition: 2027
   name: ANPA 2027
-  organization: Neuropsychiatric Assoc.
+  organization: American Neuropsychiatric Association
   start_date: '2027-03-17'
   end_date: '2027-03-20'
   location: Albuquerque, NM
@@ -862,12 +894,13 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   superseded: false
+  raw_organization: Neuropsychiatric Assoc.
 - id: wadp-2027
   kind: conference
   series: WADP
   edition: 2027
   name: WADP 2027
-  organization: Dynamic Psychiatry
+  organization: World Association of Dynamic Psychiatry
   start_date: '2027-03-22'
   end_date: '2027-03-26'
   location: Vienna, Austria
@@ -884,12 +917,13 @@
   last_verified: null
   verified_by: null
   superseded: false
+  raw_organization: Dynamic Psychiatry
 - id: adaa-2027
   kind: conference
   series: ADAA
   edition: 2027
   name: ADAA 2027
-  organization: Anxiety & Depression
+  organization: Anxiety and Depression Association of America
   start_date: '2027-04-01'
   end_date: '2027-04-03'
   location: Atlanta, GA
@@ -916,12 +950,13 @@
     result: 'Could not confirm the listed 10 Dec 2026 poster deadline: every adaa.org page returns HTTP 403 to automated fetches.
       Search shows the 2027 conference is April 1-3, 2027 in Atlanta, but no organizer page readable here states the poster
       deadline. Please check https://adaa.org/conference/future-past-conferences by hand.'
+  raw_organization: Anxiety & Depression
 - id: epa-2027
   kind: conference
   series: EPA
   edition: 2027
   name: EPA 2027
-  organization: European Psychiatric Assoc.
+  organization: European Psychiatric Association
   start_date: '2027-04-03'
   end_date: '2027-04-06'
   location: Florence, Italy
@@ -938,12 +973,13 @@
   last_verified: null
   verified_by: null
   superseded: false
+  raw_organization: European Psychiatric Assoc.
 - id: asam-2027
   kind: conference
   series: ASAM
   edition: 2027
   name: ASAM 2027
-  organization: Addiction Medicine
+  organization: American Society of Addiction Medicine
   start_date: '2027-04-07'
   end_date: '2027-04-11'
   location: Minneapolis, MN
@@ -957,12 +993,13 @@
   last_verified: null
   verified_by: null
   superseded: false
+  raw_organization: Addiction Medicine
 - id: sirs-2027
   kind: conference
   series: SIRS
   edition: 2027
   name: SIRS 2027
-  organization: Schizophrenia Research
+  organization: Schizophrenia International Research Society
   start_date: '2027-04-10'
   end_date: '2027-04-14'
   location: Montreal, Canada
@@ -976,12 +1013,13 @@
   last_verified: null
   verified_by: null
   superseded: false
+  raw_organization: Schizophrenia Research
 - id: aagp-2027
   kind: conference
   series: AAGP
   edition: 2027
   name: AAGP 2027
-  organization: Geriatric Psychiatry
+  organization: American Association for Geriatric Psychiatry
   start_date: '2027-04-16'
   end_date: '2027-04-19'
   location: San Diego, CA
@@ -1005,12 +1043,13 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   superseded: false
+  raw_organization: Geriatric Psychiatry
 - id: apa-2027
   kind: conference
   series: APA
   edition: 2027
   name: APA 2027
-  organization: American Psychiatric Assoc.
+  organization: American Psychiatric Association
   start_date: '2027-05-01'
   end_date: '2027-05-05'
   location: New York City, NY
@@ -1027,12 +1066,13 @@
   last_verified: null
   verified_by: null
   superseded: false
+  raw_organization: American Psychiatric Assoc.
 - id: sobp-2027
   kind: conference
   series: SOBP
   edition: 2027
   name: SOBP 2027
-  organization: Biological Psychiatry
+  organization: Society of Biological Psychiatry
   start_date: '2027-05-06'
   end_date: '2027-05-08'
   location: Chicago, IL
@@ -1049,12 +1089,13 @@
   last_verified: null
   verified_by: null
   superseded: false
+  raw_organization: Biological Psychiatry
 - id: nei-spring-2027
   kind: conference
   series: NEI Spring
   edition: 2027
   name: NEI Spring 2027
-  organization: Neuroscience Ed. Institute
+  organization: Neuroscience Education Institute
   start_date: '2027-05-21'
   end_date: '2027-05-23'
   location: Kissimmee, FL
@@ -1068,12 +1109,13 @@
   last_verified: null
   verified_by: null
   superseded: false
+  raw_organization: Neuroscience Ed. Institute
 - id: adhd-world-2027
   kind: conference
   series: ADHD World
   edition: 2027
   name: ADHD World 2027
-  organization: World ADHD Federation
+  organization: World Federation of ADHD
   start_date: '2027-06-03'
   end_date: '2027-06-06'
   location: Cape Town, SA
@@ -1091,12 +1133,13 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   superseded: false
+  raw_organization: World ADHD Federation
 - id: eapm-2027
   kind: conference
   series: EAPM
   edition: 2027
   name: EAPM 2027
-  organization: Psychosomatic Medicine
+  organization: European Association of Psychosomatic Medicine
   start_date: '2027-06-09'
   end_date: '2027-06-12'
   location: Paris, France
@@ -1110,12 +1153,13 @@
   last_verified: null
   verified_by: null
   superseded: false
+  raw_organization: Psychosomatic Medicine
 - id: escap-2027
   kind: conference
   series: ESCAP
   edition: 2027
   name: ESCAP 2027
-  organization: Child & Adolescent
+  organization: European Society for Child and Adolescent Psychiatry
   start_date: '2027-06-24'
   end_date: '2027-06-27'
   location: Athens, Greece
@@ -1132,12 +1176,13 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   superseded: false
+  raw_organization: Child & Adolescent
 - id: cpdd-2027
   kind: conference
   series: CPDD
   edition: 2027
   name: CPDD 2027
-  organization: Drug Dependence
+  organization: College on Problems of Drug Dependence
   start_date: '2027-06-26'
   end_date: '2027-06-30'
   location: Toronto, Canada
@@ -1154,12 +1199,13 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   superseded: false
+  raw_organization: Drug Dependence
 - id: isam-2027
   kind: conference
   series: ISAM
   edition: 2027
   name: ISAM 2027
-  organization: Addiction Medicine
+  organization: International Society of Addiction Medicine
   start_date: '2027-08-26'
   end_date: '2027-08-28'
   location: Seattle, WA
@@ -1173,12 +1219,13 @@
   last_verified: null
   verified_by: null
   superseded: false
+  raw_organization: Addiction Medicine
 - id: aap-2026
   kind: conference
   series: AAP
   edition: 2026
   name: AAP 2026
-  organization: Academic Psychiatry
+  organization: Association for Academic Psychiatry
   start_date: '2026-09-16'
   end_date: '2026-09-19'
   location: Salt Lake City, UT
@@ -1195,12 +1242,13 @@
   last_verified: null
   verified_by: null
   superseded: true
+  raw_organization: Academic Psychiatry
 - id: cinp-2027
   kind: conference
   series: CINP
   edition: 2027
   name: CINP 2027
-  organization: Neuropsychopharmacology
+  organization: International College of Neuropsychopharmacology
   start_date: null
   end_date: null
   location: CANCELLED
@@ -1215,12 +1263,13 @@
   verified_by: null
   superseded: false
   hidden: true
+  raw_organization: Neuropsychopharmacology
 - id: ctmss-2027
   kind: conference
   series: CTMSS
   edition: 2027
   name: CTMSS 2027
-  organization: TMS
+  organization: Clinical TMS Society
   start_date: '2027-06-24'
   end_date: '2027-06-26'
   location: Chicago, IL (McCormick Place)
@@ -1244,6 +1293,7 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   superseded: false
+  raw_organization: TMS
 - id: promise-2026
   kind: conference
   series: PROMISE
@@ -1293,7 +1343,7 @@
 - id: painconnect-2027
   kind: conference
   series: PainConnect
-  organization: American Academy of Pain Medicine (AAPM)
+  organization: American Academy of Pain Medicine
   edition: 2027
   name: PainConnect 2027
   start_date: '2027-03-18'
@@ -1312,6 +1362,7 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: American Academy of Pain Medicine (AAPM)
 - id: usasp-2027
   kind: conference
   series: USASP
@@ -1329,7 +1380,7 @@
 - id: sspc-2027
   kind: conference
   series: SSPC
-  organization: Culture and Psychiatry
+  organization: Society for the Study of Psychiatry and Culture
   edition: 2027
   name: SSPC 2027
   start_date: '2027-04-01'
@@ -1342,6 +1393,7 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Culture and Psychiatry
 - id: aapdpp-2027
   kind: conference
   series: AAPDPP
@@ -1362,7 +1414,7 @@
 - id: ascp-2027
   kind: conference
   series: ASCP
-  organization: Clinical Psychopharmacology
+  organization: American Society of Clinical Psychopharmacology
   edition: 2027
   name: ASCP 2027
   start_date: '2027-06-01'
@@ -1382,10 +1434,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Clinical Psychopharmacology
 - id: psych-elevate-2027
   kind: conference
   series: Psych Elevate
-  organization: HMP Global
+  organization: Psych Congress (HMP Global)
   edition: 2027
   name: Psych Elevate 2027
   start_date: '2027-06-03'
@@ -1396,6 +1449,7 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: HMP Global
 - id: sdmh-2027
   kind: conference
   series: SDMH
@@ -1413,7 +1467,7 @@
 - id: cinp-2028
   kind: conference
   series: CINP
-  organization: Neuropsychopharmacology
+  organization: International College of Neuropsychopharmacology
   edition: 2028
   name: CINP 2028
   start_date: '2028-06-21'
@@ -1424,10 +1478,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Neuropsychopharmacology
 - id: wfsbp-2027
   kind: conference
   series: WFSBP
-  organization: Biological Psychiatry
+  organization: World Federation of Societies of Biological Psychiatry
   edition: 2027
   name: WFSBP 2027
   start_date: '2027-08-18'
@@ -1438,10 +1493,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Biological Psychiatry
 - id: psych-congress-2027
   kind: conference
   series: Psych Congress
-  organization: HMP Global
+  organization: Psych Congress (HMP Global)
   edition: 2027
   name: Psych Congress '27
   start_date: '2027-09-15'
@@ -1451,10 +1507,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: HMP Global
 - id: istss-2027
   kind: conference
   series: ISTSS
-  organization: Traumatic Stress Studies
+  organization: International Society for Traumatic Stress Studies
   edition: 2027
   name: ISTSS 2027
   start_date: '2027-09-22'
@@ -1465,10 +1522,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Traumatic Stress Studies
 - id: wpa-2027
   kind: conference
   series: WPA
-  organization: World Psychiatric Assoc.
+  organization: World Psychiatric Association
   edition: 2027
   name: WPA 2027
   start_date: '2027-11-04'
@@ -1479,10 +1537,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: World Psychiatric Assoc.
 - id: isbd-2027
   kind: conference
   series: ISBD
-  organization: Bipolar Disorders
+  organization: International Society for Bipolar Disorders
   edition: 2027
   name: ISBD 2027
   start_date: '2027-09-14'
@@ -1499,10 +1558,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Bipolar Disorders
 - id: ecnp-2027
   kind: conference
   series: ECNP
-  organization: European Neuropsychopharm
+  organization: European College of Neuropsychopharmacology
   edition: 2027
   name: ECNP 2027
   start_date: '2027-09-25'
@@ -1515,10 +1575,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: European Neuropsychopharm
 - id: mgh-psychopharm-2027
   kind: conference
   series: MGH Psychopharm
-  organization: Mass Gen / Harvard
+  organization: Massachusetts General Hospital Psychiatry Academy
   edition: 2027
   name: MGH Psychopharm
   start_date: '2027-10-21'
@@ -1529,10 +1590,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Mass Gen / Harvard
 - id: masterpsych-2027
   kind: conference
   series: MasterPsych
-  organization: American Physician Inst.
+  organization: American Physician Institute
   edition: 2027
   name: MasterPsych 2027
   start_date: '2027-09-27'
@@ -1543,10 +1605,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: American Physician Inst.
 - id: nacct-2027
   kind: conference
   series: NACCT
-  organization: Clinical Toxicology
+  organization: North American Congress of Clinical Toxicology
   edition: 2027
   name: NACCT 2027
   start_date: '2027-09-15'
@@ -1557,10 +1620,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Clinical Toxicology
 - id: aacap-2027
   kind: conference
   series: AACAP
-  organization: Child & Adolescent
+  organization: American Academy of Child and Adolescent Psychiatry
   edition: 2027
   name: AACAP 2027
   start_date: '2027-10-25'
@@ -1579,10 +1643,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Child & Adolescent
 - id: nei-fall-2027
   kind: conference
   series: NEI Fall
-  organization: Neuroscience Ed. Institute
+  organization: Neuroscience Education Institute
   edition: 2027
   name: NEI Fall 2027
   start_date: '2027-11-04'
@@ -1596,10 +1661,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Neuroscience Ed. Institute
 - id: aamc-lsl-2027
   kind: conference
   series: AAMC LSL
-  organization: Assoc. American Med Col.
+  organization: Association of American Medical Colleges
   edition: 2027
   name: AAMC LSL 2027
   start_date: '2027-11-12'
@@ -1614,10 +1680,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Assoc. American Med Col.
 - id: aaap-2027
   kind: conference
   series: AAAP
-  organization: Addiction Psychiatry
+  organization: American Academy of Addiction Psychiatry
   edition: 2027
   name: AAAP 2027
   start_date: '2027-11-11'
@@ -1628,10 +1695,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Addiction Psychiatry
 - id: abct-2027
   kind: conference
   series: ABCT
-  organization: Behavioral/Cognitive Therapy
+  organization: Association for Behavioral and Cognitive Therapies
   edition: 2027
   name: ABCT 2027
   start_date: '2027-11-18'
@@ -1642,10 +1710,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Behavioral/Cognitive Therapy
 - id: aclp-2027
   kind: conference
   series: ACLP
-  organization: Consultation-Liaison
+  organization: Academy of Consultation-Liaison Psychiatry
   edition: 2027
   name: ACLP 2027
   start_date: '2027-11-17'
@@ -1655,10 +1724,11 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Consultation-Liaison
 - id: aap-2027
   kind: conference
   series: AAP
-  organization: Academic Psychiatry
+  organization: Association for Academic Psychiatry
   edition: 2027
   name: AAP 2027
   start_date: '2027-09-22'
@@ -1669,3 +1739,4 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  raw_organization: Academic Psychiatry
