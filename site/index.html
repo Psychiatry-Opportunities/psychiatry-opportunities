@@ -85,7 +85,6 @@
   </nav>
 </div></div>
 <header class="hero wrap">
-  <p class="kicker">Deadlines checked every month</p>
   <h1>{{NAME}}</h1>
   <p class="tagline">{{TAGLINE}}</p>
   <div class="actions">
@@ -253,7 +252,7 @@ if (safeUrl(CONFIG.site_url) && !CONFIG.site_url.includes("ORG_NAME")) { const w
 if (CONFIG.github_owner && !CONFIG.github_owner.includes("ORG_NAME")) el("src").href = `https://github.com/${CONFIG.github_owner}/${CONFIG.repo}`;
 else el("src").classList.add("hide");
 const openNow = ITEMS.filter(it => ["open","soon"].includes(status(it).code) && !status(it).guess).length;
-el("stats").textContent = `${ITEMS.length} listings · ${openNow} accepting submissions now · checked every month`;
+el("stats").textContent = `${ITEMS.length} listings · ${openNow} accepting submissions now`;
 render();
 </script>
 </body>
