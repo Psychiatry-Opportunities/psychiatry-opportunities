@@ -6,7 +6,7 @@ repo: psychiatry-opportunities
 site_url: https://psychiatry-opportunities.github.io/psychiatry-opportunities
 tip_form_url: ""                     # Google Form link for tips; the button hides while empty
 newsletter_signup_url: "https://psychiatry-opportunities.kit.com/c4afbb412d"            # Kit signup page; the signup box hides while empty
-founder: ""                          # shown in the footer, e.g. "Created by Dr. ..."
+founder: "Shared by Daniel Heringer, a psychiatry resident in Cleveland, OH. Please get in touch with any new opportunities not yet listed."
 timezone: America/New_York
 newsletter:
   send_day: 5                        # monthly newsletter goes out on this day...

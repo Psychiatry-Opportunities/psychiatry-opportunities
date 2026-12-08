@@ -140,6 +140,8 @@ def build(today, cfg):
             f'<div style="font-weight:400;font-size:28px;line-height:1.15;letter-spacing:-.01em;margin:18px 0 10px">{headline}</div>'
             + "".join(parts) +
             f'<p style="margin:28px 0 0;padding-top:14px;border-top:1px solid #e8e8e9;font-size:13px;color:{MUTED}">'
+            'Please get in touch with any new opportunities not yet listed.<br>'
+            'This newsletter is shared by Daniel Heringer, a psychiatry resident in Cleveland, OH.<br>'
             'Dates are checked monthly against each organizer\'s own page. Confirm on the official site before you submit.</p></div>')
 
     subject = headline
