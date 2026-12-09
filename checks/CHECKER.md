@@ -10,8 +10,14 @@ with one click, so a short, accurate proposal file is the whole job.
 1. Run `python scripts/plan_checks.py`. Read `checks/plan.json`. Each entry has an `id`, `reasons` and
    `search_hints`. Work through them in order. Skip nothing silently: every planned item gets exactly one
    proposal (even if it is `not_found`).
-2. Also read the tips sheet if one is configured in `config.yaml` (`tips_sheet_id`) with the Google Drive
-   connector. Each tip with an official link becomes a `new_item` proposal; tips without one are ignored.
+2. Read the suggestions sheet (`tips_sheet_id` in `config.yaml`) with the Google Drive connector
+   (read_file_content). Only take rows with a Timestamp after `last_read` in `checks/tips_state.json`.
+   - A suggestion with an official link becomes a `new_item` proposal (verified like everything else).
+     If it is already listed, treat it as a check of that listing instead.
+   - Ignore rows with no real official link, spam, or things that are not for psychiatry trainees.
+   - Never copy submitters' email addresses or names into the proposals or the pull request.
+   - Set `last_read` in `checks/tips_state.json` to the newest Timestamp you read, and commit that file
+     together with the proposals file. In the pull request body, add one line: "Suggestions read: N".
 3. For each item, use WebFetch on `current_url` first, then WebSearch with the hints.
    - **The next edition usually lives on a new page.** Organizers often make a new site or URL every year
      (aaap2026.org becomes aaap2027.org, /2026-annual-meeting/ becomes /2027-annual-meeting/). If the event
@@ -27,7 +33,7 @@ with one click, so a short, accurate proposal file is the whole job.
 5. Run `python scripts/verify_proposals.py checks/proposals-YYYY-MM.json --offline` only to catch format
    errors (offline mode fails every quote on purpose; that is expected). Then `git checkout -- data checks/report-*`
    to discard its output. The real check runs in GitHub.
-6. Create branch `check/YYYY-MM`, commit only the proposals file, push, and open a pull request titled
+6. Create branch `check/YYYY-MM`, commit only the proposals file (and `checks/tips_state.json`), push, and open a pull request titled
    `Monthly check YYYY-MM` with the body `Verification report will appear below in a few minutes.`
    Use the REST API (GraphQL, and so `gh pr create`, is not available):
    `gh api repos/Psychiatry-Opportunities/psychiatry-opportunities/pulls -f title='Monthly check YYYY-MM' -f head='check/YYYY-MM' -f base='main' -f body='Verification report will appear below in a few minutes.'`
@@ -78,6 +84,6 @@ accepted only if its month and day appear in a quote that supports it.
 
 ## Limits
 
-- Do not change `data/`, `site/`, `scripts/` or workflows. Do not merge anything.
+- Do not change `data/`, `site/`, `scripts/` or workflows (only the proposals file and `checks/tips_state.json`). Do not merge anything.
 - Do not send email or post anywhere. The pull request is the only output.
 - Stop after the planned items; leftovers wait for next month.

@@ -4,7 +4,8 @@ tagline: Open abstract deadlines, awards, and other opportunities for psychiatry
 github_owner: Psychiatry-Opportunities
 repo: psychiatry-opportunities
 site_url: https://psychiatry-opportunities.github.io/psychiatry-opportunities
-tip_form_url: "https://forms.gle/LMjJscYJN5zTPsQd6"                     # Google Form link for tips; the button hides while empty
+tip_form_url: "https://forms.gle/LMjJscYJN5zTPsQd6"
+tips_sheet_id: "1k-VyjtLCfN-0stWxDg73RpgWzOuUbrJEYowzbH5-ovo"   # form responses (Google Sheet "SU"), read by the monthly check                     # Google Form link for tips; the button hides while empty
 newsletter_signup_url: "https://psychiatry-opportunities.kit.com/c4afbb412d"            # Kit signup page; the signup box hides while empty
 founder: "Shared by Daniel Heringer, a psychiatry resident in Cleveland, OH. Please get in touch with any new opportunities not yet listed."
 timezone: America/New_York
