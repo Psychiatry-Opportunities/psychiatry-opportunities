@@ -70,6 +70,9 @@
   summary { cursor: pointer; color: var(--accent-text); }
   ul.dl { margin: 6px 0 0; padding-left: 18px; color: var(--muted); }
   .empty { text-align: center; color: var(--muted); padding: 40px 0; }
+  .suggest { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 24px; margin: 26px 0 0; display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; justify-content: space-between; }
+  .suggest h2 { font-size: 20px; margin: 0 0 4px; }
+  .suggest p { margin: 0; color: var(--muted); font-size: 15px; max-width: 560px; }
   footer { border-top: 1px solid var(--line); background: #fff; padding: 26px 0 40px; color: var(--muted); font-size: 14px; }
   .hide { display: none !important; }
   @media (max-width: 640px) { .topnav { display: none; } .card { grid-template-columns: 58px 1fr; gap: 12px; } .date .dd { font-size: 28px; } }
@@ -90,7 +93,6 @@
   <div class="actions">
     <a class="btn primary hide" id="newsletter" href="#">Get the monthly email</a>
     <a class="btn" id="calendar" href="calendar.ics">Add deadlines to your calendar</a>
-    <a class="btn hide" id="tip" href="#">Suggest an opportunity</a>
   </div>
   <div class="stats" id="stats"></div>
 </header>
@@ -124,6 +126,11 @@
 <main class="wrap" id="listings">
   <div class="count" id="count"></div>
   <div id="list"></div>
+  <section class="suggest hide" id="suggest" aria-labelledby="suggest-h">
+    <div><h2 id="suggest-h">Know an opportunity that's missing?</h2>
+    <p>Send a conference, award or fellowship for psychiatry residents. Include the official link; it is checked and usually added at the next monthly update.</p></div>
+    <a class="btn primary" id="suggestbtn" href="#" target="_blank" rel="noopener">Suggest an opportunity</a>
+  </section>
 </main>
 
 <footer class="wrap">
@@ -247,7 +254,7 @@ el("who").addEventListener("change", e => { state.who = e.target.value; render()
 el("img").addEventListener("change", e => { state.img = e.target.checked; render(); });
 
 if (safeUrl(CONFIG.newsletter_signup_url)) { el("newsletter").href = CONFIG.newsletter_signup_url; el("newsletter").classList.remove("hide"); }
-if (safeUrl(CONFIG.tip_form_url)) { el("tip").href = CONFIG.tip_form_url; el("tip").classList.remove("hide"); }
+if (safeUrl(CONFIG.tip_form_url)) { el("suggestbtn").href = CONFIG.tip_form_url; el("suggest").classList.remove("hide"); }
 if (safeUrl(CONFIG.site_url) && !CONFIG.site_url.includes("ORG_NAME")) { const w = CONFIG.site_url.replace(/^https?/, "webcal") + "/calendar.ics"; el("calendar").href = w; el("navcal").href = w; }
 if (CONFIG.github_owner && !CONFIG.github_owner.includes("ORG_NAME")) el("src").href = `https://github.com/${CONFIG.github_owner}/${CONFIG.repo}`;
 else el("src").classList.add("hide");
