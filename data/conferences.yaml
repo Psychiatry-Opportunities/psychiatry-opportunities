@@ -1740,3 +1740,20 @@
   verified_by: quote-check
   added: '2026-12-06'
   raw_organization: Academic Psychiatry
+- id: isen-2027
+  kind: conference
+  series: ISEN
+  edition: 2027
+  name: ISEN 2027
+  organization: International Society for ECT and Neurostimulation
+  start_date: '2027-04-30'
+  end_date: '2027-05-01'
+  location: New York, NY
+  deadlines:
+  - date: '2026-12-15'
+    type: deadline
+    label: Posters
+  url: https://www.isen-ect.org/programs---events
+  last_verified: '2026-12-09'
+  verified_by: web check (added on request)
+  added: '2026-12-09'

@@ -1001,3 +1001,21 @@
   raw_deadline: 3-Jan-27 (2027 cycle, 11:59pm ET; recommendations due 10-Jan-27)
   last_verified: '2026-12-06'
   verified_by: quote-check
+- id: oppf-nasrallah-research-awards
+  kind: award
+  name: Henry and Amelia Nasrallah OPPF Research Award (Resident-Fellow category)
+  organization: Ohio Psychiatric Physicians Foundation (OPPA)
+  eligibility: Resident-fellow members of the Ohio Psychiatric Physicians Association; first or last author of a peer-reviewed
+    article published that year
+  audience:
+  - residents
+  - fellows
+  focus: Best published research article by an Ohio psychiatry resident or fellow
+  benefits: $250 and a plaque; recognition at the OPPA Annual Psychiatric Update in the spring
+  deadlines: []
+  deadline_recurring: 12-31
+  notes: Past cycles closed Dec 31; the current deadline is not posted yet.
+  url: https://associationdatabase.com/aws/OPPA/pt/sp/foundation-awards
+  last_verified: null
+  verified_by: null
+  added: '2026-12-09'
