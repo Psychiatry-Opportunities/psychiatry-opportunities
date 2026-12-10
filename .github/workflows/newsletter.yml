@@ -18,7 +18,7 @@ on:
         default: false
 
 permissions:
-  contents: read
+  contents: write
   issues: write
 
 jobs:
@@ -48,6 +48,14 @@ jobs:
             echo "mode=scheduled" >> "$GITHUB_OUTPUT"
           fi
           echo "file=newsletter/$(date +%Y-%m)" >> "$GITHUB_OUTPUT"
+      - name: Publish this issue on the site's newsletter page
+        if: steps.nl.outputs.mode == 'scheduled'
+        run: |
+          mkdir -p archive
+          cp newsletter/$(date +%Y-%m).html newsletter/$(date +%Y-%m).json archive/
+          git config user.name "psychiatry-opportunities-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add archive && git commit -m "Archive newsletter $(date +%Y-%m)" && git push || true
       - name: Open the preview issue
         if: inputs.kit_draft != true
         env:

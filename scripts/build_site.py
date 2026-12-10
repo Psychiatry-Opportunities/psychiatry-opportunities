@@ -52,6 +52,51 @@ def build_ics(items, cfg):
     return "\r\n".join(lines) + "\r\n"
 
 
+ARCHIVE_PAGE = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>{title}</title>
+<link rel="icon" href="{root}favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>body{{margin:0;background:#f8f8fa;color:#333;font:400 16px/1.55 "Albert Sans",-apple-system,"Segoe UI",Roboto,Arial,sans-serif}}
+a{{color:#4a5fd0}}.top{{background:#fff;border-bottom:1px solid #e8e8e9}}.wrap{{max-width:760px;margin:0 auto;padding:0 24px}}
+.top .wrap{{display:flex;justify-content:space-between;align-items:center;height:64px}}
+.brand{{font-weight:700;font-size:18px;color:#333;text-decoration:none;display:flex;gap:8px;align-items:center}}
+.brand i{{width:10px;height:10px;border-radius:2px;background:#556cdb;display:inline-block}}
+.card{{background:#fff;border:1px solid #e8e8e9;border-radius:8px;padding:30px 32px;margin:28px 0}}
+h1{{font-weight:400;font-size:34px;letter-spacing:-.02em;margin:36px 0 6px}}.muted{{color:#686868}}
+.btn{{display:inline-block;background:#556cdb;color:#fff;text-decoration:none;border-radius:6px;padding:10px 18px;font-weight:500}}
+ul.issues{{list-style:none;padding:0}}ul.issues li{{background:#fff;border:1px solid #e8e8e9;border-radius:8px;padding:14px 18px;margin:0 0 10px}}
+ul.issues a{{text-decoration:none;font-weight:500;font-size:17px}}</style></head><body>
+<div class="top"><div class="wrap"><a class="brand" href="{root}"><i></i>{name}</a><a href="{root}newsletter/">Newsletter</a></div></div>
+<div class="wrap">{content}<p style="margin:30px 0 50px">{signup}</p></div></body></html>"""
+
+
+def build_archive(cfg):
+    """dist/newsletter/: one page per sent issue (from archive/) plus an index."""
+    src = ROOT / "archive"
+    out = DIST / "newsletter"
+    out.mkdir(exist_ok=True)
+    signup = (f'<a class="btn" href="{html.escape(cfg["newsletter_signup_url"])}">Get the monthly email</a>'
+              if cfg.get("newsletter_signup_url") else "")
+    issues = []
+    for f in sorted(src.glob("*.html"), reverse=True):
+        month = f.stem
+        meta = json.loads((src / f"{month}.json").read_text()) if (src / f"{month}.json").exists() else {}
+        label = dt.date.fromisoformat(month + "-01").strftime("%B %Y")
+        subject = meta.get("subject", label)
+        issues.append((month, label, subject))
+        content = (f'<h1>{label}</h1><p class="muted">{html.escape(subject)}</p>'
+                   f'<div class="card">{f.read_text(encoding="utf-8")}</div>'
+                   f'<p><a href="./">All issues</a></p>')
+        (out / f"{month}.html").write_text(ARCHIVE_PAGE.format(title=f"{label} · {cfg['name']}", root="../",
+                                           name=html.escape(cfg["name"]), content=content, signup=signup), encoding="utf-8")
+    items = "".join(f'<li><a href="{m}.html">{l}</a><br><span class="muted">{html.escape(s)}</span></li>' for m, l, s in issues)
+    latest = f'<p><a href="{issues[0][0]}.html">Read the latest issue</a></p>' if issues else ""
+    content = (f'<h1>Newsletter</h1><p class="muted">A monthly email with the upcoming deadlines for psychiatry '
+               f'conferences and awards.</p>{latest}<ul class="issues">{items}</ul>')
+    (out / "index.html").write_text(ARCHIVE_PAGE.format(title=f"Newsletter · {cfg['name']}", root="../",
+                                    name=html.escape(cfg["name"]), content=content, signup=signup), encoding="utf-8")
+
+
 def main():
     cfg = load_config()
     items = current_items(load_items())
@@ -71,6 +116,7 @@ def main():
                 .replace("{{DATA}}", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
     (DIST / "index.html").write_text(page, encoding="utf-8")
     shutil.copy(ROOT / "site" / "favicon.svg", DIST / "favicon.svg")
+    build_archive(cfg)
     print(f"built {len(data)} items into {DIST}")
 
 
