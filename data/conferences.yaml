@@ -1302,7 +1302,7 @@
   organization: PROMISE
   start_date: '2026-08-17'
   end_date: '2026-08-18'
-  location: Boulder, Colorado
+  location: Colorado Springs, CO
   deadlines: []
   deadline_estimate: null
   no_abstracts: false
@@ -1725,6 +1725,7 @@
   verified_by: quote-check
   added: '2026-12-06'
   raw_organization: Consultation-Liaison
+  location: National Harbor, MD
 - id: aap-2027
   kind: conference
   series: AAP
