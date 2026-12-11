@@ -65,9 +65,11 @@ a{{color:#4a5fd0}}.top{{background:#fff;border-bottom:1px solid #e8e8e9}}.wrap{{
 h1{{font-weight:400;font-size:34px;letter-spacing:-.02em;margin:36px 0 6px}}.muted{{color:#686868}}
 .btn{{display:inline-block;background:#556cdb;color:#fff;text-decoration:none;border-radius:6px;padding:10px 18px;font-weight:500}}
 ul.issues{{list-style:none;padding:0}}ul.issues li{{background:#fff;border:1px solid #e8e8e9;border-radius:8px;padding:14px 18px;margin:0 0 10px}}
-ul.issues a{{text-decoration:none;font-weight:500;font-size:17px}}</style></head><body>
+ul.issues a{{text-decoration:none;font-weight:500;font-size:17px}}
+.back{{display:inline-flex;align-items:center;gap:6px;margin:28px 0 0;padding:8px 14px;border:1px solid #333;border-radius:6px;background:#fff;color:#333;text-decoration:none;font-weight:500;font-size:15px}}
+.back:hover{{border-color:#4a5fd0;color:#4a5fd0}}</style></head><body>
 <div class="top"><div class="wrap"><a class="brand" href="{root}"><i></i>{name}</a><a href="{root}newsletter/">Newsletter</a></div></div>
-<div class="wrap"><div id="thanks" style="display:none;background:#eef0fb;border:1px solid #d9def7;border-radius:8px;padding:14px 18px;margin:28px 0 0"><b>You're subscribed.</b> Check your inbox for a confirmation email from Kit (look in Promotions or Spam too). The next issue arrives on the 5th. In the meantime, you can read the latest issue below.</div><script>if(new URLSearchParams(location.search).has("subscribed"))document.getElementById("thanks").style.display="block";</script>{content}<p style="margin:30px 0 50px">{signup}</p></div></body></html>"""
+<div class="wrap"><a class="back" href="{root}">&larr; Back to all opportunities</a><div id="thanks" style="display:none;background:#eef0fb;border:1px solid #d9def7;border-radius:8px;padding:14px 18px;margin:28px 0 0"><b>You're subscribed.</b> Check your inbox for a confirmation email from Kit (look in Promotions or Spam too). The next issue arrives on the 5th. In the meantime, you can read the latest issue below.</div><script>if(new URLSearchParams(location.search).has("subscribed"))document.getElementById("thanks").style.display="block";</script>{content}<p style="margin:30px 0 50px">{signup}</p></div></body></html>"""
 
 
 def build_archive(cfg):

@@ -75,7 +75,41 @@
   .suggest p { margin: 0; color: var(--muted); font-size: 15px; max-width: 560px; }
   footer { border-top: 1px solid var(--line); background: #fff; padding: 26px 0 40px; color: var(--muted); font-size: 14px; }
   .hide { display: none !important; }
-  @media (max-width: 640px) { .topnav { display: none; } .card { grid-template-columns: 58px 1fr; gap: 12px; } .date .dd { font-size: 28px; } }
+  /* Calendar view */
+  .calhead { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; justify-content: space-between; margin: 4px 0 16px; }
+  .yearnav { display: flex; align-items: center; gap: 6px; }
+  .yearnav b { font: 500 22px var(--sans); letter-spacing: -0.01em; min-width: 64px; text-align: center; }
+  .yearnav button { border: 1px solid var(--line); background: #fff; border-radius: 6px; width: 34px; height: 34px; font: 18px var(--sans); color: var(--ink); cursor: pointer; }
+  .yearnav button:disabled { opacity: .35; cursor: default; }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 13.5px; color: var(--muted); }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .sw { width: 14px; height: 14px; border-radius: 3px; display: inline-block; }
+  .sw.dl { background: var(--accent); }
+  .sw.meet { background: #dfe3f8; border: 1px solid #c3cbf2; }
+  .months { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+  .month { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px 12px; }
+  .month.over { background: #fbfbfc; }
+  .month h3 { font: 500 16px var(--sans); margin: 0 0 8px; }
+  .g7 { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px; text-align: center; font-size: 12.5px; }
+  .g7 .wd { color: var(--muted); font-size: 11px; padding-bottom: 2px; }
+  .day { height: 30px; display: flex; align-items: center; justify-content: center; border-radius: 4px; color: var(--ink); }
+  .day.meet { background: #dfe3f8; color: #2f3f9a; }
+  .day.dl { background: var(--accent); color: #fff; font-weight: 600; }
+  .day.dl.meet { box-shadow: inset 0 -4px 0 #c3cbf2; }
+  .day.past { opacity: .45; }
+  .day.today { outline: 2px solid var(--ink); outline-offset: -2px; }
+  ul.mlist { list-style: none; margin: 10px 0 0; padding: 8px 0 0; border-top: 1px solid var(--line); font-size: 13px; line-height: 1.4; }
+  ul.mlist li { display: grid; grid-template-columns: 86px 1fr; gap: 6px; padding: 3px 0; }
+  ul.mlist .when { color: var(--muted); white-space: nowrap; }
+  ul.mlist .what { min-width: 0; }
+  ul.mlist a { color: var(--ink); text-decoration: none; }
+  ul.mlist a:hover { color: var(--accent-text); text-decoration: underline; }
+  ul.mlist .k { font-weight: 600; font-size: 11px; letter-spacing: .04em; text-transform: uppercase; margin-right: 4px; }
+  ul.mlist .k.dl { color: var(--accent-text); }
+  ul.mlist .k.meet { color: var(--muted); }
+  ul.mlist li.gone { opacity: .55; }
+  .mnone { color: var(--muted); font-size: 13px; margin: 10px 0 0; padding-top: 8px; border-top: 1px solid var(--line); }
+  @media (max-width: 640px) { .topnav { display: none; } .tabs { gap: 16px; overflow-x: auto; } .tab { font-size: 15px; white-space: nowrap; } .card { grid-template-columns: 58px 1fr; gap: 12px; } .date .dd { font-size: 28px; } }
 </style>
 </head>
 <body>
@@ -84,7 +118,7 @@
   <nav class="topnav" aria-label="Main">
     <a href="#listings" data-go="conference">Conferences</a>
     <a href="#listings" data-go="award">Awards</a>
-    <a href="calendar.ics" id="navcal">Calendar</a>
+    <a href="#listings" data-go="calendar">Calendar</a>
     <a href="newsletter/">Newsletter</a>
   </nav>
 </div></div>
@@ -103,6 +137,7 @@
     <div class="tabs" role="tablist">
       <button class="tab" role="tab" data-kind="conference" aria-selected="true">Conferences</button>
       <button class="tab" role="tab" data-kind="award" aria-selected="false">Awards &amp; fellowships</button>
+      <button class="tab" role="tab" data-kind="calendar" aria-selected="false">Calendar</button>
     </div>
     <div class="row">
       <input type="search" id="q" placeholder="Search by name, topic or organization" aria-label="Search">
@@ -230,7 +265,102 @@ function card(it, st) {
   </article>`;
 }
 
+// ---- Calendar view: one calendar year, conference deadlines and meeting days ----
+const FULL_MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+
+function calEvents() {
+  // Every dated conference fact: deadlines (one day) and meetings (start..end).
+  const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+  const evs = [];
+  for (const it of ITEMS) {
+    if (it.kind !== "conference") continue;
+    const hay = [it.name, it.organization, it.focus, it.location].join(" ").toLowerCase();
+    if (!words.every(w => hay.includes(w))) continue;
+    for (const x of it.deadlines || []) {
+      if (x.type !== "deadline" || x.note) continue;
+      const d = D(x.date);
+      evs.push({kind: "dl", it, start: d, end: d, label: x.label, time: x.time});
+    }
+    const s = D(it.start_date);
+    if (s) evs.push({kind: "meet", it, start: s, end: D(it.end_date) || s});
+  }
+  return evs;
+}
+const calYears = (() => {
+  const ys = new Set();
+  ITEMS.forEach(it => { if (it.kind !== "conference") return;
+    [it.start_date, it.end_date, ...(it.deadlines || []).map(x => x.date)].forEach(s => s && ys.add(+s.slice(0, 4))); });
+  ys.add(today.getFullYear());
+  return [...ys].sort();
+})();
+// In December the current year is nearly over, so open on next year.
+state.year = today.getMonth() === 11 && calYears.includes(today.getFullYear() + 1) ? today.getFullYear() + 1 : today.getFullYear();
+
+function renderCalendar() {
+  const y = state.year, evs = calEvents();
+  const byDay = {};
+  for (const e of evs) {
+    for (let d = new Date(e.start); d <= e.end; d.setDate(d.getDate() + 1)) {
+      if (d.getFullYear() !== y) continue;
+      (byDay[iso(d)] ||= []).push(e);
+    }
+  }
+  const nameOf = e => e.it.name + (e.label ? ` (${e.label})` : "");
+  const months = FULL_MONTHS.map((mname, m) => {
+    const first = new Date(y, m, 1), nDays = new Date(y, m + 1, 0).getDate();
+    const lead = (first.getDay() + 6) % 7; // weeks start on Monday
+    let cells = ["M","T","W","T","F","S","S"].map(w => `<div class="wd" aria-hidden="true">${w}</div>`).join("");
+    cells += "<div></div>".repeat(lead);
+    for (let dd = 1; dd <= nDays; dd++) {
+      const d = new Date(y, m, dd), list = byDay[iso(d)] || [];
+      const cls = ["day"];
+      if (list.some(e => e.kind === "dl")) cls.push("dl");
+      if (list.some(e => e.kind === "meet")) cls.push("meet");
+      if (d < today) cls.push("past");
+      if (+d === +today) cls.push("today");
+      const tip = list.map(e => (e.kind === "dl" ? "Deadline: " : "Meeting: ") + nameOf(e)).join("\n");
+      cells += `<div class="${cls.join(" ")}"${tip ? ` title="${esc(tip)}"` : ""}>${dd}</div>`;
+    }
+    // Month list: deadlines in this month, and meetings that start in this month.
+    const inMonth = evs.filter(e => e.start.getFullYear() === y && e.start.getMonth() === m)
+      .sort((a, b) => (a.start - b.start) || (a.kind === "dl" ? -1 : 1) || a.it.name.localeCompare(b.it.name));
+    const li = inMonth.map(e => {
+      const url = safeUrl(e.it.url);
+      const nm = url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(nameOf(e))}</a>` : esc(nameOf(e));
+      const when = e.kind === "meet" && +e.end !== +e.start
+        ? (e.end.getMonth() === m ? `${e.start.getDate()}–${e.end.getDate()}` : `${e.start.getDate()}–${MONTHS[e.end.getMonth()]} ${e.end.getDate()}`)
+        : `${e.start.getDate()}`;
+      const extra = e.kind === "meet" && e.it.location ? ` · ${esc(e.it.location)}` : e.kind === "dl" && e.time ? ` · ${esc(e.time)}` : "";
+      const gone = e.end < today ? ` class="gone"` : "";
+      return `<li${gone}><span class="when">${MONTHS[m]} ${when}</span><span class="what"><span class="k ${e.kind}">${e.kind === "dl" ? "Deadline" : "Meeting"}</span>${nm}${extra}</span></li>`;
+    }).join("");
+    const over = new Date(y, m + 1, 0) < today ? " over" : "";
+    return `<section class="month${over}" aria-label="${mname} ${y}"><h3>${mname}</h3><div class="g7">${cells}</div>
+      ${li ? `<ul class="mlist">${li}</ul>` : `<p class="mnone">No conference dates.</p>`}</section>`;
+  }).join("");
+  const minY = calYears[0], maxY = calYears[calYears.length - 1];
+  el("list").innerHTML = `<div class="calhead">
+      <div class="yearnav"><button type="button" id="yprev" aria-label="Previous year" ${y <= minY ? "disabled" : ""}>‹</button>
+        <b>${y}</b><button type="button" id="ynext" aria-label="Next year" ${y >= maxY ? "disabled" : ""}>›</button></div>
+      <div class="legend"><span><i class="sw dl"></i>Abstract deadline</span><span><i class="sw meet"></i>Meeting days</span><span>Hover a day for names</span></div>
+    </div><div class="months">${months}</div>`;
+  const nDl = evs.filter(e => e.kind === "dl" && e.start.getFullYear() === y).length;
+  const nMeet = evs.filter(e => e.kind === "meet" && (e.start.getFullYear() === y || e.end.getFullYear() === y)).length;
+  el("count").textContent = `${nDl} conference deadline${nDl === 1 ? "" : "s"} and ${nMeet} meeting${nMeet === 1 ? "" : "s"} in ${y}`;
+  el("yprev").onclick = () => { state.year--; render(); };
+  el("ynext").onclick = () => { state.year++; render(); };
+}
+
 function render() {
+  const isCal = state.kind === "calendar";
+  el("when").classList.toggle("hide", isCal);
+  if (isCal) {
+    el("who").classList.add("hide"); el("imgwrap").classList.add("hide");
+    el("q").placeholder = "Filter conferences by name, topic or place";
+    return renderCalendar();
+  }
+  el("q").placeholder = "Search by name, topic or organization";
   const rows = ITEMS.map(it => [it, status(it)]).filter(([it, st]) => matches(it, st));
   const rank = {open:0, soon:1, unknown:2, closed:3, none:4, past:5};
   rows.sort((a, b) => (rank[a[1].code] - rank[b[1].code]) || ((a[1].date || 9e15) - (b[1].date || 9e15)) || a[0].name.localeCompare(b[0].name));
@@ -256,7 +386,7 @@ el("img").addEventListener("change", e => { state.img = e.target.checked; render
 
 if (safeUrl(CONFIG.newsletter_signup_url)) { el("newsletter").href = CONFIG.newsletter_signup_url; el("newsletter").classList.remove("hide"); }
 if (safeUrl(CONFIG.tip_form_url)) { el("suggestbtn").href = CONFIG.tip_form_url; el("suggest").classList.remove("hide"); }
-if (safeUrl(CONFIG.site_url) && !CONFIG.site_url.includes("ORG_NAME")) { const w = CONFIG.site_url.replace(/^https?/, "webcal") + "/calendar.ics"; el("calendar").href = w; el("navcal").href = w; }
+if (safeUrl(CONFIG.site_url) && !CONFIG.site_url.includes("ORG_NAME")) { const w = CONFIG.site_url.replace(/^https?/, "webcal") + "/calendar.ics"; el("calendar").href = w; }
 if (CONFIG.github_owner && !CONFIG.github_owner.includes("ORG_NAME")) el("src").href = `https://github.com/${CONFIG.github_owner}/${CONFIG.repo}`;
 else el("src").classList.add("hide");
 const openNow = ITEMS.filter(it => ["open","soon"].includes(status(it).code) && !status(it).guess).length;
