@@ -1758,3 +1758,39 @@
   last_verified: '2026-12-09'
   verified_by: web check (added on request)
   added: '2026-12-09'
+- id: aapp-philosophy-2027
+  kind: conference
+  series: AAPP (Philosophy and Psychiatry)
+  edition: 2027
+  name: AAPP 2027 (Philosophy and Psychiatry)
+  organization: Association for the Advancement of Philosophy and Psychiatry
+  focus: Philosophy of psychiatry
+  start_date: '2027-05-06'
+  end_date: '2027-05-07'
+  location: New York, NY (CUNY Graduate Center)
+  deadlines:
+  - date: '2026-12-01'
+    type: deadline
+    label: Abstracts (500-600 words, by email)
+  url: https://aapp.press.jhu.edu/node/63
+  last_verified: '2026-12-13'
+  verified_by: web check (added on request)
+  added: '2026-12-13'
+- id: inpp-2027
+  kind: conference
+  series: INPP
+  edition: 2027
+  name: 'INPP 2027: Life Experience and Psychiatry'
+  organization: International Network for Philosophy and Psychiatry
+  focus: Philosophy of psychiatry
+  start_date: '2027-05-27'
+  end_date: '2027-05-29'
+  location: Paris, France (IPC)
+  deadlines:
+  - date: '2026-12-18'
+    type: deadline
+    label: Proposals
+  url: https://inpp2027.com/
+  last_verified: '2026-12-13'
+  verified_by: web check (added on request)
+  added: '2026-12-13'
