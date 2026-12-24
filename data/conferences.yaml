@@ -1794,3 +1794,96 @@
   last_verified: '2026-12-13'
   verified_by: web check (added on request)
   added: '2026-12-13'
+- id: amee-2027
+  kind: conference
+  series: AMEE
+  edition: 2027
+  name: AMEE 2027
+  organization: AMEE, the International Association for Health Professions Education
+  focus: Medical education
+  start_date: '2027-08-28'
+  end_date: '2027-09-01'
+  location: Helsinki, Finland, and online
+  deadlines:
+  - date: '2027-01-19'
+    type: deadline
+    label: Short communications and ePosters
+    time: 11:59pm UK time
+  url: https://amee.org/events/amee-2027/abstract-submission/
+  last_verified: '2026-12-24'
+  verified_by: web check (added on request)
+  added: '2026-12-24'
+- id: iamse-2027
+  kind: conference
+  series: IAMSE
+  edition: 2027
+  name: IAMSE 2027
+  organization: International Association of Medical Science Educators
+  focus: Medical education
+  start_date: '2027-06-04'
+  end_date: '2027-06-08'
+  location: Bellevue, WA
+  deadlines:
+  - date: '2026-12-01'
+    type: deadline
+    label: Posters and oral abstracts
+  url: https://www.iamse.org/annual-conference/
+  last_verified: '2026-12-24'
+  verified_by: web check (added on request)
+  added: '2026-12-24'
+- id: aamc-meded-innovation-2027
+  kind: conference
+  series: AAMC Medical Education Innovation Conference
+  edition: 2027
+  name: AAMC Medical Education Innovation Conference 2027
+  organization: Association of American Medical Colleges
+  focus: Medical education
+  start_date: '2027-04-17'
+  end_date: '2027-04-20'
+  location: Indianapolis, IN
+  deadlines:
+  - date: '2026-09-15'
+    type: deadline
+    label: Abstracts
+    time: 11:59pm HST
+  url: https://www.abstractscorecard.com/cfp/submit/login.asp?EventKey=IAEHWKDF
+  last_verified: '2026-12-24'
+  verified_by: web check (added on request)
+  added: '2026-12-24'
+- id: icam-2027
+  kind: conference
+  series: ICAM
+  edition: 2027
+  name: ICAM 2027 (International Congress on Academic Medicine)
+  organization: Association of Faculties of Medicine of Canada
+  focus: Medical education
+  start_date: '2027-04-01'
+  end_date: '2027-04-04'
+  location: Montreal, Canada
+  deadlines:
+  - date: '2026-09-20'
+    type: deadline
+    label: Medical education abstracts
+    time: 11:59pm ET
+  url: https://icam-cimu.ca/abstracts-2027/
+  last_verified: '2026-12-24'
+  verified_by: web check (added on request)
+  added: '2026-12-24'
+- id: admsep-2027
+  kind: conference
+  series: ADMSEP
+  edition: 2027
+  name: ADMSEP 2027
+  organization: Association of Directors of Medical Student Education in Psychiatry
+  focus: Psychiatry medical student education
+  start_date: '2027-06-17'
+  end_date: '2027-06-19'
+  location: Salt Lake City, UT
+  deadlines:
+  - date: '2026-10-31'
+    type: deadline
+    label: Abstracts
+  url: https://www.admsep.org/wcagmeetings.html
+  last_verified: '2026-12-24'
+  verified_by: web check (added on request)
+  added: '2026-12-24'
