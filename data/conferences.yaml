@@ -246,9 +246,10 @@
   verified_by: null
   superseded: false
   next_search:
-    last_searched: '2026-12-06'
-    result: braincongress.com.br returns HTTP 403 to plain HTTP fetches (all URL variants tried), and WebFetch was blocked;
-      search found no 2027 edition announcement. Even if announced, the verifier could not fetch this site.
+    last_searched: '2027-01-01'
+    result: braincongress.com.br still returns HTTP 403 to automated fetches (WebFetch also failed). Search found no organizer
+      announcement of a 2027 edition, only news about BRAIN 2026 (June 2026, Porto Alegre). Even if announced, the verifier
+      could not fetch this site; please check by hand.
 - id: psych-elevate-2026
   kind: conference
   series: Psych Elevate
@@ -498,10 +499,10 @@
   verified_by: null
   superseded: false
   next_search:
-    last_searched: '2026-12-06'
-    result: 'The 19th NNDC Annual Research Conference (2027) is announced for Tallahassee, FL (host: Florida State University),
-      but only as ''December 2027 (TBD)'' in https://nndc.org/wp-content/uploads/2026/12/2027-NNDC-Annual-Research-Conference-Sponsorship-Information-V1.pdf,
-      with no exact dates and no poster/abstract deadline yet. Re-check in a month or two.'
+    last_searched: '2027-01-01'
+    result: 19th NNDC Annual Research Conference (2027) is in Tallahassee, FL with Florida State University, but nndc.org
+      says 'Dates and Location are TBD More Information is coming soon!' and the sponsorship PDF says only 'December 2027
+      (TBD)'. No poster deadline yet.
   raw_organization: Depression Centers
 - id: ecnp-2026
   kind: conference
@@ -635,6 +636,11 @@
   verified_by: null
   superseded: false
   raw_organization: Psychiatry and the Law
+  next_search:
+    last_searched: '2027-01-01'
+    result: aapl.org still returns HTTP 403 to automated fetches (and WebFetch failed this run), so the 58th Annual Meeting
+      (reported last month as Oct 28-31, 2027, San Antonio, TX) cannot be machine-verified. Search found no other organizer
+      page. This listing will keep showing AAPL 2026 until someone adds AAPL 2027 by hand from aapl.org.
 - id: nei-fall-2026
   kind: conference
   series: NEI Fall
@@ -773,11 +779,9 @@
   verified_by: null
   superseded: false
   next_search:
-    last_searched: '2026-12-06'
-    result: 'No future abstract deadline for the Jan 10-13, 2027 San Diego meeting. The general poster deadline was Aug 27,
-      2026 and the ''Promising Targets'' late-breaking call closed Oct 28, 2026 at 5:00pm Central. FYI for the next cycle:
-      the dates-locations page lists the next meetings as Jan 10-13, 2028 at Atlantis Paradise Island, Bahamas and Dec 4-7,
-      2028 in Las Vegas, NV. No 2028 call for abstracts yet.'
+    last_searched: '2027-01-01'
+    result: 'Meeting Jan 10-13, 2027 (San Diego) is days away; no open abstract call (general deadline Aug 27, 2026 and the
+      late ''Promising Targets'' call closed Oct 28, 2026). Next: Jan 10-13, 2028 (Bahamas) per last month; no 2028 call yet.'
   raw_organization: Neuropsychopharmacology
 - id: acp-2027
   kind: conference
@@ -799,10 +803,9 @@
   verified_by: null
   superseded: false
   next_search:
-    last_searched: '2026-12-06'
-    result: acpsych.org poster-session page describes posters on Wednesday, February 17 but gives no submission deadline;
-      no call-for-posters page found (404). Future meetings page confirms 2027 San Diego/Carlsbad Feb 17-21 and 2028 Rio Mar,
-      Puerto Rico Feb 23-27. Deadline estimate (2026-09) has likely passed.
+    last_searched: '2027-01-01'
+    result: Future meetings page confirms 2027 San Diego/Carlsbad Feb 17-21 and 2028 Rio Mar, Puerto Rico Feb 23-27. No poster/abstract
+      deadline published for 2027; none open now.
   raw_organization: College of Psychiatrists
 - id: aadprt-2027
   kind: conference
@@ -828,11 +831,10 @@
   verified_by: null
   superseded: false
   next_search:
-    last_searched: '2026-12-06'
-    result: AADPRT 2027 abstract submission is closed (selections released end of Oct 2026). No other future abstract deadline
-      for 2027. The only open window is the poster contest for accepted abstracts only (submissions 12/4/26 - 1/14/27), which
-      is not a general abstract deadline. 2028 meeting is announced (Gaylord National, National Harbor, MD, Mon Mar 6 - Fri
-      Mar 10, 2028) but no 2028 call for abstracts yet. Meeting registration Dec 4, 2026 - Jan 7, 2027 (late to Feb 2, 2027).
+    last_searched: '2027-01-01'
+    result: '2027 abstract submission closed (page: ''There were a record number of abstract submissions this year''). Only
+      open window is the poster contest for accepted abstracts only (''Submissions accepted 12/4/26 - 1/14/27''), not a general
+      deadline.'
   raw_organization: Psych Residency Training
 - id: iawmh-2027
   kind: conference
@@ -863,10 +865,9 @@
   verified_by: null
   superseded: false
   next_search:
-    last_searched: '2026-12-06'
-    result: 'Could not confirm the listed 23 Dec 2026 undergraduate deadline: iawmh2027.org returns HTTP 403 to automated
-      fetches. iawmh.org (President''s letter) still confirms 14-17 March 2027 in Sitges and the past 30 Oct 2026 orals/posters
-      deadline, but does not mention the undergraduate deadline. Please check iawmh2027.org by hand.'
+    last_searched: '2027-01-01'
+    result: iawmh2027.org could not be fetched (proxy/connection refused here; WebFetch also failed). Listed undergraduate
+      deadline (Dec 23, 2026) has passed; no other open deadline known. Please check by hand if needed.
   raw_organization: null
 - id: anpa-2027
   kind: conference
@@ -895,6 +896,10 @@
   verified_by: quote-check
   superseded: false
   raw_organization: Neuropsychiatric Assoc.
+  next_search:
+    last_searched: '2027-01-01'
+    result: Late-breaking call closed Dec 20, 2026 (page still shows 'This call will remain open until December 20, 2026').
+      No further 2027 deadline.
 - id: wadp-2027
   kind: conference
   series: WADP
@@ -918,6 +923,10 @@
   verified_by: null
   superseded: false
   raw_organization: Dynamic Psychiatry
+  next_search:
+    last_searched: '2027-01-01'
+    result: Congress page offers abstract forms but states no deadline; listed Oct 1, 2026 deadline has passed and no extension
+      is shown.
 - id: adaa-2027
   kind: conference
   series: ADAA
@@ -946,10 +955,9 @@
   verified_by: null
   superseded: false
   next_search:
-    last_searched: '2026-12-06'
-    result: 'Could not confirm the listed 10 Dec 2026 poster deadline: every adaa.org page returns HTTP 403 to automated fetches.
-      Search shows the 2027 conference is April 1-3, 2027 in Atlanta, but no organizer page readable here states the poster
-      deadline. Please check https://adaa.org/conference/future-past-conferences by hand.'
+    last_searched: '2027-01-01'
+    result: 'adaa.org returns HTTP 403 to the checker. WebFetch of adaa.org/adaa-conference confirms ''Save The Date: April
+      1-3 2027'' Atlanta but shows no poster or late-breaking deadline. Listed Dec 10, 2026 poster deadline has passed.'
   raw_organization: Anxiety & Depression
 - id: epa-2027
   kind: conference
@@ -961,17 +969,16 @@
   end_date: '2027-04-06'
   location: Florence, Italy
   deadlines:
-  - date: '2026-09-21'
+  - date: '2026-10-07'
     type: deadline
-    label: Late-breaking
-  deadline_estimate: null
+    label: Abstracts (extended)
   no_abstracts: false
   url: https://epa-congress.org/
   raw_dates: Apr 3–6, 2027
   raw_deadline: 21-Sep-26 (no late-breaking round)
   raw_status: Closed (deadline was 21-Sep-26, 23:59 CEST)
-  last_verified: null
-  verified_by: null
+  last_verified: '2027-01-01'
+  verified_by: quote-check
   superseded: false
   raw_organization: European Psychiatric Assoc.
 - id: asam-2027
@@ -994,6 +1001,10 @@
   verified_by: null
   superseded: false
   raw_organization: Addiction Medicine
+  next_search:
+    last_searched: '2027-01-01'
+    result: asam.org returns HTTP 403 to automated fetches; search found no organizer page with a 2027 abstract deadline.
+      Estimate (Jan 2027) unconfirmed; please check asam.org by hand.
 - id: sirs-2027
   kind: conference
   series: SIRS
@@ -1003,15 +1014,21 @@
   start_date: '2027-04-10'
   end_date: '2027-04-14'
   location: Montreal, Canada
-  deadlines: []
-  deadline_estimate: 2026-09
+  deadlines:
+  - date: '2027-01-05'
+    type: opens
+    label: Late-breaking posters
+  - date: '2027-01-19'
+    type: deadline
+    label: Late-breaking posters
+    time: midnight U.S. Central Time
   no_abstracts: false
   url: https://schizophreniaresearchsociety.org/
   raw_dates: Apr 10–14, 2027
   raw_deadline: Sept-26 (Estimated)
   raw_status: Open (estimated)
-  last_verified: null
-  verified_by: null
+  last_verified: '2027-01-01'
+  verified_by: quote-check
   superseded: false
   raw_organization: Schizophrenia Research
 - id: aagp-2027
@@ -1040,7 +1057,7 @@
   raw_deadline: '25-Sep-26 (General Session, Clinical Case, Data Blitz, Power Symposia & Posters); Late-breaking posters:
     30-Nov-26 to 11-Jan-27'
   raw_status: Late-breaking posters open until 11-Jan-27 (opened 30-Nov-26); regular deadline closed 25-Sep-26
-  last_verified: '2026-12-06'
+  last_verified: '2027-01-01'
   verified_by: quote-check
   superseded: false
   raw_organization: Geriatric Psychiatry
@@ -1054,17 +1071,17 @@
   end_date: '2027-05-05'
   location: New York City, NY
   deadlines:
-  - date: '2026-09-10'
+  - date: '2027-01-08'
     type: deadline
-    label: null
-  deadline_estimate: null
+    label: New Research posters
+    time: 5:00 p.m. ET
   no_abstracts: false
   url: https://www.psychiatry.org/psychiatrists/meetings
   raw_dates: May 1–5, 2027
   raw_deadline: 10-Sep-26
   raw_status: Closed (deadline was 10-Sep-26, 5pm ET)
-  last_verified: null
-  verified_by: null
+  last_verified: '2027-01-01'
+  verified_by: quote-check
   superseded: false
   raw_organization: American Psychiatric Assoc.
 - id: sobp-2027
@@ -1090,6 +1107,11 @@
   verified_by: null
   superseded: false
   raw_organization: Biological Psychiatry
+  next_search:
+    last_searched: '2027-01-01'
+    result: sobp.org/submission/ confirms May 6-8, 2027, Chicago and says 'Abstract submissions are open!', but the deadlines
+      are only inside the JavaScript portal (sobp.societyconference.com), which cannot be read here, and sobp.org/meetings/future-meetings/
+      returns 403. Listed Nov 22, 2026 deadline has passed; a late-breaking call may be open. Please check the portal by hand.
 - id: nei-spring-2027
   kind: conference
   series: NEI Spring
@@ -1110,6 +1132,10 @@
   verified_by: null
   superseded: false
   raw_organization: Neuroscience Ed. Institute
+  next_search:
+    last_searched: '2027-01-01'
+    result: neiglobal.com pages now return a bot 'Client Challenge' page to automated fetches. The 2027 prospectus PDF (cdn.neiglobal.com)
+      confirms May 21-23, 2027, Gaylord Palms, Kissimmee, FL, but gives no poster deadline.
 - id: adhd-world-2027
   kind: conference
   series: ADHD World
@@ -1130,7 +1156,7 @@
   raw_dates: Jun 3–6, 2027
   raw_deadline: 14-Jan-27 (Posters, 23:59 CET)
   raw_status: Open (posters until 14-Jan-27; notification end Feb-27)
-  last_verified: '2026-12-06'
+  last_verified: '2027-01-01'
   verified_by: quote-check
   superseded: false
   raw_organization: World ADHD Federation
@@ -1141,17 +1167,31 @@
   name: EAPM 2027
   organization: European Association of Psychosomatic Medicine
   start_date: '2027-06-09'
-  end_date: '2027-06-12'
+  end_date: '2027-06-11'
   location: Paris, France
-  deadlines: []
-  deadline_estimate: 2027-01
+  deadlines:
+  - date: '2026-11-29'
+    type: deadline
+    label: Symposia, workshops & clinical cases
+  - date: '2026-12-01'
+    type: opens
+    label: Oral presentations & posters
+  - date: '2027-01-31'
+    type: deadline
+    label: Oral presentations & posters
+  - date: '2027-03-01'
+    type: opens
+    label: Late posters
+  - date: '2027-05-09'
+    type: deadline
+    label: Late posters
   no_abstracts: false
-  url: https://eapm.eu.com/2026-eapm-conference-florence/
+  url: https://eapm.eu.com/2027-eapm-conference-paris/
   raw_dates: Jun 9–12, 2027
   raw_deadline: Jan-27 (Estimated)
   raw_status: Open (estimated)
-  last_verified: null
-  verified_by: null
+  last_verified: '2027-01-01'
+  verified_by: quote-check
   superseded: false
   raw_organization: Psychosomatic Medicine
 - id: escap-2027
@@ -1164,16 +1204,16 @@
   end_date: '2027-06-27'
   location: Athens, Greece
   deadlines:
-  - date: '2026-12-15'
+  - date: '2027-01-10'
     type: deadline
-    label: null
-  deadline_estimate: null
+    label: Abstracts (extended)
+    time: 11:59 p.m. CET
   no_abstracts: false
   url: https://escap2027.eu/
   raw_dates: Jun 24–27, 2027
   raw_deadline: 15-Dec-26
   raw_status: Open (deadline 15-Dec-26; notification mid-Feb-27)
-  last_verified: '2026-12-06'
+  last_verified: '2027-01-01'
   verified_by: quote-check
   superseded: false
   raw_organization: Child & Adolescent
@@ -1190,13 +1230,15 @@
   - date: '2027-01-07'
     type: deadline
     label: Posters/Orals
-  deadline_estimate: null
+  - date: '2027-03-03'
+    type: opens
+    label: Late-breaking
   no_abstracts: false
   url: https://cpdd.org/meetings/future-meetings/
   raw_dates: June 26-30, 2027
   raw_deadline: 7-Jan-27 (Posters/Orals)
   raw_status: Open (deadline 7-Jan-27)
-  last_verified: '2026-12-06'
+  last_verified: '2027-01-01'
   verified_by: quote-check
   superseded: false
   raw_organization: Drug Dependence
@@ -1220,6 +1262,10 @@
   verified_by: null
   superseded: false
   raw_organization: Addiction Medicine
+  next_search:
+    last_searched: '2027-01-01'
+    result: 'isamweb.org confirms ISAM 2027 in Seattle, Aug 26-28, but no call for abstracts yet. Only dated item: ''2027
+      Grants-in-Aid-of-Travel – submission deadline is May 1, 2027'' (travel grants for LMIC, not abstracts).'
 - id: aap-2026
   kind: conference
   series: AAP
@@ -1290,7 +1336,7 @@
   raw_dates: Jun 24–26, 2027
   raw_deadline: 2-Feb-27 (Posters; window opens 1-Dec-26); Symposia closed 16-Nov-26
   raw_status: Not yet open (posters open 1-Dec-26, deadline 2-Feb-27; symposia closed 16-Nov-26)
-  last_verified: '2026-12-06'
+  last_verified: '2027-01-01'
   verified_by: quote-check
   superseded: false
   raw_organization: TMS
@@ -1314,10 +1360,9 @@
   verified_by: null
   superseded: false
   next_search:
-    last_searched: '2026-12-06'
-    result: 'promiseconference.co.uk still shows PROMISE 2026 (17-18 August 2026); no 2027 mention in static HTML, /abstract-submission/
-      is 404, and search found no 2027 announcement. Note: the 2026 venue was Colorado Springs, CO (1750 E Boulder St), not
-      Boulder as the current listing says.'
+    last_searched: '2027-01-01'
+    result: promiseconference.co.uk still shows PROMISE 2026 (17-18 August 2026, Colorado Springs); no 2027 mention. Search
+      found no 2027 announcement.
 - id: annual-assembly-of-hospice-palliative-care-2027
   kind: conference
   series: Annual Assembly of Hospice & Palliative Care
@@ -1340,6 +1385,9 @@
   last_verified: '2026-12-06'
   verified_by: quote-check
   added: '2026-12-06'
+  next_search:
+    last_searched: '2027-01-01'
+    result: Both 2027 calls closed (Jul 7 and Sep 28, 2026); no further abstract deadline before the March 17-20, 2027 meeting.
 - id: painconnect-2027
   kind: conference
   series: PainConnect
@@ -1359,7 +1407,7 @@
   - date: '2027-01-04'
     type: deadline
     label: Late-breaking
-  last_verified: '2026-12-06'
+  last_verified: '2027-01-01'
   verified_by: quote-check
   added: '2026-12-06'
   raw_organization: American Academy of Pain Medicine (AAPM)
@@ -1373,8 +1421,12 @@
   end_date: '2027-03-18'
   location: Denver, CO
   url: https://www.usasp.org/event-details/2027-usasp-annual-scientific-meeting
-  deadlines: []
-  last_verified: '2026-12-06'
+  deadlines:
+  - date: '2026-11-13'
+    type: deadline
+    label: Posters
+    time: 11:59PM ET
+  last_verified: '2027-01-01'
   verified_by: quote-check
   added: '2026-12-06'
 - id: sspc-2027
@@ -1394,6 +1446,9 @@
   verified_by: quote-check
   added: '2026-12-06'
   raw_organization: Culture and Psychiatry
+  next_search:
+    last_searched: '2027-01-01'
+    result: Abstract deadline (Oct 2, 2026) has passed; no late call found for the April 1-3, 2027 San Diego meeting.
 - id: aapdpp-2027
   kind: conference
   series: AAPDPP
@@ -1431,7 +1486,7 @@
   - date: '2027-03-12'
     type: deadline
     label: Late-breaking posters
-  last_verified: '2026-12-06'
+  last_verified: '2027-01-01'
   verified_by: quote-check
   added: '2026-12-06'
   raw_organization: Clinical Psychopharmacology
@@ -1555,7 +1610,7 @@
   - date: '2027-03-01'
     type: deadline
     label: Posters & oral abstracts
-  last_verified: '2026-12-06'
+  last_verified: '2027-01-01'
   verified_by: quote-check
   added: '2026-12-06'
   raw_organization: Bipolar Disorders
@@ -1640,7 +1695,7 @@
     type: deadline
     label: Late Posters
     time: 11:59 pm ET
-  last_verified: '2026-12-06'
+  last_verified: '2027-01-01'
   verified_by: quote-check
   added: '2026-12-06'
   raw_organization: Child & Adolescent

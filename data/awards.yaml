@@ -23,8 +23,8 @@
   notes: 2027 cycle OPEN (opened Nov 2026); term Jul 1, 2027–Jun 30, 2029
   url: https://www.apaf.org/fellowships/available-fellowships/apa-apaf-leadership-fellowship/
   raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
-  last_verified: null
-  verified_by: null
+  last_verified: '2027-01-01'
+  verified_by: quote-check
 - id: child-adolescent-psychiatry-fellowship
   kind: award
   name: Child & Adolescent Psychiatry Fellowship
@@ -49,8 +49,8 @@
   notes: 2027 cycle open (opened Nov 1, 2026)
   url: https://www.apaf.org/fellowships/available-fellowships/child-adolescent-psychiatry-fellowship/
   raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
-  last_verified: null
-  verified_by: null
+  last_verified: '2027-01-01'
+  verified_by: quote-check
 - id: community-diversity-fellowship
   kind: award
   name: Community Diversity Fellowship
@@ -75,8 +75,8 @@
   notes: Offered every other year
   url: https://www.apaf.org/fellowships/available-fellowships/community-diversity-fellowship/
   raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
-  last_verified: null
-  verified_by: null
+  last_verified: '2027-01-01'
+  verified_by: quote-check
 - id: diversity-leadership-fellowship
   kind: award
   name: Diversity Leadership Fellowship
@@ -101,8 +101,8 @@
   notes: 2027 cycle open (opened Nov 1, 2026)
   url: https://www.apaf.org/fellowships/available-fellowships/diversity-leadership-fellowship/
   raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
-  last_verified: null
-  verified_by: null
+  last_verified: '2027-01-01'
+  verified_by: quote-check
 - id: edwin-v-valdiserri-correctional-public-psychiatry-fellowship
   kind: award
   name: Edwin V. Valdiserri Correctional Public Psychiatry Fellowship
@@ -127,8 +127,8 @@
   notes: 2027 cycle open; must volunteer >=40 hrs/yr in a correctional facility
   url: https://www.apaf.org/fellowships/available-fellowships/edwin-valdiserri-correctional-public-psychiatry-fellowship/
   raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
-  last_verified: null
-  verified_by: null
+  last_verified: '2027-01-01'
+  verified_by: quote-check
 - id: jeanne-spurlock-congressional-fellowship
   kind: award
   name: Jeanne Spurlock Congressional Fellowship
@@ -153,8 +153,8 @@
   notes: 2027 cycle open; US citizen or permanent resident required
   url: https://www.apaf.org/fellowships/available-fellowships/jeanne-spurlock-congressional-fellowship/
   raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
-  last_verified: null
-  verified_by: null
+  last_verified: '2027-01-01'
+  verified_by: quote-check
 - id: psychiatric-research-fellowship
   kind: award
   name: Psychiatric Research Fellowship
@@ -180,8 +180,8 @@
   notes: 2027 cycle open; chair nomination required (1 per program)
   url: https://www.apaf.org/fellowships/available-fellowships/psychiatric-research-fellowship/
   raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
-  last_verified: null
-  verified_by: null
+  last_verified: '2027-01-01'
+  verified_by: quote-check
 - id: public-psychiatry-fellowship
   kind: award
   name: Public Psychiatry Fellowship
@@ -206,8 +206,8 @@
   notes: 2027 cycle open (opened Nov 1, 2026)
   url: https://www.apaf.org/fellowships/available-fellowships/public-psychiatry-fellowship/
   raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN since Nov 1, 2026)
-  last_verified: null
-  verified_by: null
+  last_verified: '2027-01-01'
+  verified_by: quote-check
 - id: samhsa-resident-fellowship-program-rfp-now-called-vanguard-r
   kind: award
   name: SAMHSA Resident Fellowship Program (RFP) -> now called Vanguard Resident Fellowship
@@ -229,8 +229,8 @@
   notes: 2027 cycle open; 45 awards; term Oct 1, 2027–Sep 30, 2028; notification mid-April
   url: https://www.psychiatry.org/residents-medical-students/residents/fellowships/available-apa-apaf-fellowships/samhsa-minority-fellowship
   raw_deadline: Mar 15, 2027, 11:59pm HST (2027 cycle; OPEN)
-  last_verified: null
-  verified_by: null
+  last_verified: '2027-01-01'
+  verified_by: quote-check
 - id: foundation-ambassador
   kind: award
   name: Foundation Ambassador
@@ -429,7 +429,7 @@
   notes: Applications OPEN (opened Nov 13, 2026); up to US$6,000; PI must be AAP member; decisions Apr 2027
   url: https://www.academicpsychiatry.org/cms/educational-scholarship-grant
   raw_deadline: 29-Jan-27 (OPEN since Nov 13, 2026)
-  last_verified: '2026-12-06'
+  last_verified: '2027-01-01'
   verified_by: quote-check
 - id: aacap-pilot-research-award
   kind: award
@@ -616,7 +616,7 @@
   notes: Submission through ASAP portal; paper $1,000, poster $500 + comp registration; one entry per category
   url: https://www.adolescentpsychiatry.org/resident-awards
   raw_deadline: 31-Jan-27 (2027 cycle; paper and poster)
-  last_verified: '2026-12-06'
+  last_verified: '2027-01-01'
   verified_by: quote-check
 - id: travel-fellowship-awards-early-career-investigator
   kind: award
@@ -844,7 +844,7 @@
   notes: $2,500 honorarium + $1,000 travel; must attend ASCP 2027 (Chicago, 1–4 Jun-27); nomination letter + CV
   url: https://ascpp.org/the-henry-nasrallah-award/
   raw_deadline: 27-Jan-27 (2027 cycle)
-  last_verified: '2026-12-06'
+  last_verified: '2027-01-01'
   verified_by: quote-check
 - id: research-colloquium-for-junior-psychiatrist-investigators
   kind: award
@@ -867,7 +867,7 @@
   notes: US and international participants welcome
   url: https://www.psychiatry.org/psychiatrists/research/research-colloquium-for-junior-psychiatrist-invest
   raw_deadline: 5-Jan-27 (2027 cycle; 11:59pm ET)
-  last_verified: '2026-12-06'
+  last_verified: '2027-01-01'
   verified_by: quote-check
 - id: gap-fellowship
   kind: award
@@ -999,7 +999,7 @@
   notes: FASPE Medical awards fellowships to 13 to 16 medical students and residents
   url: https://www.faspe-ethics.org/medical/
   raw_deadline: 3-Jan-27 (2027 cycle, 11:59pm ET; recommendations due 10-Jan-27)
-  last_verified: '2026-12-06'
+  last_verified: '2027-01-01'
   verified_by: quote-check
 - id: oppf-nasrallah-research-awards
   kind: award

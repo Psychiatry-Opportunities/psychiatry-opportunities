@@ -1,0 +1,779 @@
+{
+ "month": "2027-01",
+ "proposals": [
+  {
+   "id": "aagp-2027",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://aagponline.org/education-events/annual-meeting/",
+     "quote": "Late-Breaking Posters Monday, November 30, 2026 Monday, January 11, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "aagponline.org meeting hub"
+   ],
+   "note": "Late-breaking poster window Nov 30, 2026 - Jan 11, 2027 unchanged; no extension mentioned."
+  },
+  {
+   "id": "adhd-world-2027",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.adhd-congress.org/abstract-submission/abstract-submission-guidelines",
+     "quote": "Submission deadline: 14 January 2027, 23:59 CET",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "adhd-congress.org abstract submission guidelines"
+   ]
+  },
+  {
+   "id": "cpdd-2027",
+   "action": "update",
+   "new": {
+    "deadlines": [
+     {
+      "date": "2027-01-07",
+      "type": "deadline",
+      "label": "Posters/Orals"
+     },
+     {
+      "date": "2027-03-03",
+      "type": "opens",
+      "label": "Late-breaking"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://cpdd.org/meetings/future-meetings/",
+     "quote": "January 7, 2027 Poster/Oral Abstracts",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://cpdd.org/meetings/future-meetings/",
+     "quote": "March 3, 2027 Late-Breaking Submissions Open",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "cpdd.org future meetings"
+   ],
+   "note": "Jan 7 poster/oral deadline unchanged. Added the late-breaking opening date (Mar 3, 2027); the late-breaking closing date is not posted yet. Same page lists Travel Awards due January 14, 2027 (not in this listing)."
+  },
+  {
+   "id": "ctmss-2027",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://clinicaltmssociety.org/annual-meeting/",
+     "quote": "Poster Abstract Submission Period: Dec 1, 2026 - Feb 2, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "clinicaltmssociety.org annual meeting"
+   ]
+  },
+  {
+   "id": "painconnect-2027",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://painconnect.org/call-for-poster-abstracts/",
+     "quote": "Late Breaking Abstracts Submission Deadline: January 4, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "painconnect.org call for poster abstracts"
+   ],
+   "note": "Page says '(no deadline extensions)'."
+  },
+  {
+   "id": "ascp-2027",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://ascpp.org/ascp-meetings/ascp-annual-meeting/",
+     "quote": "Posters & Individual Research Reports January 27, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "ascpp.org annual meeting"
+   ]
+  },
+  {
+   "id": "isbd-2027",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.isbd.org/annual-conference",
+     "quote": "Symposia and EXE Symposia deadline: January 14, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://www.isbd.org/annual-conference",
+     "quote": "Poster and Oral Presentation deadline: March 1, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "isbd.org annual conference"
+   ]
+  },
+  {
+   "id": "aacap-2027",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://aacap.confex.com/aacap/2027/cfp.cgi",
+     "quote": "Monday, June 7, 2027 Late New Research Posters only",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://aacap.confex.com/aacap/2027/cfp.cgi",
+     "quote": "Thursday, February 11, 2027 Clinical Case Conferences, Clinical Consultation Breakfasts, Clinical Perspectives, Extended Workshops, Institutes, Media",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "aacap.confex.com 2027 call for papers"
+   ]
+  },
+  {
+   "id": "apa-apaf-leadership-fellowship",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.apaf.org/fellowships/available-fellowships/apa-apaf-leadership-fellowship/",
+     "quote": "The 2027 application period is now open. The deadline for applications is March 15, 2027.",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "apaf.org apa-apaf-leadership-fellowship page"
+   ],
+   "note": "Page also lists 'Application Open Date Nov 2026 1' and award notification May 2027."
+  },
+  {
+   "id": "child-adolescent-psychiatry-fellowship",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.apaf.org/fellowships/available-fellowships/child-adolescent-psychiatry-fellowship/",
+     "quote": "The 2027 application period is now open. The deadline for applications is March 15, 2027.",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "apaf.org child-adolescent-psychiatry-fellowship page"
+   ],
+   "note": "Page also lists 'Application Open Date Nov 2026 1' and award notification May 2027."
+  },
+  {
+   "id": "community-diversity-fellowship",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.apaf.org/fellowships/available-fellowships/community-diversity-fellowship/",
+     "quote": "The 2027 application period is now open. The deadline for applications is March 15, 2027.",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "apaf.org community-diversity-fellowship page"
+   ],
+   "note": "Page also lists 'Application Open Date Nov 2026 1' and award notification May 2027."
+  },
+  {
+   "id": "diversity-leadership-fellowship",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.apaf.org/fellowships/available-fellowships/diversity-leadership-fellowship/",
+     "quote": "The 2027 application period is now open. The deadline for applications is March 15, 2027.",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "apaf.org diversity-leadership-fellowship page"
+   ],
+   "note": "Page also lists 'Application Open Date Nov 2026 1' and award notification May 2027."
+  },
+  {
+   "id": "edwin-v-valdiserri-correctional-public-psychiatry-fellowship",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.apaf.org/fellowships/available-fellowships/edwin-valdiserri-correctional-public-psychiatry-fellowship/",
+     "quote": "The 2027 application period is now open. The deadline for applications is March 15, 2027.",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "apaf.org edwin-valdiserri-correctional-public-psychiatry-fellowship page"
+   ],
+   "note": "Page also lists 'Application Open Date Nov 2026 1' and award notification May 2027."
+  },
+  {
+   "id": "jeanne-spurlock-congressional-fellowship",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.apaf.org/fellowships/available-fellowships/jeanne-spurlock-congressional-fellowship/",
+     "quote": "The 2027 application period is now open. The deadline for applications is March 15, 2027.",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "apaf.org jeanne-spurlock-congressional-fellowship page"
+   ],
+   "note": "Page also lists 'Application Open Date Nov 2026 1' and award notification May 2027."
+  },
+  {
+   "id": "psychiatric-research-fellowship",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.apaf.org/fellowships/available-fellowships/psychiatric-research-fellowship/",
+     "quote": "The 2027 application period is now open. The deadline for applications is March 15, 2027.",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "apaf.org psychiatric-research-fellowship page"
+   ],
+   "note": "Page also lists 'Application Open Date Nov 2026 1' and award notification May 2027."
+  },
+  {
+   "id": "public-psychiatry-fellowship",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.apaf.org/fellowships/available-fellowships/public-psychiatry-fellowship/",
+     "quote": "The 2027 application period is now open. The deadline for applications is March 15, 2027.",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "apaf.org public-psychiatry-fellowship page"
+   ],
+   "note": "Page also lists 'Application Open Date Nov 2026 1' and award notification May 2027."
+  },
+  {
+   "id": "samhsa-resident-fellowship-program-rfp-now-called-vanguard-r",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.psychiatry.org/residents-medical-students/residents/fellowships/available-apa-apaf-fellowships/samhsa-minority-fellowship",
+     "quote": "Deadline March 15, 2027, at 11:59 p.m. Hawaii-Aleutian Standard Time",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "psychiatry.org APA Vanguard Resident Fellowship page"
+   ],
+   "note": "Program is now titled 'APA Vanguard Resident Fellowship (SAMHSA Minority Fellowship Program)'; notification mid-April."
+  },
+  {
+   "id": "aap-educational-scholarship-grant",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.academicpsychiatry.org/cms/educational-scholarship-grant",
+     "quote": "January 29, 2027: Application process closes",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "academicpsychiatry.org educational scholarship grant"
+   ]
+  },
+  {
+   "id": "lois-t-flaherty-best-paper-and-best-poster-awards",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.adolescentpsychiatry.org/resident-awards",
+     "quote": "(Submission Deadline: January 31, 2027)",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "adolescentpsychiatry.org resident awards"
+   ]
+  },
+  {
+   "id": "henry-nasrallah-award",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://ascpp.org/the-henry-nasrallah-award/",
+     "quote": "Submission deadline: January 27, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "ascpp.org Henry Nasrallah Award"
+   ]
+  },
+  {
+   "id": "research-colloquium-for-junior-psychiatrist-investigators",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.psychiatry.org/psychiatrists/research/research-colloquium-for-junior-psychiatrist-invest/u-s-and-canada-application-research-colloquium-for",
+     "quote": "Applications are due January 5, 2027, at 11:59 p.m. ET",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "psychiatry.org Research Colloquium U.S./Canada application page"
+   ]
+  },
+  {
+   "id": "fellowships-at-auschwitz-for-the-study-of-professional-ethic",
+   "action": "confirm",
+   "evidence": [
+    {
+     "url": "https://www.faspe-ethics.org/medical/",
+     "quote": "The 2027 FASPE Fellowship application is now open through January 3, 2027, at 11:59 pm ET",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://www.faspe-ethics.org/medical/how-to-apply/",
+     "quote": "All letters of recommendation must come directly from the recommenders and are due January 10, 2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "faspe-ethics.org medical, how-to-apply"
+   ]
+  },
+  {
+   "id": "brain-congress-2026",
+   "action": "not_found",
+   "searched": [
+    "BRAIN congress 2027 Brazil neuropsiquiatria braincongress.com.br",
+    "braincongress.com.br (fetch)"
+   ],
+   "note": "braincongress.com.br still returns HTTP 403 to automated fetches (WebFetch also failed). Search found no organizer announcement of a 2027 edition, only news about BRAIN 2026 (June 2026, Porto Alegre). Even if announced, the verifier could not fetch this site; please check by hand."
+  },
+  {
+   "id": "nndc-2026",
+   "action": "not_found",
+   "searched": [
+    "NNDC 2027 annual research conference dates",
+    "nndc.org/nndc-annual-conference/",
+    "2027 NNDC Annual Research Conference sponsorship PDF"
+   ],
+   "note": "19th NNDC Annual Research Conference (2027) is in Tallahassee, FL with Florida State University, but nndc.org says 'Dates and Location are TBD More Information is coming soon!' and the sponsorship PDF says only 'December 2027 (TBD)'. No poster deadline yet."
+  },
+  {
+   "id": "aapl-2026",
+   "action": "not_found",
+   "searched": [
+    "AAPL 2027 annual meeting San Antonio October 28-31 2027 poster deadline",
+    "aapl.org/annual-meeting/ (fetch)"
+   ],
+   "note": "aapl.org still returns HTTP 403 to automated fetches (and WebFetch failed this run), so the 58th Annual Meeting (reported last month as Oct 28-31, 2027, San Antonio, TX) cannot be machine-verified. Search found no other organizer page. This listing will keep showing AAPL 2026 until someone adds AAPL 2027 by hand from aapl.org."
+  },
+  {
+   "id": "promise-2026",
+   "action": "not_found",
+   "searched": [
+    "PROMISE conference 2027 Protecting Mental Health in Sport and Exercise",
+    "promiseconference.co.uk"
+   ],
+   "note": "promiseconference.co.uk still shows PROMISE 2026 (17-18 August 2026, Colorado Springs); no 2027 mention. Search found no 2027 announcement."
+  },
+  {
+   "id": "acnp-2027",
+   "action": "not_found",
+   "searched": [
+    "acnp.org/annual-meeting/"
+   ],
+   "note": "Meeting Jan 10-13, 2027 (San Diego) is days away; no open abstract call (general deadline Aug 27, 2026 and the late 'Promising Targets' call closed Oct 28, 2026). Next: Jan 10-13, 2028 (Bahamas) per last month; no 2028 call yet."
+  },
+  {
+   "id": "acp-2027",
+   "action": "not_found",
+   "searched": [
+    "acpsych.org future annual meetings"
+   ],
+   "note": "Future meetings page confirms 2027 San Diego/Carlsbad Feb 17-21 and 2028 Rio Mar, Puerto Rico Feb 23-27. No poster/abstract deadline published for 2027; none open now."
+  },
+  {
+   "id": "aadprt-2027",
+   "action": "not_found",
+   "searched": [
+    "aadprt.org annual meeting, workshops-posters page"
+   ],
+   "note": "2027 abstract submission closed (page: 'There were a record number of abstract submissions this year'). Only open window is the poster contest for accepted abstracts only ('Submissions accepted 12/4/26 - 1/14/27'), not a general deadline."
+  },
+  {
+   "id": "iawmh-2027",
+   "action": "not_found",
+   "searched": [
+    "iawmh2027.org (fetch)"
+   ],
+   "note": "iawmh2027.org could not be fetched (proxy/connection refused here; WebFetch also failed). Listed undergraduate deadline (Dec 23, 2026) has passed; no other open deadline known. Please check by hand if needed."
+  },
+  {
+   "id": "anpa-2027",
+   "action": "not_found",
+   "searched": [
+    "anpaonline.org homepage"
+   ],
+   "note": "Late-breaking call closed Dec 20, 2026 (page still shows 'This call will remain open until December 20, 2026'). No further 2027 deadline."
+  },
+  {
+   "id": "wadp-2027",
+   "action": "not_found",
+   "searched": [
+    "wadpinternational.com/congress-2027-vienna/"
+   ],
+   "note": "Congress page offers abstract forms but states no deadline; listed Oct 1, 2026 deadline has passed and no extension is shown."
+  },
+  {
+   "id": "adaa-2027",
+   "action": "not_found",
+   "searched": [
+    "ADAA 2027 conference Atlanta poster abstract deadline late-breaking",
+    "adaa.org/adaa-conference (WebFetch)"
+   ],
+   "note": "adaa.org returns HTTP 403 to the checker. WebFetch of adaa.org/adaa-conference confirms 'Save The Date: April 1-3 2027' Atlanta but shows no poster or late-breaking deadline. Listed Dec 10, 2026 poster deadline has passed."
+  },
+  {
+   "id": "epa-2027",
+   "action": "update",
+   "new": {
+    "deadlines": [
+     {
+      "date": "2026-10-07",
+      "type": "deadline",
+      "label": "Abstracts (extended)"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://epa-congress.org/abstract-submission/",
+     "quote": "Abstracts must be received by the extended deadline on 7 October 2026",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "epa-congress.org abstract submission"
+   ],
+   "note": "Correction: the listed 'Late-breaking' Sep 21, 2026 deadline was wrong. The page gives the extended abstract deadline as Oct 7, 2026 and says 'Late-breaking abstract submission will not be available for EPA 2027.' Submissions are closed; listing will show no open deadline."
+  },
+  {
+   "id": "asam-2027",
+   "action": "not_found",
+   "searched": [
+    "ASAM 2027 Annual Conference Minneapolis abstract submission deadline late-breaking",
+    "\"ASAM\" \"58th Annual Conference\" 2027 call for abstracts poster deadline",
+    "asam.org/events/the-annual-conference (fetch)"
+   ],
+   "note": "asam.org returns HTTP 403 to automated fetches; search found no organizer page with a 2027 abstract deadline. Estimate (Jan 2027) unconfirmed; please check asam.org by hand."
+  },
+  {
+   "id": "sirs-2027",
+   "action": "update",
+   "new": {
+    "deadlines": [
+     {
+      "date": "2027-01-05",
+      "type": "opens",
+      "label": "Late-breaking posters"
+     },
+     {
+      "date": "2027-01-19",
+      "type": "deadline",
+      "label": "Late-breaking posters",
+      "time": "midnight U.S. Central Time"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://schizophreniaresearchsociety.org/meetings/general-information/",
+     "quote": "Late-Breaking Poster submissions open Tuesday, 5 January 2027 and close Tuesday, 19 January 2027",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://schizophreniaresearchsociety.org/meetings/general-information/",
+     "quote": "All submission deadlines are midnight U.S. Central Time",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "schizophreniaresearchsociety.org general information / deadlines"
+   ],
+   "note": "Replaces the Sep 2026 estimate (regular deadline not shown on the page). Meeting confirmed 10-14 April 2027, Palais des congres, Montreal."
+  },
+  {
+   "id": "apa-2027",
+   "action": "update",
+   "new": {
+    "deadlines": [
+     {
+      "date": "2027-01-08",
+      "type": "deadline",
+      "label": "New Research posters",
+      "time": "5:00 p.m. ET"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://www.psychiatry.org/psychiatrists/education/meeting-submission-and-guidelines/annual-meeting-submission-guidelines",
+     "quote": "The 2027 Annual Meeting submission site is currently open to submissions of New Research posters. The site will close on Thursday, January 8, 2027 at 5:00 p.m. ET",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "APA 2027 Annual Meeting New York call for posters late-breaking deadline psychiatry.org",
+    "psychiatry.org annual meeting submission guidelines"
+   ],
+   "note": "New Research posters are open until Jan 8, 2027, 5:00 p.m. ET. The old Sep 10, 2026 general deadline is dropped because no current page states it (it is past anyway). Clinical-trial abstracts (PI must present) close the same day at 2:00 p.m. ET; not added."
+  },
+  {
+   "id": "sobp-2027",
+   "action": "not_found",
+   "searched": [
+    "SOBP 2027 annual meeting Chicago late-breaking abstract deadline",
+    "sobp.org/submission/",
+    "sobp.societyconference.com/v2/"
+   ],
+   "note": "sobp.org/submission/ confirms May 6-8, 2027, Chicago and says 'Abstract submissions are open!', but the deadlines are only inside the JavaScript portal (sobp.societyconference.com), which cannot be read here, and sobp.org/meetings/future-meetings/ returns 403. Listed Nov 22, 2026 deadline has passed; a late-breaking call may be open. Please check the portal by hand."
+  },
+  {
+   "id": "nei-spring-2027",
+   "action": "not_found",
+   "searched": [
+    "NEI Spring Congress 2027 poster abstract submission deadline",
+    "neiglobal.com poster session pages",
+    "27cngsp prospectus PDF"
+   ],
+   "note": "neiglobal.com pages now return a bot 'Client Challenge' page to automated fetches. The 2027 prospectus PDF (cdn.neiglobal.com) confirms May 21-23, 2027, Gaylord Palms, Kissimmee, FL, but gives no poster deadline."
+  },
+  {
+   "id": "eapm-2027",
+   "action": "update",
+   "new": {
+    "end_date": "2027-06-11",
+    "url": "https://eapm.eu.com/2027-eapm-conference-paris/",
+    "deadlines": [
+     {
+      "date": "2026-11-29",
+      "type": "deadline",
+      "label": "Symposia, workshops & clinical cases"
+     },
+     {
+      "date": "2026-12-01",
+      "type": "opens",
+      "label": "Oral presentations & posters"
+     },
+     {
+      "date": "2027-01-31",
+      "type": "deadline",
+      "label": "Oral presentations & posters"
+     },
+     {
+      "date": "2027-03-01",
+      "type": "opens",
+      "label": "Late posters"
+     },
+     {
+      "date": "2027-05-09",
+      "type": "deadline",
+      "label": "Late posters"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://eapm.eu.com/2027-eapm-conference-paris/",
+     "quote": "take place in Paris, France, hosted by Université Paris Cité of Medicine, June 9-11, 2027",
+     "supports": [
+      "end_date"
+     ]
+    },
+    {
+     "url": "https://eapm.eu.com/2027-eapm-conference-paris-participate/",
+     "quote": "Call for symposia, workshops and clinical case presentations. These are multi-author interactive presentations around an overall theme. 08.10.2026 – 29.11.2026",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://eapm.eu.com/2027-eapm-conference-paris-participate/",
+     "quote": "Call for oral presentations and posters. 01.12.2026 – 31.01.2027",
+     "supports": [
+      "deadlines"
+     ]
+    },
+    {
+     "url": "https://eapm.eu.com/2027-eapm-conference-paris-participate/",
+     "quote": "Late poster submissions. Please note that late posters cannot be selected for the Best Poster Award. 01.03.2027 – 09.05.2027",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "EAPM 2027 conference Paris abstract submission deadline psychosomatic",
+    "eapm.eu.com 2027 Paris conference and participate pages"
+   ],
+   "note": "14th EAPM conference, Université Paris Cité (Necker site). Page says June 9-11, 2027 (listing had June 12); masterclasses June 8. Page: 'Please note that there will be no extension for deadlines.' Late-poster dates read as DD.MM (1 Mar - 9 May 2027)."
+  },
+  {
+   "id": "escap-2027",
+   "action": "update",
+   "new": {
+    "deadlines": [
+     {
+      "date": "2027-01-10",
+      "type": "deadline",
+      "label": "Abstracts (extended)",
+      "time": "11:59 p.m. CET"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://escap2027.eu/",
+     "quote": "JANUARY 10, 2027, 11:59 p.m. CET Abstract Submission Extension",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "escap2027.eu important dates"
+   ],
+   "note": "Abstract deadline extended from Dec 15, 2026 to Jan 10, 2027. Notification mid-February 2027."
+  },
+  {
+   "id": "isam-2027",
+   "action": "not_found",
+   "searched": [
+    "ISAM 2027 Seattle annual meeting International Society of Addiction Medicine abstract deadline",
+    "\"ISAM 2027\" Seattle call for abstracts",
+    "isamweb.org/annual/"
+   ],
+   "note": "isamweb.org confirms ISAM 2027 in Seattle, Aug 26-28, but no call for abstracts yet. Only dated item: '2027 Grants-in-Aid-of-Travel – submission deadline is May 1, 2027' (travel grants for LMIC, not abstracts)."
+  },
+  {
+   "id": "annual-assembly-of-hospice-palliative-care-2027",
+   "action": "not_found",
+   "searched": [
+    "aahpm.org annual assembly"
+   ],
+   "note": "Both 2027 calls closed (Jul 7 and Sep 28, 2026); no further abstract deadline before the March 17-20, 2027 meeting."
+  },
+  {
+   "id": "usasp-2027",
+   "action": "update",
+   "new": {
+    "deadlines": [
+     {
+      "date": "2026-11-13",
+      "type": "deadline",
+      "label": "Posters",
+      "time": "11:59PM ET"
+     }
+    ]
+   },
+   "evidence": [
+    {
+     "url": "https://www.usasp.org/posterabstracts",
+     "quote": "The poster abstract submission portal is open through November 13, 2026 at 11:59PM ET",
+     "supports": [
+      "deadlines"
+     ]
+    }
+   ],
+   "searched": [
+    "USASP 2027 annual scientific meeting Denver poster abstracts submission deadline",
+    "usasp.org/posterabstracts"
+   ],
+   "note": "Page is titled 'Poster Abstract Submission 2027'. Deadline has passed, so the listing will show it as closed; adds the missing date."
+  },
+  {
+   "id": "sspc-2027",
+   "action": "not_found",
+   "searched": [
+    "psychiatryandculture.com 48th annual meeting"
+   ],
+   "note": "Abstract deadline (Oct 2, 2026) has passed; no late call found for the April 1-3, 2027 San Diego meeting."
+  }
+ ]
+}
